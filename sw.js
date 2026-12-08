@@ -1,4 +1,4 @@
-const CACHE = 'fs-v114';
+const CACHE = 'fs-v115';
 const ASSETS = [
   '/',
   'CV_FS_2026.pdf',

@@ -1,69 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>og-card source — Furkan Şenyüz</title>
-<!--
-  SOURCE for og-card.png (1200×630 social share card).
-  Render: chrome --headless=new --screenshot=og-card.png --window-size=1200,630
-          --hide-scrollbars --virtual-time-budget=10000 og-card.html
-  Keep SHEET / DATE in the title block in sync with index.html's footer.
--->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --paper:#14181E; --ink:#E9E7E0; --mut:#99A0A9; --line:#2A3139; --line2:#38414B;
-    --acc:#F5B324; --grid:rgba(233,231,224,.045);
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html,body{width:1200px;height:630px;overflow:hidden}
-  body{
-    background:
-      linear-gradient(var(--grid) 1px, transparent 1px),
-      linear-gradient(90deg, var(--grid) 1px, transparent 1px), var(--paper);
-    background-size:60px 60px,60px 60px,auto;
-    font-family:"IBM Plex Sans",sans-serif; color:var(--ink); position:relative;
-  }
-  .frame{position:absolute;inset:28px;border:1.5px solid var(--line2);pointer-events:none}
-  .reg{position:absolute;width:22px;height:22px}
-  .reg::before,.reg::after{content:"";position:absolute;background:var(--acc)}
-  .reg::before{left:50%;top:0;bottom:0;width:2px;transform:translateX(-50%)}
-  .reg::after{top:50%;left:0;right:0;height:2px;transform:translateY(-50%)}
-  .reg.tl{top:10px;left:10px}.reg.tr{top:10px;right:10px}
-  .reg.bl{bottom:10px;left:10px}.reg.br{bottom:10px;right:10px}
-  .txt{position:absolute;left:105px;top:168px}
-  .n1{font-size:88px;font-weight:700;line-height:1.0;letter-spacing:.01em}
-  .n2{font-size:88px;font-weight:300;line-height:1.0;letter-spacing:.01em;margin-top:10px}
-  .role{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:24px;letter-spacing:.28em;color:var(--acc);margin-top:46px;white-space:nowrap}
-  .url{font-family:"IBM Plex Mono",monospace;font-size:20px;letter-spacing:.15em;color:var(--mut);margin-top:22px}
-  .port{position:absolute;right:105px;top:192px;width:246px;height:246px;border-radius:50%;
-    object-fit:cover;border:7px solid #F4F2EC;background:#F4F2EC}
-  .tb{position:absolute;left:28px;right:28px;bottom:28px;height:62px;border-top:1.5px solid var(--line2);
-    display:grid;grid-template-columns:1fr 150px 105px 118px}
-  .tb-c{padding:9px 0 0 22px;border-left:1.5px solid var(--line2);min-width:0}
-  .tb-c:first-child{border-left:none}
-  .tb-l{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.22em;color:var(--mut);text-transform:uppercase}
-  .tb-v{display:block;font-family:"IBM Plex Mono",monospace;font-size:17px;letter-spacing:.1em;margin-top:5px;white-space:nowrap}
-  .tb-v.acc{color:var(--acc)}
-</style>
-</head>
-<body>
-  <div class="frame"></div>
-  <span class="reg tl"></span><span class="reg tr"></span><span class="reg bl"></span><span class="reg br"></span>
-  <div class="txt">
-    <div class="n1">FURKAN</div>
-    <div class="n2">ŞENYÜZ</div>
-    <div class="role">CIVIL ENGINEER &amp; AI ENGINEER</div>
-    <div class="url">furkansenyuz.com</div>
-  </div>
-  <img class="port" src="profile.jpg" alt="">
-  <div class="tb">
-    <div class="tb-c"><span class="tb-l">Project</span><span class="tb-v">PORTFOLIO — ENGINEERING × AI</span></div>
-    <div class="tb-c"><span class="tb-l">Sheet</span><span class="tb-v acc">FS-2026-08</span></div>
-    <div class="tb-c"><span class="tb-l">Scale</span><span class="tb-v acc">N.T.S.</span></div>
-    <div class="tb-c"><span class="tb-l">Date</span><span class="tb-v">08.2026</span></div>
-  </div>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>OG card</title><style>
+@font-face{font-family:"Source Serif 4";font-weight:200 900;src:url(fonts/source-serif-4-latin-ext.woff2) format("woff2");unicode-range:U+100-2FF,U+1E00-1EFF}
+@font-face{font-family:"Source Serif 4";font-weight:200 900;src:url(fonts/source-serif-4-latin.woff2) format("woff2");unicode-range:U+0-FF,U+131,U+2000-206F,U+20AC}
+@font-face{font-family:"Instrument Sans";font-weight:400 700;src:url(fonts/instrument-sans-latin-ext.woff2) format("woff2");unicode-range:U+100-2FF,U+1E00-1EFF}
+@font-face{font-family:"Instrument Sans";font-weight:400 700;src:url(fonts/instrument-sans-latin.woff2) format("woff2");unicode-range:U+0-FF,U+131,U+2000-206F,U+20AC}
+:root{--soft:#f0eee6;--clay:#d97757;--ink:#141413;--mut:#5e5d59}
+body{margin:0;width:1200px;height:630px;background:#faf9f5;color:var(--ink);overflow:hidden;position:relative}
+h1{margin:0;padding:76px 80px 0;font:400 92px/1.05 "Source Serif 4",Georgia,serif;letter-spacing:-.015em}
+p{margin:26px 0 0;padding:0 80px;font:400 38px/1.35 "Source Serif 4",Georgia,serif;color:var(--mut)}
+svg{position:absolute;left:0;bottom:0;width:1200px;height:215px}
+</style></head><body><h1>Furkan Şenyüz</h1><p>I run contracts on a €345M highway,<br>and build the AI tools that help me do it.</p><svg viewBox="0 0 1440 200" role="img" aria-label="Longitudinal profile of a road: the ground line and the road that crosses it" preserveAspectRatio="none" fill="none">
+<path fill="var(--soft)" d="M0 123.7L12 128.0L24 130.9L36 132.0L48 131.1L60 128.6L72 125.2L84 121.7L96 118.9L108 117.2L120 116.6L132 116.9L144 117.4L156 117.4L168 116.7L180 115.1L192 112.9L204 110.5L216 108.7L228 107.9L240 108.2L252 109.3L264 110.8L276 111.6L288 111.0L300 108.6L312 104.1L324 97.9L336 90.7L348 83.3L360 76.6L372 71.1L384 66.8L396 63.7L408 61.2L420 58.9L432 56.6L444 54.1L456 51.9L468 50.7L480 50.9L492 53.1L504 57.5L516 63.6L528 70.8L540 78.2L552 84.8L564 90.1L576 93.7L588 95.8L600 97.0L612 97.8L624 99.0L636 100.9L648 103.4L660 106.2L672 108.9L684 110.9L696 112.1L708 112.7L720 113.1L732 114.4L744 117.3L756 122.6L768 130.7L780 141.0L792 153.0L804 165.2L816 176.5L828 185.6L840 191.7L852 194.7L864 194.7L876 192.2L888 188.0L900 182.6L912 176.5L924 169.7L936 162.1L948 153.6L960 144.1L972 134.0L984 123.8L996 114.2L1008 106.0L1020 99.7L1032 95.7L1044 93.8L1056 93.4L1068 93.7L1080 94.1L1092 93.9L1104 93.0L1116 91.6L1128 90.0L1140 88.9L1152 88.8L1164 89.8L1176 91.7L1188 93.9L1200 95.7L1212 96.5L1224 95.7L1236 93.3L1248 89.8L1260 85.9L1272 82.5L1284 80.2L1296 79.4L1308 80.3L1320 82.4L1332 85.1L1344 87.8L1356 90.0L1368 91.6L1380 92.9L1392 94.3L1404 96.5L1416 99.9L1428 104.6L1440 110.3L1440 200L0 200Z"></path>
+<path vector-effect="non-scaling-stroke" stroke="var(--clay)" stroke-width="1.2" opacity="0.5" d="M12 128.0V100.4M24 130.9V99.7M36 132.0V99.0M48 131.1V98.3M60 128.6V97.6M72 125.2V96.9M84 121.7V96.2M96 118.9V95.5M108 117.2V94.7M120 116.6V94.0M132 116.9V93.3M144 117.4V92.5M156 117.4V91.8M168 116.7V91.1M180 115.1V90.4M192 112.9V89.7M204 110.5V89.0M216 108.7V88.3M228 107.9V87.6M240 108.2V87.0M252 109.3V86.4M264 110.8V85.8M276 111.6V85.2M288 111.0V84.6M300 108.6V84.1M312 104.1V83.6M324 97.9V83.1M336 90.7V82.7M360 76.6V81.9M372 71.1V81.5M384 66.8V81.2M396 63.7V80.9M408 61.2V80.7M420 58.9V80.5M432 56.6V80.3M444 54.1V80.2M456 51.9V80.1M468 50.7V80.0M480 50.9V80.0M492 53.1V80.0M504 57.5V80.1M516 63.6V80.2M528 70.8V80.3M564 90.1V80.9M576 93.7V81.2M588 95.8V81.5M600 97.0V81.9M612 97.8V82.3M624 99.0V82.7M636 100.9V83.1M648 103.4V83.6M660 106.2V84.1M672 108.9V84.6M684 110.9V85.2M696 112.1V85.8M708 112.7V86.4M720 113.1V87.0M732 114.4V87.6M744 117.3V88.3M756 122.6V89.0M768 130.7V89.7M960 144.1V101.0M972 134.0V101.6M984 123.8V102.2M996 114.2V102.8M1032 95.7V104.4M1044 93.8V104.9M1056 93.4V105.3M1068 93.7V105.7M1080 94.1V106.1M1092 93.9V106.5M1104 93.0V106.8M1116 91.6V107.1M1128 90.0V107.3M1140 88.9V107.5M1152 88.8V107.7M1164 89.8V107.8M1176 91.7V107.9M1188 93.9V108.0M1200 95.7V108.0M1212 96.5V108.0M1224 95.7V107.9M1236 93.3V107.8M1248 89.8V107.7M1260 85.9V107.5M1272 82.5V107.3M1284 80.2V107.1M1296 79.4V106.8M1308 80.3V106.5M1320 82.4V106.1M1332 85.1V105.7M1344 87.8V105.3M1356 90.0V104.9M1368 91.6V104.4M1380 92.9V103.9M1392 94.3V103.4M1404 96.5V102.8"></path>
+<path vector-effect="non-scaling-stroke" stroke="var(--mut)" stroke-width="1.6" d="M0 123.7L12 128.0L24 130.9L36 132.0L48 131.1L60 128.6L72 125.2L84 121.7L96 118.9L108 117.2L120 116.6L132 116.9L144 117.4L156 117.4L168 116.7L180 115.1L192 112.9L204 110.5L216 108.7L228 107.9L240 108.2L252 109.3L264 110.8L276 111.6L288 111.0L300 108.6L312 104.1L324 97.9L336 90.7L348 83.3L360 76.6L372 71.1L384 66.8L396 63.7L408 61.2L420 58.9L432 56.6L444 54.1L456 51.9L468 50.7L480 50.9L492 53.1L504 57.5L516 63.6L528 70.8L540 78.2L552 84.8L564 90.1L576 93.7L588 95.8L600 97.0L612 97.8L624 99.0L636 100.9L648 103.4L660 106.2L672 108.9L684 110.9L696 112.1L708 112.7L720 113.1L732 114.4L744 117.3L756 122.6L768 130.7L780 141.0L792 153.0L804 165.2L816 176.5L828 185.6L840 191.7L852 194.7L864 194.7L876 192.2L888 188.0L900 182.6L912 176.5L924 169.7L936 162.1L948 153.6L960 144.1L972 134.0L984 123.8L996 114.2L1008 106.0L1020 99.7L1032 95.7L1044 93.8L1056 93.4L1068 93.7L1080 94.1L1092 93.9L1104 93.0L1116 91.6L1128 90.0L1140 88.9L1152 88.8L1164 89.8L1176 91.7L1188 93.9L1200 95.7L1212 96.5L1224 95.7L1236 93.3L1248 89.8L1260 85.9L1272 82.5L1284 80.2L1296 79.4L1308 80.3L1320 82.4L1332 85.1L1344 87.8L1356 90.0L1368 91.6L1380 92.9L1392 94.3L1404 96.5L1416 99.9L1428 104.6L1440 110.3"></path>
+<path vector-effect="non-scaling-stroke" stroke="var(--ink)" stroke-width="3" d="M790 91.0V150.9M825 93.1V183.6M860 95.2V195.0M895 97.3V185.0M930 99.4V166.0"></path>
+<path vector-effect="non-scaling-stroke" stroke="var(--clay)" stroke-width="5" d="M0 101.0L12 100.4L24 99.7L36 99.0L48 98.3L60 97.6L72 96.9L84 96.2L96 95.5L108 94.7L120 94.0L132 93.3L144 92.5L156 91.8L168 91.1L180 90.4L192 89.7L204 89.0L216 88.3L228 87.6L240 87.0L252 86.4L264 85.8L276 85.2L288 84.6L300 84.1L312 83.6L324 83.1L336 82.7L348 82.3L360 81.9L372 81.5L384 81.2L396 80.9L408 80.7L420 80.5L432 80.3L444 80.2L456 80.1L468 80.0L480 80.0L492 80.0L504 80.1L516 80.2L528 80.3L540 80.5L552 80.7L564 80.9L576 81.2L588 81.5L600 81.9L612 82.3L624 82.7L636 83.1L648 83.6L660 84.1L672 84.6L684 85.2L696 85.8L708 86.4L720 87.0L732 87.6L744 88.3L756 89.0L768 89.7L780 90.4L792 91.1L804 91.8L816 92.5L828 93.3L840 94.0L852 94.7L864 95.5L876 96.2L888 96.9L900 97.6L912 98.3L924 99.0L936 99.7L948 100.4L960 101.0L972 101.6L984 102.2L996 102.8L1008 103.4L1020 103.9L1032 104.4L1044 104.9L1056 105.3L1068 105.7L1080 106.1L1092 106.5L1104 106.8L1116 107.1L1128 107.3L1140 107.5L1152 107.7L1164 107.8L1176 107.9L1188 108.0L1200 108.0L1212 108.0L1224 107.9L1236 107.8L1248 107.7L1260 107.5L1272 107.3L1284 107.1L1296 106.8L1308 106.5L1320 106.1L1332 105.7L1344 105.3L1356 104.9L1368 104.4L1380 103.9L1392 103.4L1404 102.8L1416 102.2L1428 101.6L1440 101.0"></path>
+</svg></body></html>

@@ -1,11 +1,11 @@
-const CACHE = 'fs-v123';
+const CACHE = 'fs-v124';
 const ASSETS = [
   '/',
   'CV_FS_2026.pdf',
   'profile.jpg',
   'three.min.js',
   'world.js',
-  'tools3.js',
+
   'fonts/instrument-sans-latin.woff2',
   'fonts/instrument-sans-latin-ext.woff2'
 ];

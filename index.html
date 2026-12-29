@@ -143,9 +143,10 @@ html:not(.mo) .fin{display:none}
 .pic svg{display:block;width:100%;height:auto;overflow:visible}
 .tx{padding:0 clamp(18px,2vw,28px) clamp(20px,2vw,28px)}
 .tx h3{font-size:clamp(20px,1.75vw,24px);line-height:1.15;letter-spacing:-.025em;overflow-wrap:break-word}:lang(de) .tx h3,:lang(sr) .tx h3,:lang(de) .stats dt{hyphens:auto}.a .tx h3{font-size:clamp(27px,2.9vw,40px)}
-.tx p{margin-top:6px;line-height:1.4}.a .tx p{font-size:clamp(17px,1.5vw,20px)}
+.tx p{margin-top:6px;line-height:1.4}:lang(de) .tx p{hyphens:auto}.a .tx p{font-size:clamp(17px,1.5vw,20px)}
 .tx .k{color:var(--mut);font-size:15px}.a .tx .k{color:var(--nightmut)}
 .tx a{font-weight:600}
+.tx .fig b{display:block;font-size:clamp(28px,2.3vw,34px);font-weight:600;letter-spacing:-.035em;line-height:1.1;font-variant-numeric:tabular-nums}.tx .fig{margin-top:12px}.a .tx .fig{margin-top:16px}.a .tx .fig b{color:var(--road);font-size:clamp(46px,5vw,68px);line-height:1}.a .tx .fig span{display:block;margin-top:4px}
 .t button.hit{position:absolute;inset:0;background:none;border:0;border-radius:30px;width:100%}
 .t button.hit:focus-visible{outline-offset:-6px}
 .lt{fill:none;stroke:#6b6b73;stroke-width:1.6}.lt.on{fill:var(--road);stroke:none}
@@ -180,7 +181,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .t3 .plan{justify-content:flex-end;padding:0 clamp(18px,2vw,28px) 4px}.t3 .plan>canvas{inset:0 0 40px;height:calc(100% - 40px)}.t3 .plan input{position:relative;max-width:none}
 .t3 .ipc,.t3 .off{flex-direction:row;gap:0;align-items:stretch}.t3 .ipc button,.t3 .off button{position:relative;flex:1;max-width:none;aspect-ratio:auto;background:none;border-radius:20px;padding:0}.t3 .ipc button:focus-visible,.t3 .off button:focus-visible{outline-offset:-8px}
 .t3 .boq div{position:absolute;inset:0;display:block}.t3 .boq span{position:absolute;left:0;top:0;padding:0;background:none!important;color:var(--ink)!important;font-size:16px;white-space:nowrap}
-.t3 .pic+.tx{padding-top:16px}
+.t3 .t:not(.a):not(.b) .pic{flex:none}.t3 .pic+.tx{padding-top:16px}
 
 /* ask */
 .askb{background:var(--c1)}.ask{display:flex;gap:8px;max-width:780px;margin-top:clamp(24px,3vw,40px);padding:9px 9px 9px 26px;background:var(--bg);border-radius:999px;box-shadow:0 10px 40px rgba(0,0,0,.07)}
@@ -260,11 +261,11 @@ h1{font-size:clamp(32px,min(11.4vw,6.6svh),56px)}:lang(de) h1{font-size:clamp(30
 
 <section class="band" id="projects"><div class="w"><h2 data-i="tH">The tools I build</h2>
 <div class="bento">
-<article class="t a"><div class="pic"><svg id="let" viewBox="0 0 560 452" aria-hidden="true"></svg><button type="button" class="hit" onclick="P.next()" aria-label="Show another claim" data-i-al="tNext"></button></div><div class="tx"><h3 data-i="p1t">Document Control (DCC)</h3><p data-i="p1">Finds every letter of one claim among 24,000.</p><p class="k">RAG, Gemini, pgvector</p></div></article>
+<article class="t a"><div class="pic"><svg id="let" viewBox="0 0 560 452" aria-hidden="true"></svg><button type="button" class="hit" onclick="P.next()" aria-label="Show another claim" data-i-al="tNext"></button></div><div class="tx"><h3 data-i="p1t">Document Control (DCC)</h3><p data-i="p1">Finds every letter of one claim.</p><p class="fig"><b data-i="n1">31,018</b> <span data-i="n1c">PDF files: letters and their attachments</span></p><p class="k">RAG, Gemini, pgvector</p></div></article>
 <article class="t b"><div class="pic plan"><svg id="gan" viewBox="0 0 560 170" aria-hidden="true"></svg><input type="range" id="dd" min="0" max="100" value="58" aria-label="Move the data date" data-i-al="tDate" oninput="P.plan(this.value)"></div><div class="tx"><h3 data-i="p7t">Planning and Reports</h3><p data-i="p7">Site progress updates the plan, then the weekly and monthly reports.</p><p class="k">Primavera P6, Python</p></div></article>
 <article class="t"><div class="pic ipc" id="ipc"></div><div class="tx"><h3 data-i="p3t">Payment Certificates (IPC)</h3><p data-i="p3">Bills only what is approved.</p><p class="k">Python, Excel</p></div></article>
 <article class="t"><div class="pic rad"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="sg" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="var(--road)" stop-opacity="0"/><stop offset="1" stop-color="var(--road)" stop-opacity=".55"/></linearGradient></defs><g fill="none" stroke="var(--edge)" stroke-width="1.5"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="64" opacity=".6"/><circle cx="100" cy="100" r="32" opacity=".6"/></g><g class="sw"><path d="M100 100L52 16.900A96 96 0 0 1 148 16.900Z" fill="url(#sg)"/><path d="M100 100L148 16.900" stroke="var(--road)" stroke-width="3" stroke-linecap="round"/></g><g fill="var(--edge)"><circle cx="62" cy="58" r="5"/><circle cx="46" cy="112" r="5"/><circle cx="84" cy="152" r="5"/><circle cx="128" cy="166" r="5"/><circle cx="118" cy="78" r="5"/><circle cx="168" cy="122" r="5"/><circle cx="96" cy="30" r="5"/><circle cx="70" cy="128" r="5"/></g><circle class="hitb" cx="150" cy="62" r="8" style="animation-delay:.3s"/><circle class="hitb" cx="136" cy="126" r="8" style="animation-delay:1.650s"/></svg></div><div class="tx"><h3 data-i="p8t">Tender Radar</h3><p data-i="p8">Scans new tenders and picks the right ones.</p><p class="k">Python</p></div></article>
-<article class="t"><div class="pic boq"><em aria-hidden="true">€</em><div><span style="--f:2" data-i="bL">Labour</span><span style="--f:3" data-i="bP">Plant</span><span style="--f:4" data-i="bM">Material</span></div></div><div class="tx"><h3 data-i="p5t">BOQ and Unit Price Analysis</h3><p data-i="p5">Breaks each unit price into labour, plant and material.</p><p class="k">Python, Excel</p></div></article>
+<article class="t"><div class="pic boq"><em aria-hidden="true">€</em><div><span style="--f:2" data-i="bL">Labour</span><span style="--f:3" data-i="bP">Plant</span><span style="--f:4" data-i="bM">Material</span></div></div><div class="tx"><h3 data-i="p5t">BOQ and Unit Price Analysis</h3><p class="fig"><b>406</b> <span data-i="n5c">analyses from 779 price lines in 5 tenders</span></p><p class="k">Python, Excel</p></div></article>
 <article class="t"><div class="pic doc"><svg viewBox="0 0 230 170" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><g fill="var(--paper)" stroke="var(--ink)" stroke-width="2.500" id="pile"></g><path d="M112 88h26M129 78l11 10-11 10" stroke="var(--road)" stroke-width="4.500"/><rect x="156" y="42" width="70" height="92" rx="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.500"/><path d="M168 62h46M168 78h46M168 94h46" stroke="var(--edge)" stroke-width="5"/><path d="M168 114h26" stroke="var(--road)" stroke-width="7"/></svg></div><div class="tx"><h3 data-i="p4t">Tender Documents</h3><p data-i="p4">A full tender file in, a short brief out.</p><p class="k">LLM, RAG</p></div></article>
 <article class="t b"><div class="pic off" id="off"></div><div class="tx"><h3 data-i="o1t">Virtual Office</h3><p data-i="o1">AI agents prepare. A person approves.</p><p class="k"><span data-i="dev">QubiOps, in development</span>. Python. <a href="https://qubiops.com" target="_blank" rel="noopener">qubiops.com</a></p></div></article>
 </div></div></section>
@@ -403,10 +404,9 @@ const LANGS=["en","tr","sr","de"],X={"nExp":["Experience","Deneyim","Iskustvo","
 "tLight":["Light","Açık","Svetla","Hell"],
 "close":["Close","Kapat","Zatvori","Schließen"],
 "langL":["Language","Dil","Jezik","Sprache"],
-"p1":["Finds every letter of one claim among 24,000.","24.000 yazı içinden bir talebin bütün yazışmalarını bulur.","Pronalazi sve dopise jednog zahteva među 24.000.","Findet alle Schreiben eines Nachtrags unter 24.000."],
+"p1":["Finds every letter of one claim.","Bir talebin bütün yazışmalarını bulur.","Pronalazi sve dopise jednog zahteva.","Findet alle Schreiben eines Nachtrags."],
 "p3":["Bills only what is approved.","Yalnızca onaylananı hakedişe koyar.","Fakturiše samo odobreno.","Rechnet nur Genehmigtes ab."],
 "p4":["A full tender file in, a short brief out.","Koca ihale dosyasından kısa bir özet.","Ceo tender unutra, kratak sažetak napolje.","Ganze Unterlagen rein, Kurzfassung raus."],
-"p5":["Breaks each unit price into labour, plant and material.","Her birim fiyatı işçilik, makine ve malzemeye ayırır.","Deli svaku jediničnu cenu na rad, mašine i materijal.","Zerlegt jeden Einheitspreis in Lohn, Gerät und Material."],
 "o1":["AI agents prepare. A person approves.","Yapay zekâ ajanları hazırlar, insan onaylar.","AI agenti pripremaju. Čovek odobrava.","KI-Agenten bereiten vor. Ein Mensch gibt frei."],
 "p7t":["Planning and Reports","Planlama ve Raporlama","Planiranje i izveštaji","Planung und Berichte"],
 "p7":["Site progress updates the plan, then the weekly and monthly reports.","Saha ilerlemesi programa, oradan haftalık ve aylık rapora geçer.","Napredak sa gradilišta ide u plan, pa u nedeljne i mesečne izveštaje.","Baufortschritt fließt in den Plan, dann in Wochen- und Monatsberichte."],
@@ -421,6 +421,9 @@ const LANGS=["en","tr","sr","de"],X={"nExp":["Experience","Deneyim","Iskustvo","
 "nAI":["AI tools","Yapay zekâ","AI alati","KI-Tools"],
 "tH":["The tools I build","Geliştirdiğim araçlar","Alati koje pravim","Werkzeuge, die ich baue"],
 "askH":["Ask my assistant","Asistanıma sor","Pitajte mog asistenta","Fragen Sie meinen Assistenten"],
+"n1":["31,018","31.018","31.018","31.018"],
+"n1c":["PDF files: letters and their attachments","PDF: yazılar ve ekleri","PDF fajlova: dopisi i njihovi prilozi","PDF-Dateien: Schreiben und Anlagen"],
+"n5c":["analyses from 779 price lines in 5 tenders","analiz, 5 ihalenin 779 fiyat satırından","analiza iz 779 cenovnih stavki sa 5 tendera","Analysen aus 779 Preiszeilen von 5 Ausschreibungen"],
 "tdy":["2024 to today","2024’ten bugüne","Od 2024. do danas","2024 bis heute"],
 "tNext":["Show another claim","Başka bir talebi göster","Prikaži drugi zahtev","Anderen Nachtrag zeigen"],
 "tDate":["Move the data date","Güncelleme tarihini kaydır","Pomerite datum preseka","Stichtag verschieben"],
@@ -542,7 +545,7 @@ async function start(){try{
   redraw();stage.classList.add("on");if(R3)startTools()}
 if(mo){new IntersectionObserver(es=>{seen=es[0].isIntersecting;wake()}).observe(stage);addEventListener("scroll",wake,{passive:true});document.addEventListener("visibilitychange",wake);pos=goal();paint(0)}
 addEventListener("resize",redraw);new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
-{const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)roll(e.target)}),{threshold:.9});all(".stats dd").forEach(e=>o.observe(e))}
+{const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)roll(e.target)}),{threshold:.9});all(".stats dd,.fig b").forEach(e=>o.observe(e))}
 if(document.readyState==="complete")start();else addEventListener("load",start);
 /* the tools */
 /* what the seven models show; the same buttons drive the drawn version when there is no WebGL */

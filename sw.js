@@ -1,7 +1,7 @@
-const CACHE = 'fs-v125';
+const CACHE = 'fs-v127';
 const ASSETS = [
   '/',
-  'CV_FS_2026.pdf',
+  'Furkan_Senyuz_CV_2027.pdf',
   'profile.jpg',
   'three.min.js',
   'world.js',

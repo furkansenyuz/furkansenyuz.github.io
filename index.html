@@ -141,42 +141,6 @@ html:not(.mo) .fin{display:none}
 
 /* tools */
 .sub{margin-top:14px;font-size:clamp(18px,1.7vw,22px);color:var(--mut)}
-.bento{margin-top:clamp(30px,4vw,56px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.t{--cd:var(--c1);display:flex;flex-direction:column;background:var(--cd);border-radius:32px;overflow:hidden}.t.c2{--cd:var(--c2)}.t.c3{--cd:var(--c3)}.t.c4{--cd:var(--c5)}.t.w{--cd:var(--c4)}.t.a{--cd:var(--night);color:#f5f5f4}
-.t.a,.t.w{grid-column:1/-1;flex-direction:row-reverse;align-items:center}.t.a .pic{flex:1.25}.t.a .tx,.t.w .tx{flex:1;padding:clamp(24px,3.4vw,52px)}.t.w .pic{flex:1.1}
-.pic{flex:1;display:flex;align-items:center;justify-content:center;padding:clamp(20px,3vw,44px) clamp(18px,3vw,44px) clamp(16px,2vw,28px)}.t.a .pic,.t.w .pic{padding:clamp(24px,3.4vw,52px)}
-.scr{width:100%;max-width:560px;background:var(--win);color:var(--ink);border-radius:20px;padding:16px 18px 18px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 18px 50px rgba(20,24,40,.13);font-size:16px;line-height:1.3;position:relative;overflow:hidden}
-.t:not(.a):not(.w) .scr{min-height:292px}
-.hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.hd b{flex:1;min-width:0;font-size:17px;letter-spacing:-.015em}.smp{font-size:13px;color:var(--mut);background:var(--soft);border-radius:99px;padding:3px 10px;white-space:nowrap}
-.ic{flex:none;width:20px;height:20px}
-.ok{flex:none;width:22px;height:22px}.ok circle{fill:var(--good)}.ok path{fill:none;stroke:var(--win);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.ok.no circle{fill:var(--err)}
-.ask1{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 16px;border-radius:14px;background:var(--soft);font-weight:500}.ask1 .ic{color:var(--mut)}
-.ans{margin-top:14px;font-size:clamp(19px,1.8vw,23px);line-height:1.25;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
-.chn{list-style:none;margin:14px 0 0;padding:0}.chn li{display:flex;align-items:center;gap:10px;min-height:44px;border-top:1px solid var(--line)}.chn .ic{color:var(--val)}.chn b{white-space:nowrap}.chn span{margin-left:auto;color:var(--mut);text-align:right}.chn .dr{color:var(--mut)}.chn .dr .ic{color:var(--mut)}
-.gt{display:grid;gap:9px}.gr{display:grid;grid-template-columns:minmax(0,34%) 1fr;align-items:center;min-height:30px}.gr span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:8px}.scr em{display:block;min-width:0}.gr i,.brk i{display:block}.gr i{height:18px;border-radius:6px;margin-left:var(--a);width:var(--w);background:var(--bar)}.gr.cr i{background:var(--road)}.gr.cr span{font-weight:600}
-.lgd{display:flex;align-items:center;gap:8px;margin-top:14px;font-weight:600}.lgd i{width:22px;height:10px;border-radius:4px;background:var(--road)}
-.tr{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr) 22px;gap:8px;align-items:center;min-height:42px;border-top:1px solid var(--line)}.tr>*:nth-child(2),.tr>*:nth-child(3){text-align:right;font-variant-numeric:tabular-nums}.tr b{font-weight:500}.th{border:0;min-height:26px;font-size:14px;color:var(--mut)}.tr.bad{color:var(--err)}.tr.bad b,.tr.bad span{font-weight:600}
-.flg{margin-top:10px;font-weight:600;color:var(--err)}
-.itm{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 16px;border-radius:14px;background:var(--soft);font-weight:600;font-size:18px}.itm b{font-size:26px;letter-spacing:-.03em}
-.brk{margin-top:14px;display:grid;gap:6px}.brk div{display:grid;grid-template-columns:minmax(0,30%) 1fr 30px;gap:10px;align-items:center;min-height:42px}.brk i{height:22px;border-radius:7px;width:var(--w);min-width:12px;background:var(--bar)}.brk div:last-child i{background:var(--road)}.brk b{text-align:right;font-variant-numeric:tabular-nums}
-.src{display:flex;flex-wrap:wrap;gap:6px}.src span{font-size:13px;font-weight:500;border:1px solid var(--line);border-radius:99px;padding:3px 9px}
-.lst{margin-top:8px}.lst li{display:flex;align-items:center;gap:10px;min-height:37px;border-top:1px solid var(--line)}.lst li:first-child{border:0}.lst i{width:9px;height:9px;border-radius:50%;background:var(--bar)}.lst .hit1{font-weight:600}.lst .hit1 i{background:var(--road)}.lst .off1{color:var(--mut)}
-.brf{margin:4px -18px -18px;padding:12px 18px 14px;background:var(--soft);border-top:1px solid var(--line)}.brf p{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:6px}.brf i{height:8px;border-radius:9px;background:var(--bar)}
-.ofl>div{display:flex;align-items:center;gap:10px;min-height:58px;border-top:1px solid var(--line);font-weight:500}.ofl div>span{flex:1;min-width:0}.ofl .ic{color:var(--mut)}.ofl button{margin-left:auto;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px}.ofl .ok{display:none}.ofl [aria-pressed=true]{background:none;padding:0 8px;color:var(--ink)}.ofl [aria-pressed=true] .ok{display:block}.ofl [aria-pressed=true] span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-/* motion: everything is in place without it */
-.mo .scr .s1,.mo .scr .s2,.mo .scr .s3,.mo .scr .s4{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1)}.mo .scr.on :is(.s1,.s2,.s3,.s4){opacity:1;transform:none}.mo .scr.on .s1{transition-delay:.35s}.mo .scr.on .s2{transition-delay:.6s}.mo .scr.on .s3{transition-delay:.85s}.mo .scr.on .s4{transition-delay:1.1s}
-.mo .scr .ask1~.s1{transition-delay:0s}.mo .scr.on .ask1~.s1{transition-delay:1.35s}.mo .scr.on .chn .s2{transition-delay:1.75s}.mo .scr.on .chn .s3{transition-delay:2s}.mo .scr.on .chn .s4{transition-delay:2.25s}
-.mo .typ{clip-path:inset(-4px 100% -4px 0)}.mo .on .typ{clip-path:inset(-4px -4px -4px 0);transition:clip-path 1.1s steps(24)}
-.mo .gr i{transform:scaleX(0);transform-origin:0 50%;background:var(--bar)}.mo .on .gr i{transform:none;transition:transform .6s calc(var(--n)*.12s) cubic-bezier(.2,.8,.2,1),background .5s calc(1s + var(--n)*.16s)}.mo .on .gr.cr i{background:var(--road)}
-.mo .brk i{transform:scaleX(0);transform-origin:0 50%}.mo .on .brk i{transform:none;transition:transform .8s .7s cubic-bezier(.2,.8,.2,1)}
-.mo .tr .ok{opacity:0;transform:scale(.4)}.mo .on .tr .ok{opacity:1;transform:none;transition:opacity .3s .5s,transform .45s .5s cubic-bezier(.2,1.5,.4,1)}.mo .on .tr:nth-child(3) .ok{transition-delay:.65s}.mo .on .tr:nth-child(4) .ok{transition-delay:.95s}.mo .on .tr:nth-child(5) .ok{transition-delay:.8s}
-.mo .lst .off1{color:var(--ink)}.mo .on .lst .off1{color:var(--mut);transition:color .5s .6s}
-
-.tx{padding:0 clamp(20px,3vw,44px) clamp(24px,3vw,40px)}.tx h3{font-size:clamp(23px,2.2vw,30px);line-height:1.15;letter-spacing:-.028em;overflow-wrap:break-word}:lang(de) .tx h3,:lang(sr) .tx h3,:lang(de) .stats dt{hyphens:auto}.a .tx h3{font-size:clamp(29px,3.4vw,46px)}
-.tx p{margin-top:8px;line-height:1.42;font-size:clamp(17px,1.35vw,19px);text-wrap:pretty}:lang(de) .tx p:not(.k){hyphens:auto}
-.tx .k{color:var(--mut);font-size:15px}.a .tx .k{color:var(--nightmut)}.tx a{font-weight:600}
-.tx .fig b{display:block;font-size:clamp(32px,3vw,44px);font-weight:600;letter-spacing:-.035em;line-height:1.1;font-variant-numeric:tabular-nums}.tx .fig{margin-top:14px}.a .tx .fig{margin-top:22px}.a .tx .fig b{color:var(--road);font-size:clamp(46px,5vw,68px);line-height:1}.a .tx .fig span{display:block;margin-top:4px}
-
 /* ask */
 .askb{background:var(--c1)}.ask{display:flex;gap:8px;max-width:780px;margin-top:clamp(24px,3vw,40px);padding:9px 9px 9px 26px;background:var(--bg);border-radius:999px;box-shadow:0 10px 40px rgba(0,0,0,.07)}
 .ask input{flex:1;height:52px;border:0;background:none;font-size:19px;outline:0}.ask:focus-within{outline:3px solid var(--road);outline-offset:2px}
@@ -203,7 +167,7 @@ input::placeholder,textarea::placeholder{color:var(--mut);opacity:1}
 .edu li{display:grid;grid-template-columns:128px minmax(0,1.6fr) minmax(0,1fr);gap:2px 24px;padding:17px 0;border-bottom:1px solid var(--line)}.edu li>:nth-child(2){font-weight:600}.edu li>:not(:nth-child(2)){color:var(--mut)}
 .edb .edu:first-of-type{margin-top:26px}.mo-b{min-height:50px;margin-top:12px;padding:0;background:none;border:0;font-weight:600;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--road);text-decoration-thickness:2px}
 .end{background:var(--road);color:var(--onroad)}.end p{margin-top:16px;font-size:clamp(18px,1.9vw,24px)}.end .btn{background:var(--onroad);color:#fff}.end .ln{text-decoration-color:currentColor}.end :focus-visible{outline-color:var(--onroad)}
-.end .th{margin-top:clamp(48px,7vw,90px);min-height:44px;padding:0;background:none;border:0;font-size:16px;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.end .th{color:inherit;font-family:inherit;margin-top:clamp(48px,7vw,90px);min-height:44px;padding:0;background:none;border:0;font-size:16px;font-weight:500;text-decoration:underline;text-underline-offset:4px}
 
 /* assistant, message box, cookies */
 .chatw{position:fixed;right:20px;bottom:20px;width:min(410px,calc(100vw - 32px));height:min(570px,calc(100dvh - 40px));background:var(--bg);border:1px solid var(--line);border-radius:28px;box-shadow:0 24px 70px rgba(0,0,0,.24);display:none;flex-direction:column;overflow:hidden;z-index:40}.chatw.act{display:flex}
@@ -219,29 +183,43 @@ input::placeholder,textarea::placeholder{color:var(--mut);opacity:1}
 .cook{position:fixed;left:16px;right:16px;bottom:16px;margin:0 auto;width:fit-content;max-width:calc(100% - 32px);background:var(--bg);border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 40px rgba(0,0,0,.14);padding:12px 14px 12px 20px;display:none;align-items:center;gap:10px 20px;font-size:15px;z-index:30}.cook.shw{display:flex}
 .c-act{display:flex;gap:8px;flex:none}.c-act button{min-height:44px;border-radius:999px;padding:0 16px;border:1px solid var(--edge);background:none;font-weight:600}
 
-@media (max-width:900px){.t.a,.t.w{flex-direction:column;align-items:stretch}.t.a .pic,.t.w .pic,.t.a .tx,.t.w .tx{flex:none}}
+
 @media (max-width:700px){
 .mo .hero::before{background:linear-gradient(180deg,var(--tint) 36%,transparent 56%)}
 h1{font-size:clamp(32px,min(11.4vw,6.6svh),56px)}:lang(de) h1{font-size:clamp(30px,min(10vw,6.6svh),52px)}:lang(tr) h1{font-size:clamp(28px,min(9.2vw,6.6svh),50px)}.acts .btn{padding:0 22px}.acts{gap:8px 20px}.mo .rail{gap:2px}.rail button{min-width:46px}.nav .w{gap:10px}.nav nav{font-size:15px;gap:12px}.me span,.nav .dk{display:none}
-.bento{gap:14px;grid-template-columns:minmax(0,1fr)}.t{border-radius:26px}.pic,.t.a .pic,.t.w .pic{padding:16px 14px}.tx,.t.a .tx,.t.w .tx{padding:4px 20px 24px}.scr{border-radius:16px}.t:not(.a):not(.w) .scr{min-height:0}
-.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ml{grid-template-columns:minmax(0,1fr);gap:14px}.world{padding:60px 0}.ofl button{padding:0 13px}.ofl div>span{hyphens:auto;overflow-wrap:anywhere}:lang(de) .a .tx h3{font-size:27px}.map .lb{font-size:13px;stroke-width:3}.map .d{display:none}.fab{width:56px;padding:0;justify-content:center;right:16px;bottom:max(16px,env(safe-area-inset-bottom))}.fab span{display:none}.fab.up{transform:translateY(-68px)}.map{margin:24px -20px 0}.map .lb{display:none}.map .ar{stroke-width:.9}.map .dt circle{r:2}
+
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ml{grid-template-columns:minmax(0,1fr);gap:14px}.world{padding:60px 0}.map .lb{font-size:13px;stroke-width:3}.map .d{display:none}.fab{width:56px;padding:0;justify-content:center;right:16px;bottom:max(16px,env(safe-area-inset-bottom))}.fab span{display:none}.fab.up{transform:translateY(-68px)}.map{margin:24px -20px 0}.map .lb{display:none}.map .ar{stroke-width:.9}.map .dt circle{r:2}
 .edu li{grid-template-columns:minmax(0,1fr)}.job button{gap:3px 12px}
 .band{padding-top:60px;padding-bottom:60px}
 
 .cook{flex-direction:column;align-items:stretch;gap:8px;padding:14px 16px}.c-act button{flex:1}
 .mo .ride{height:560svh}}
+/* the tools: one picture each */
+.tools{margin-top:clamp(30px,4vw,56px);display:grid;gap:20px}
+.tool{position:relative;overflow:hidden;border-radius:36px;background:var(--c1);height:560px}
+.tool.d{background:var(--night);color:#f5f5f4;height:auto}.tool.p{background:var(--c3);height:700px}.tool.p .say{width:55%}.tool.u{background:var(--c2)}.tool.r{background:var(--c5);height:600px}.tool.o{background:var(--soft);height:330px}
+.tool .say{position:relative;z-index:1;width:42%;padding:clamp(30px,4.2vw,56px) 0 0 clamp(26px,4.2vw,56px)}
+.tool h3{font-size:clamp(17px,1.5vw,20px);line-height:1.25;letter-spacing:-.015em}
+.tool .big{margin-top:12px;font-size:clamp(27px,3.1vw,42px);line-height:1.08;font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+.tool .k{margin-top:18px;font-size:16px;line-height:1.4;color:var(--mut)}.tool a{font-weight:600;color:var(--ink)}
+.tool .num{margin-top:28px;line-height:1.35}.tool .num b{display:block;font-size:clamp(46px,5.4vw,76px);line-height:1;font-weight:600;letter-spacing:-.045em;font-variant-numeric:tabular-nums}.tool .num span{display:block;margin-top:8px}
+.tool .pc{position:absolute;inset:0}.tool canvas{display:block;position:absolute;left:0;top:0;width:100%;height:100%}
+.tool.d .say{width:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;padding-right:clamp(26px,4.2vw,56px)}.tool.d .say>div{flex:1 1 0;max-width:620px}.tool.d .num{flex:0 0 280px;margin:0}.tool.d .num b{color:var(--road)}
+.tool.d .pc{position:relative;inset:auto;height:540px;margin-top:36px}.tool.d .k{color:var(--nightmut);margin:0;padding:18px clamp(26px,4.2vw,56px) 26px}
+.tnote{margin-top:18px;font-size:15px;color:var(--mut)}
+@media (max-width:760px){.tools{gap:14px}.tool:not(#x){height:auto;border-radius:28px}.tool:not(#x) .say{display:block;width:auto;padding:28px 22px 0}.tool .big{font-size:28px}.tool .k{margin-top:12px}.tool .num{margin-top:18px}.tool.d .num{margin-top:22px}.tool .pc,.tool.d .pc{position:relative;inset:auto;height:360px;margin-top:20px}.tool.d .pc{height:450px}.tool.d .k{padding:14px 22px 24px}.tool.p .pc{height:400px}.tool.r .pc{height:430px}.tool.o .pc{height:190px}}
 @media print{.fab,.nav,.ask,.chips,.chatw,.mod,.cook,.end,.mo-b,.rail,canvas{display:none!important}.mo .ride,.mo .stage{height:auto;position:static}.mo .stop,.mo .hero{position:static;opacity:1}[hidden]{display:block!important}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="w"><a class="me" href="#top" aria-label="Furkan Şenyüz"><img src="profile.jpg" width="72" height="72" alt=""><span>Furkan Şenyüz</span></a><nav>
-<a href="#experience" data-i="nExp">Experience</a><a class="dk" href="#projects" data-i="nAI">AI tools</a><a class="dk" href="#education" data-i="nEdu">Education</a><a href="CV_FS_2026.pdf" target="_blank" rel="noopener">CV</a><a href="#contact" data-i="mTitle" onclick="P.cont(event)">Contact</a>
+<a href="#experience" data-i="nExp">Experience</a><a class="dk" href="#projects" data-i="nAI">AI tools</a><a class="dk" href="#education" data-i="nEdu">Education</a><a href="Furkan_Senyuz_CV_2027.pdf" target="_blank" rel="noopener">CV</a><a href="#contact" data-i="mTitle" onclick="P.cont(event)">Contact</a>
 <select id="langSel" aria-label="Language" data-i-al="langL" onchange="P.lang(this.value)"><option value="en">EN</option><option value="tr">TR</option><option value="sr">SR</option><option value="de">DE</option></select></nav></div></header>
 <main id="main">
 <div class="ride" id="ride"><div class="stage" id="stage"><canvas id="cv" aria-hidden="true"></canvas>
 <div class="hero" id="top"><div class="w"><p class="who" data-i="who">Project Controls &amp; Contracts Manager</p><p class="who2"><span data-i="who2">FIDIC, Planning &amp; Claims</span><span data-i="who3">Building AI &amp; RAG Systems for Construction</span></p><h1><span data-i="lead">I run highway contracts.</span> <span class="hb" data-i="leadB">I build the AI that helps.</span></h1>
-<div class="acts"><a class="btn" href="#contact" onclick="P.cont(event)" data-i="contactBtn">Let’s connect</a><a class="ln" href="CV_FS_2026.pdf" target="_blank" rel="noopener" data-i="cv">Download CV</a></div></div><button type="button" class="dn" onclick="P.drive(1)" aria-label="Start the drive" data-i-al="dn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--bg)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5.500 12.500L12 19l6.500-6.500"/></svg></button></div>
+<div class="acts"><a class="btn" href="#contact" onclick="P.cont(event)" data-i="contactBtn">Let’s connect</a><a class="ln" href="Furkan_Senyuz_CV_2027.pdf" target="_blank" rel="noopener" data-i="cv">Download CV</a></div></div><button type="button" class="dn" onclick="P.drive(1)" aria-label="Start the drive" data-i-al="dn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--bg)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5.500 12.500L12 19l6.500-6.500"/></svg></button></div>
 <article class="stop" data-k="1"><div class="w"><p class="yr">2016 – 2018</p><h3 data-i="j5n">Residential project, Istanbul</h3><p class="val" data-i="j5v">100 units</p><canvas aria-hidden="true"></canvas></div></article>
 <article class="stop" data-k="2"><div class="w"><p class="yr">2018 – 2019</p><h3 data-i="j4n">Northern Marmara Motorway</h3><p class="val" data-i="j4v">$500M</p><canvas aria-hidden="true"></canvas></div></article>
 <article class="stop" data-k="3"><div class="w"><p class="yr">2019</p><h3 data-i="j3n">Malkara–Çanakkale Motorway</h3><p class="val" data-i="j3v"></p><canvas aria-hidden="true"></canvas></div></article>
@@ -254,8 +232,8 @@ h1{font-size:clamp(32px,min(11.4vw,6.6svh),56px)}:lang(de) h1{font-size:clamp(30
 </div></div>
 <section class="exp" id="experience"><div class="w" style="padding-bottom:clamp(64px,8vw,110px)"><h2 data-i="nExp">Experience</h2><dl class="stats"><div><dt data-i="st1">In civil engineering</dt><dd data-i="st1n">Since 2016</dd></div><div><dt data-i="st2">Project value</dt><dd data-i="st2n">Nearly €2B</dd></div><div><dt data-i="st3">Tender countries</dt><dd>20+</dd></div><div><dt data-i="st4">Motorways</dt><dd>4</dd></div></dl>
 <div class="jobs">
-<div class="job"><h3><button type="button" id="jh0" aria-expanded="true" aria-controls="jb0" onclick="P.job(0)"><b data-i="j0n">Kuzmin–Sremska Rača Highway</b><span class="v" data-i="j0v">€345M</span><span class="m" data-i="j0m">Project Controls &amp; Contracts Manager, Taşyapı. March 2024 to present</span><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11h14"/><path class="pv" d="M11 4v14"/></svg></button></h3><div class="jb" id="jb0" role="region" aria-labelledby="jh0"><p data-i="j0a">Run payment certificates (IPC), variation orders and subcontracts. Report progress to the Ministry and the Engineer.</p><p data-i="j0b">Prepare extension-of-time (EOT) and cost claims, backed by Primavera P6 schedules.</p></div></div>
-<div class="job"><h3><button type="button" id="jh1" aria-expanded="false" aria-controls="jb1" onclick="P.job(1)"><b data-i="j1n">Tenders in 20+ countries to date</b><span class="v" data-i="j1v"></span><span class="m" data-i="j1m">Senior Tendering &amp; Project Controls Specialist, Taşyapı, Belgrade. August 2021 to March 2024</span><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11h14"/><path class="pv" d="M11 4v14"/></svg></button></h3><div class="jb" id="jb1" role="region" aria-labelledby="jh1" hidden><p data-i="j1a">Worked on tenders from bid documents and BOQ to cost estimate.</p><p data-i="j1b">Managed contract claims, budgets and planning. Administered contracts under the FIDIC Yellow Book 1999.</p></div></div>
+<div class="job"><h3><button type="button" id="jh0" aria-expanded="true" aria-controls="jb0" onclick="P.job(0)"><b data-i="j0n">Kuzmin–Sremska Rača Highway</b><span class="v" data-i="j0v">€345M</span><span class="m" data-i="j0m">Project Controls &amp; Contracts Manager, Taşyapı. March 2024 to present</span><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11h14"/><path class="pv" d="M11 4v14"/></svg></button></h3><div class="jb" id="jb0" role="region" aria-labelledby="jh0"><p data-i="j0a">Prepared 24 payment certificates (IPC) to date. Manage subcontractor payments, variation orders and subcontracts. Report progress to the Ministry and the Engineer.</p><p data-i="j0b">Prepare extension-of-time (EOT) and cost claims, backed by Primavera P6 schedules.</p></div></div>
+<div class="job"><h3><button type="button" id="jh1" aria-expanded="false" aria-controls="jb1" onclick="P.job(1)"><b data-i="j1t">Tenders across Europe and Central Asia</b><span class="v" data-i="j1v"></span><span class="m" data-i="j1m">Senior Tendering &amp; Project Controls Specialist, Taşyapı, Belgrade. August 2021 to March 2024</span><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11h14"/><path class="pv" d="M11 4v14"/></svg></button></h3><div class="jb" id="jb1" role="region" aria-labelledby="jh1" hidden><p data-i="j1a">Prepared full tender files, from BOQ to cost estimate.</p><p data-i="j1b">Managed contract claims, budgets and planning. Administered contracts under the FIDIC Yellow Book 1999.</p></div></div>
 <div class="job"><h3><button type="button" id="jh2" aria-expanded="false" aria-controls="jb2" onclick="P.job(2)"><b data-i="j2n">Aydın–Denizli Motorway</b><span class="v" data-i="j2v">€1.14B</span><span class="m" data-i="j2m">Planning &amp; Cost Control Chief, Fernas. January to August 2021</span><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11h14"/><path class="pv" d="M11 4v14"/></svg></button></h3><div class="jb" id="jb2" role="region" aria-labelledby="jh2" hidden><p data-i="j2a">Built the TILOS master plan for all major works.</p><p data-i="j2b">Prepared the budget, tracked performance with earned value and set up the reporting.</p></div></div>
 <div class="job"><h3><button type="button" id="jh3" aria-expanded="false" aria-controls="jb3" onclick="P.job(3)"><b data-i="j3n">Malkara–Çanakkale Motorway</b><span class="v" data-i="j3v"></span><span class="m" data-i="j3m">Technical Office Chief, Limak. August to November 2019</span><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11h14"/><path class="pv" d="M11 4v14"/></svg></button></h3><div class="jb" id="jb3" role="region" aria-labelledby="jh3" hidden><p data-i="j3a">Set up the technical office from scratch, with its reporting and site-tracking systems.</p><p data-i="j3b">Created the master plan for earthworks, structures and pavement.</p></div></div>
 <div class="job"><h3><button type="button" id="jh4" aria-expanded="false" aria-controls="jb4" onclick="P.job(4)"><b data-i="j4n">Northern Marmara Motorway</b><span class="v" data-i="j4v">$500M</span><span class="m" data-i="j4m">Planning &amp; Cost Control Engineer, Limak. January 2018 to August 2019</span><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11h14"/><path class="pv" d="M11 4v14"/></svg></button></h3><div class="jb" id="jb4" role="region" aria-labelledby="jh4" hidden><p data-i="j4a">Prepared the master plan, with resource-based schedules for tunnels and prefabricated beams.</p><p data-i="j4b">Calculated unit costs, material needs and margins in Microsoft AX. Managed payments for all steel bridges.</p></div></div>
@@ -263,14 +241,14 @@ h1{font-size:clamp(32px,min(11.4vw,6.6svh),56px)}:lang(de) h1{font-size:clamp(30
 </div><ul class="sk" aria-label="Skills and tools" data-i-al="skL"><li>FIDIC</li><li data-i="skC">Claims</li><li data-i="skI">Payment certificates</li><li>Primavera P6</li><li>TILOS</li><li>Power BI</li><li>Microsoft AX</li><li>Python</li><li>SQL</li><li>RAG</li><li data-i="skE">Turkish, English (C1)</li></ul></div></section>
 
 <section class="band" id="projects"><div class="w"><h2 data-i="tH">The tools I build</h2><p class="sub" data-i="tSub">Built in Python with Claude Code.</p>
-<div class="bento">
-<article class="t a"><div class="pic"><div class="scr" role="img" data-i-al="p1A"><div class="hd"><b data-i="zD">Letters</b><span class="smp" data-i="zS">Sample screen</span></div><div class="ask1"><svg class="ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="5.500"/><path d="M13.200 13.200L17 17"/></svg><span class="typ" data-i="zQ">Was notice given in time?</span></div><p class="ans s1" data-i="zA">Yes. Notice was given on day 12 of 28.</p><ol class="chn"><li class="s2"><svg class="ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 4.500h15v11h-15ZM2.500 5l7.500 6 7.500-6"/></svg><b data-i="zL1">Letter 101</b><span data-i="zN1">Delay notice</span></li><li class="s3"><svg class="ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 4.500h15v11h-15ZM2.500 5l7.500 6 7.500-6"/></svg><b data-i="zL2">Letter 104</b><span data-i="zN2">Engineer’s reply</span></li><li class="s4 dr"><svg class="ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 4.500h15v11h-15ZM2.500 5l7.500 6 7.500-6"/></svg><b data-i="zL3">Draft</b><span data-i="zN3">Our answer</span></li></ol></div></div><div class="tx"><h3 data-i="p1t">Document Control (DCC)</h3><p data-i="p1">Finds every letter of one claim. Links each answer to its source.</p><p class="fig"><b data-i="n1">31,018</b> <span data-i="n1c">PDF files: letters and their attachments</span></p><p class="k">RAG, Claude API, pgvector</p></div></article>
-<article class="t c1"><div class="pic"><div class="scr" role="img" data-i-al="p7A"><div class="hd"><b data-i="zP">Programme</b><span class="smp" data-i="zS">Sample screen</span></div><div class="gt"><div class="gr cr"><span data-i="zG1">Earthworks</span><em><i style="--a:0%;--w:30%;--n:0"></i></em></div><div class="gr"><span data-i="zG2">Culverts</span><em><i style="--a:18%;--w:26%;--n:1"></i></em></div><div class="gr cr"><span data-i="zG3">Bridge</span><em><i style="--a:30%;--w:34%;--n:2"></i></em></div><div class="gr"><span data-i="zG4">Drainage</span><em><i style="--a:44%;--w:24%;--n:3"></i></em></div><div class="gr cr"><span data-i="zG5">Asphalt</span><em><i style="--a:64%;--w:36%;--n:4"></i></em></div></div><p class="lgd"><i></i><span data-i="zC">Critical path</span></p></div></div><div class="tx"><h3 data-i="p7t">Planning and Reports</h3><p data-i="p7">Reads P6 and recalculates the critical path. Prepares the weekly and monthly reports.</p><p class="k">Primavera P6, Python</p></div></article>
-<article class="t c2"><div class="pic"><div class="scr" role="img" data-i-al="p3A"><div class="hd"><b data-i="zI">Certificate</b><span class="smp" data-i="zS">Sample screen</span></div><div class="tb"><div class="tr th"><span></span><span data-i="zB">Book</span><span data-i="zT">Claimed</span><span></span></div><div class="tr"><span data-i="zR1">Excavation</span><b>420</b><b>420</b><svg class="ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.300l2.800 2.800 5.400-6"/></svg></div><div class="tr"><span data-i="zR2">Subbase</span><b>180</b><b>180</b><svg class="ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.300l2.800 2.800 5.400-6"/></svg></div><div class="tr bad"><span data-i="zR3">Concrete</span><b>96</b><b>104</b><svg class="ok no" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M10 5.500v5.500M10 14v.1"/></svg></div><div class="tr"><span data-i="zR4">Asphalt</span><b>250</b><b>250</b><svg class="ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.300l2.800 2.800 5.400-6"/></svg></div></div><p class="flg s4" data-i="zF">Concrete: 8 more than the book</p></div></div><div class="tx"><h3 data-i="p3t">Payment Certificates (IPC)</h3><p data-i="p3">Checks each certificate against the measurement book and approved inspections.</p><p class="k">Python, Excel</p></div></article>
-<article class="t c3"><div class="pic"><div class="scr" role="img" data-i-al="p5A"><div class="hd"><b data-i="zM">Unit price</b><span class="smp" data-i="zS">Sample screen</span></div><div class="itm"><span data-i="zW">1 cubic metre of concrete</span><b>100</b></div><div class="brk"><div class="s1"><span data-i="bL">Labour</span><em><i style="--w:20%"></i></em><b>20</b></div><div class="s2"><span data-i="bP">Plant</span><em><i style="--w:15%"></i></em><b>15</b></div><div class="s3"><span data-i="bM">Material</span><em><i style="--w:65%"></i></em><b>65</b></div></div></div></div><div class="tx"><h3 data-i="p5t">BOQ and Unit Price Analysis</h3><p class="fig"><b>406</b> <span data-i="n5c">analyses from 779 price lines in 5 tenders</span></p><p class="k">Claude, Python, Excel</p></div></article>
-<article class="t c4"><div class="pic"><div class="scr" role="img" data-i-al="p8A"><div class="hd"><b data-i="zO">Today’s notices</b><span class="smp" data-i="zS">Sample screen</span></div><div class="src"><span>TED</span><span>World Bank</span><span>EBRD</span><span>UK</span></div><ul class="lst"><li class="off1"><i></i><span data-i="zU1">School roof</span></li><li class="hit1"><i></i><span data-i="zU2">Motorway section</span></li><li class="off1"><i></i><span data-i="zU3">Office furniture</span></li><li class="off1"><i></i><span data-i="zU4">Street lights</span></li></ul><div class="brf s3"><b data-i="zK">Brief</b><p><span data-i="zK1">Similar projects</span><i style="width:38%"></i></p><p><span data-i="zK2">Turnover</span><i style="width:26%"></i></p><p><span data-i="zK3">Deadline</span><i style="width:32%"></i></p></div></div></div><div class="tx"><h3 data-i="p8t">Tender Radar and Briefs</h3><p data-i="p8">Scans TED, World Bank, EBRD and UK notices every day. Turns a tender file into a short brief.</p><p class="k">Claude, Python</p></div></article>
-<article class="t w"><div class="pic"><div class="scr" role="group" data-i-al="o1A"><div class="hd"><b data-i="o1t">Virtual Office</b><span class="smp" data-i="zS">Sample screen</span></div><div class="ofl"><div class="s1"><svg class="ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 2.500h7.500l3.500 3.500v11.500h-11ZM7.500 9.500h5M7.500 13h5"/></svg><span data-i="zV1">Monthly report</span><button type="button" aria-pressed="true" onclick="P.ok(this)"><svg class="ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.300l2.800 2.800 5.400-6"/></svg><span data-i="tOk">Approve</span></button></div><div class="s2"><svg class="ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 2.500h7.500l3.500 3.500v11.500h-11ZM7.500 9.500h5M7.500 13h5"/></svg><span data-i="zV2">Payment check</span><button type="button" aria-pressed="false" onclick="P.ok(this)"><svg class="ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.300l2.800 2.800 5.400-6"/></svg><span data-i="tOk">Approve</span></button></div><div class="s3"><svg class="ic" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 2.500h7.500l3.500 3.500v11.500h-11ZM7.500 9.500h5M7.500 13h5"/></svg><span data-i="zV3">Tender brief</span><button type="button" aria-pressed="false" onclick="P.ok(this)"><svg class="ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.300l2.800 2.800 5.400-6"/></svg><span data-i="tOk">Approve</span></button></div></div></div></div><div class="tx"><h3 data-i="o1t">Virtual Office</h3><p data-i="o1">AI agents prepare. A person approves.</p><p class="k"><span data-i="dev">QubiOps, in development</span>. Python. <a href="https://qubiops.com" target="_blank" rel="noopener">qubiops.com</a></p></div></article>
-</div></div></section>
+<div class="tools">
+<article class="tool d"><div class="say"><div><h3 data-i="p1t">Document Control (DCC)</h3><p class="big" data-i="p1">Ask a question. Get the answer and the letters behind it.</p></div><p class="num"><b data-i="n1">31,018</b><span data-i="n1c">PDF files, letters and attachments. One dot for each.</span></p></div><div class="pc" data-pic="dots" role="img" data-i-al="p1A"><canvas aria-hidden="true"></canvas><div hidden><i data-i="zQ">Was notice given in time?</i><i data-i="zA">Yes, on day 12 of 28.</i><i data-i="zN1">Delay notice</i><i data-i="zN2">Engineer’s reply</i><i data-i="zN3">Our answer</i></div></div><p class="k">RAG, Claude API, pgvector</p></article>
+<article class="tool i"><div class="say"><h3 data-i="p3t">Payment Certificates (IPC)</h3><p class="big" data-i="p3">Finds the line that does not match the measurement book.</p><p class="k">Python, Excel</p></div><div class="pc" data-pic="sheet" role="img" data-i-al="p3A"><canvas aria-hidden="true"></canvas><div hidden><i data-i="zR3">Concrete</i><i data-i="zB">Book</i><i data-i="zT">Claimed</i></div></div></article>
+<article class="tool p"><div class="say"><h3 data-i="p7t">Planning and Reports</h3><p class="big" data-i="p7">Reads the P6 programme and draws it along the road.</p><p class="k" data-i="p7k">Critical path, weekly and monthly reports</p></div><div class="pc" data-pic="road" role="img" data-i-al="p7A"><canvas aria-hidden="true"></canvas><div hidden><i data-i="zG1">Earthworks</i><i data-i="zG2">Subbase</i><i data-i="zG5">Asphalt</i><i data-i="zToday">Today</i></div></div></article>
+<article class="tool u"><div class="say"><h3 data-i="p5t">BOQ and Unit Price Analysis</h3><p class="big" data-i="p5">Splits every price into labour, plant and material.</p><p class="num"><b>406</b><span data-i="n5c">analyses from 5 tenders</span></p></div><div class="pc" data-pic="cube" role="img" data-i-al="p5A"><canvas aria-hidden="true"></canvas><div hidden><i data-i="bL">Labour</i><i data-i="bP">Plant</i><i data-i="bM">Material</i></div></div></article>
+<article class="tool r"><div class="say"><h3 data-i="p8t">Tender Radar and Briefs</h3><p class="big" data-i="p8">Scans new tenders every day. Turns a thick file into a short brief.</p><p class="k" data-i="p8k">TED, World Bank, EBRD, UK</p></div><div class="pc" data-pic="stream" role="img" data-i-al="p8A"><canvas aria-hidden="true"></canvas><div hidden><i data-i="zU2">Motorway section</i><i data-i="zK1">Similar projects</i><i data-i="zK2">Turnover</i><i data-i="zK3">Deadline</i></div></div></article>
+<article class="tool o"><div class="say"><h3 data-i="o1t">Virtual Office</h3><p class="big" data-i="o1">AI agents prepare. A person approves.</p><p class="k"><span data-i="dev">QubiOps, in development</span>. <a href="https://qubiops.com" target="_blank" rel="noopener">qubiops.com</a></p></div><div class="pc" data-pic="desk" role="img" data-i-al="o1A"><canvas aria-hidden="true"></canvas></div></article>
+</div><p class="tnote" data-i="tNote">The values in the pictures are examples.</p></div></section>
 
 <section class="band askb"><div class="w"><h2 data-i="askH">Ask my assistant</h2>
 <form class="ask" onsubmit="P.askForm(event)"><input type="text" id="heroq" autocomplete="off" aria-label="Ask about my work" data-i-al="askPh" placeholder="Ask about my work" data-i-ph="askPh"><button class="go" aria-label="Send question" data-i-al="askGo"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5"/></svg></button></form>
@@ -283,7 +261,7 @@ h1{font-size:clamp(32px,min(11.4vw,6.6svh),56px)}:lang(de) h1{font-size:clamp(30
 <section class="band edb" id="education"><div class="w"><h2 data-i="secE">Education and credentials</h2><ul class="edu"><li><span>2026</span><span data-i="e1">Machine Learning Specialization</span><span>DeepLearning.AI, Stanford Online</span></li><li><span>2026</span><span data-i="e7">The Arbitration of International Disputes</span><span>Leiden University</span></li><li><span>2023</span><span data-i="e4">International Construction Contracts &amp; Claims</span><span>İTÜ</span></li><li><span>2018</span><span data-i="e6">Oracle Primavera P6 Advanced</span><span>Akım Müh., Oracle Partner</span></li><li><span>2011 – 2016</span><span data-i="e9">BSc Civil Engineering, a semester early</span><span>Muğla Sıtkı Koçman University, Erasmus, Szczecin</span></li></ul><ul class="edu" id="edu2" style="margin-top:0" hidden><li><span>2023</span><span data-i="e3">Project Management Expertise</span><span>İTÜ</span></li><li><span>2026</span><span data-i="e12">Data Science &amp; Machine Learning Bootcamp</span><span>Türkiye AI Academy, Huawei HSD</span></li><li><span>2026</span><span data-i="e10">AI &amp; Machine Learning Data Analysis School</span><span>YÖK, Marmara, ODTÜ, İTÜ, Boğaziçi</span></li><li><span>2026</span><span data-i="e2">Python for Everybody</span><span>University of Michigan</span></li><li><span>2019</span><span data-i="e5">TILOS Linear Project Management</span><span>Grid Group</span></li></ul>
 <button type="button" class="mo-b" id="mo" data-i="more" aria-expanded="false" aria-controls="edu2" onclick="P.more()">Show five more</button></div></section>
 
-<section class="band end" id="contact"><div class="w"><h2 data-i="cT">Let’s talk</h2><p data-i="lead2">Concrete holds the road up. Code tells you when it’s done.</p><div class="acts"><button type="button" class="btn" onclick="P.cont(event)" data-i="fSend">Send a message</button><a class="ln" href="https://www.linkedin.com/in/furkansenyuz" target="_blank" rel="noopener">LinkedIn</a><a class="ln" href="https://github.com/furkansenyuz" target="_blank" rel="noopener">GitHub</a><a class="ln" href="CV_FS_2026.pdf" target="_blank" rel="noopener" data-i="cv">Download CV</a></div><button type="button" class="th" id="themeBtn" onclick="P.theme()">Dark</button></div></section>
+<section class="band end" id="contact"><div class="w"><h2 data-i="cT">Let’s talk</h2><p data-i="lead2">Concrete holds the road up. Code tells you when it’s done.</p><div class="acts"><button type="button" class="btn" onclick="P.cont(event)" data-i="fSend">Send a message</button><a class="ln" href="https://www.linkedin.com/in/furkansenyuz" target="_blank" rel="noopener">LinkedIn</a><a class="ln" href="https://github.com/furkansenyuz" target="_blank" rel="noopener">GitHub</a><a class="ln" href="Furkan_Senyuz_CV_2027.pdf" target="_blank" rel="noopener" data-i="cv">Download CV</a></div><button type="button" class="th" id="themeBtn" onclick="P.theme()">Dark</button></div></section>
 </main>
 <div class="chatw" id="chatw" role="dialog" aria-labelledby="chatT"><div class="chat-h"><span id="chatT" data-i="chatT">AI assistant</span><button type="button" class="x" onclick="P.chat(false)" aria-label="Close" data-i-al="close">×</button></div>
 <div class="msgs" id="msgs" role="log" aria-live="polite" tabindex="0"><div class="msg bot" data-i="chatGreet">Hello! I’m Furkan’s AI assistant. Ask me anything about his projects or experience.</div></div>
@@ -298,6 +276,7 @@ h1{font-size:clamp(32px,min(11.4vw,6.6svh),56px)}:lang(de) h1{font-size:clamp(30
 <div class="cook" id="cook" role="region" aria-label="Cookies"><span data-i="cookieText">Cookies are used for anonymous traffic analytics only.</span><div class="c-act"><button type="button" onclick="P.cons(false)" data-i="decline">Decline</button><button type="button" onclick="P.cons(true)" data-i="accept">Accept</button></div></div>
 <button type="button" class="fab" id="fab" onclick="P.chat(true)" aria-haspopup="dialog" aria-label="Ask my assistant" data-i-al="askH"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--bg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5a7.5 7.5 0 0 1 7.5-7.5h1a7.5 7.5 0 0 1 0 15H5.2l1.1-2.6A7.4 7.4 0 0 1 4 11.5Z"/><path d="M12 8.2l.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9Z" fill="var(--bg)" stroke="none"/></svg><span data-i="askH">Ask my assistant</span></button>
 <script>
+function onSubmit(t){P.sub(t)}
 function onErr(){P.formErr()}
 window.P=(function(){
 const API="https://portfolio-backend-hu1r.onrender.com/chat";
@@ -321,12 +300,12 @@ const LANGS=["en","tr","sr","de"],X={"nExp":["Experience","Deneyim","Iskustvo","
 "j0n":["Kuzmin–Sremska Rača Highway","Kuzmin–Sremska Rača Otoyolu","Autoput Kuzmin–Sremska Rača","Autobahn Kuzmin–Sremska Rača"],
 "j0v":["€345M","€345 milyon","€345 mil.","€345 Mio."],
 "j0m":["Project Controls & Contracts Manager, Taşyapı. March 2024 to present","Proje Kontrol ve Sözleşme Müdürü, Taşyapı. Mart 2024’ten bugüne","Rukovodilac kontrole projekata i ugovora, Taşyapı. Mart 2024. do danas","Leiter Projektcontrolling & Vertragsmanagement, Taşyapı. März 2024 bis heute"],
-"j0a":["Run payment certificates (IPC), variation orders and subcontracts. Report progress to the Ministry and the Engineer.","Hakedişleri (IPC), iş değişikliklerini ve taşeron sözleşmelerini yürütüyorum. İlerlemeyi Bakanlığa ve Mühendis’e raporluyorum.","Privremene situacije (IPC), izmene radova i ugovori sa podizvođačima. Izveštaji o napretku za Ministarstvo i Inženjera.","Abschlagsrechnungen (IPC), Leistungsänderungen und Verträge mit Nachunternehmern. Fortschrittsberichte an Ministerium und Engineer."],
+"j0a":["Prepared 24 payment certificates (IPC) to date. Manage subcontractor payments, variation orders and subcontracts. Report progress to the Ministry and the Engineer.","Bugüne dek 24 hakediş (IPC) hazırladım. Taşeron ödemelerini, iş değişikliklerini ve taşeron sözleşmelerini yürütüyorum. İlerlemeyi Bakanlığa ve Mühendis’e raporluyorum.","Do danas pripremljene 24 privremene situacije (IPC). Plaćanja i ugovori sa podizvođačima, izmene radova. Izveštaji o napretku za Ministarstvo i Inženjera.","Bisher 24 Abschlagsrechnungen (IPC) erstellt. Zahlungen und Verträge mit Nachunternehmern, Leistungsänderungen. Fortschrittsberichte an Ministerium und Engineer."],
 "j0b":["Prepare extension-of-time (EOT) and cost claims, backed by Primavera P6 schedules.","Süre uzatımı (EOT) ve maliyet taleplerini Primavera P6 programlarına dayandırarak hazırlıyorum.","Zahtevi za produženje roka (EOT) i dodatne troškove, zasnovani na planovima u Primaveri P6.","Nachträge für Bauzeit (EOT) und Mehrkosten, gestützt auf Terminpläne in Primavera P6."],
 "j1n":["Tenders in 20+ countries to date","Bugüne dek 20’den fazla ülkede ihale","Do danas tenderi u više od 20 zemalja","Bis heute Ausschreibungen in über 20 Ländern"],
 "j1v":["","","",""],
 "j1m":["Senior Tendering & Project Controls Specialist, Taşyapı, Belgrade. August 2021 to March 2024","Kıdemli İhale ve Proje Kontrol Uzmanı, Taşyapı, Belgrad. Ağustos 2021 – Mart 2024","Viši specijalista za tendere i kontrolu projekata, Taşyapı, Beograd. Avgust 2021 – mart 2024.","Senior-Spezialist Ausschreibung & Projektcontrolling, Taşyapı, Belgrad. August 2021 bis März 2024"],
-"j1a":["Worked on tenders from bid documents and BOQ to cost estimate.","İhalelerde evrak incelemesinden metraja (BOQ) ve maliyet tahminine kadar çalıştım.","Rad na tenderima, od dokumentacije i predmera do procene troškova.","Arbeit an Ausschreibungen, von den Unterlagen über das Leistungsverzeichnis bis zur Kostenschätzung."],
+"j1a":["Prepared full tender files, from BOQ to cost estimate.","İhale dosyalarını metrajdan (BOQ) maliyet tahminine kadar baştan sona hazırladım.","Izrada kompletnih tenderskih ponuda, od predmera (BOQ) do procene troškova.","Vollständige Angebotsunterlagen, vom Leistungsverzeichnis (BOQ) bis zur Kostenschätzung."],
 "j1b":["Managed contract claims, budgets and planning. Administered contracts under the FIDIC Yellow Book 1999.","Hak taleplerini, bütçeyi ve planlamayı yönettim. FIDIC Yellow Book 1999 sözleşmelerinin idaresini yaptım.","Ugovorni zahtevi, budžeti i planiranje. Administracija ugovora po FIDIC Yellow Book 1999.","Claims, Budgets und Terminplanung. Vertragsadministration nach FIDIC Yellow Book 1999."],
 "j2n":["Aydın–Denizli Motorway","Aydın–Denizli Otoyolu","Autoput Aydın–Denizli","Autobahn Aydın–Denizli"],
 "j2v":["€1.14B","€1,14 milyar","€1,14 mlrd","€1,14 Mrd."],
@@ -398,13 +377,14 @@ const LANGS=["en","tr","sr","de"],X={"nExp":["Experience","Deneyim","Iskustvo","
 "tLight":["Light","Açık","Svetla","Hell"],
 "close":["Close","Kapat","Zatvori","Schließen"],
 "langL":["Language","Dil","Jezik","Sprache"],
-"p1":["Finds every letter of one claim. Links each answer to its source.","Bir talebin bütün yazışmalarını bulur. Her cevabı kaynak yazıya bağlar.","Pronalazi sve dopise jednog zahteva. Svaki odgovor vodi do izvora.","Findet alle Schreiben eines Nachtrags. Jede Antwort führt zur Quelle."],
-"p3":["Checks each certificate against the measurement book and approved inspections.","Hakedişi ölçüm defteri ve onaylı kontrollerle karşılaştırır.","Poredi svaku situaciju sa građevinskom knjigom i odobrenim pregledima.","Gleicht jede Rechnung mit Aufmaß und freigegebenen Prüfungen ab."],
-"o1":["AI agents prepare. A person approves.","Yapay zekâ ajanları hazırlar, insan onaylar.","AI agenti pripremaju. Čovek odobrava.","KI-Agenten bereiten vor. Ein Mensch gibt frei."],
+"p1":["Ask a question. Get the answer and the letters behind it.","Soruyu sor, cevap dayandığı yazılarla gelsin.","Postavite pitanje. Stižu odgovor i dopisi iza njega.","Eine Frage. Die Antwort kommt mit den Schreiben dahinter."],
+"p3":["Finds the line that does not match the measurement book.","Ölçüm defterine uymayan satırı bulur.","Pronalazi stavku koja se ne slaže sa građevinskom knjigom.","Findet die Zeile, die nicht zum Aufmaß passt."],
+"p5":["Splits every price into labour, plant and material.","Her fiyatı işçilik, makine ve malzemeye ayırır.","Rastavlja svaku cenu na rad, mašine i materijal.","Zerlegt jeden Preis in Lohn, Gerät und Material."],
+"o1":["AI agents prepare. A person approves.","Yapay zekâ ajanları hazırlar, insan onaylar.","AI agenti pripremaju. Čovek odobrava.","KI-Agenten bereiten vor. Ein Mensch gibt frei."],
 "p7t":["Planning and Reports","Planlama ve Raporlama","Planiranje i izveštaji","Planung und Berichte"],
-"p7":["Reads P6 and recalculates the critical path. Prepares the weekly and monthly reports.","P6 programını okur, kritik yolu yeniden hesaplar. Haftalık ve aylık raporu hazırlar.","Čita P6 i ponovo računa kritični put. Priprema nedeljne i mesečne izveštaje.","Liest P6 und berechnet den kritischen Weg neu. Erstellt Wochen- und Monatsberichte."],
+"p7":["Reads the P6 programme and draws it along the road.","P6 programını okur, yol boyunca çizer.","Čita P6 plan i crta ga duž trase.","Liest den P6-Plan und zeichnet ihn entlang der Strecke."],
 "p8t":["Tender Radar and Briefs","İhale Radarı ve Özetleri","Radar i sažeci tendera","Ausschreibungsradar"],
-"p8":["Scans TED, World Bank, EBRD and UK notices every day. Turns a tender file into a short brief.","TED, Dünya Bankası, EBRD ve İngiltere ilanlarını her gün tarar. İhale dosyasını kısa bir nota çevirir.","Svakog dana prati TED, Svetsku banku, EBRD i britanske tendere. Od dokumentacije pravi kratak sažetak.","Durchsucht täglich TED, Weltbank, EBRD und britische Meldungen. Macht aus den Unterlagen eine Kurzfassung."],
+"p8":["Scans new tenders every day. Turns a thick file into a short brief.","Yeni ihaleleri her gün tarar. Kalın dosyayı kısa bir nota çevirir.","Svakog dana prati nove tendere. Od debelog fajla pravi kratak sažetak.","Durchsucht täglich neue Ausschreibungen. Macht aus dicken Unterlagen eine Kurzfassung."],
 "skC":["Claims","Hak talebi","Odštetni zahtevi","Nachträge"],
 "skI":["Payment certificates","Hakediş","Privremene situacije","Abschlagsrechnungen"],
 "skL":["Skills and tools","Yetkinlikler ve araçlar","Veštine i alati","Kenntnisse und Werkzeuge"],
@@ -421,46 +401,25 @@ const LANGS=["en","tr","sr","de"],X={"nExp":["Experience","Deneyim","Iskustvo","
 "mMe":["Montenegro","Karadağ","Crna Gora","Montenegro"],
 "mXk":["Kosovo","Kosova","Kosovo","Kosovo"],
 "mMk":["N. Macedonia","K. Makedonya","S. Makedonija","Nordmazedonien"],
-"zS":["Sample screen","Örnek ekran","Primer ekrana","Beispielansicht"],
-"zD":["Letters","Yazışmalar","Dopisi","Schreiben"],
 "zQ":["Was notice given in time?","Bildirim süresinde yapıldı mı?","Da li je rok ispoštovan?","Kam die Anzeige rechtzeitig?"],
-"zA":["Yes. Notice was given on day 12 of 28.","Evet. Bildirim 28 günün 12. gününde yapılmış.","Da. Obaveštenje je dato 12. dana od 28.","Ja. Die Anzeige kam an Tag 12 von 28."],
-"zL1":["Letter 101","Yazı 101","Dopis 101","Schreiben 101"],
-"zL2":["Letter 104","Yazı 104","Dopis 104","Schreiben 104"],
-"zL3":["Draft","Taslak","Nacrt","Entwurf"],
+"zA":["Yes, on day 12 of 28.","Evet, 28 günün 12. gününde.","Da, 12. dana od 28.","Ja, an Tag 12 von 28."],
 "zN1":["Delay notice","Gecikme bildirimi","Obaveštenje","Anzeige"],
 "zN3":["Our answer","Bizim cevabımız","Naš odgovor","Unsere Antwort"],
-"p1A":["Sample screen: a question about a notice, a short answer and the three letters behind it","Örnek ekran: bildirimle ilgili bir soru, kısa cevabı ve dayandığı üç yazı","Primer ekrana: pitanje o obaveštenju, kratak odgovor i tri dopisa","Beispielansicht: eine Frage, eine kurze Antwort und die drei Schreiben dahinter"],
-"zP":["Programme","İş programı","Plan radova","Terminplan"],
-"zC":["Critical path","Kritik yol","Kritični put","Kritischer Weg"],
-"zG2":["Culverts","Menfezler","Propusti","Durchlässe"],
-"zG3":["Bridge","Köprü","Most","Brücke"],
+"p1A":["Thousands of dots, one for each file. A question dims them and three linked letters light up with the answer.","Her dosya için bir nokta, binlerce nokta. Soru gelince hepsi kararır, birbirine bağlı üç yazı cevapla birlikte aydınlanır.","Hiljade tačaka, po jedna za svaki fajl. Na pitanje se zatamne, a tri povezana dopisa zasvetle sa odgovorom.","Tausende Punkte, einer je Datei. Auf eine Frage werden sie dunkel, drei verbundene Schreiben leuchten mit der Antwort auf."],
+"zG2":["Subbase","Alttemel","Tampon","Tragschicht"],
 "zG5":["Asphalt","Asfalt","Asfalt","Asphalt"],
-"p7A":["Sample screen: a bar chart with the critical path highlighted","Örnek ekran: kritik yolu vurgulanmış çubuk grafik","Primer ekrana: gantogram sa istaknutim kritičnim putem","Beispielansicht: Balkenplan mit hervorgehobenem kritischem Weg"],
-"zI":["Certificate","Hakediş","Situacija","Rechnung"],
+"p7A":["Programme bars tilt into a time and distance chart, and the road below is built up to today","İş programı çubukları zaman ve mesafe grafiğine döner, alttaki yol bugüne kadar yapılır","Trake plana prelaze u dijagram vreme i put, a put ispod izgrađen je do danas","Balken werden zum Weg-Zeit-Diagramm, die Straße darunter ist bis heute gebaut"],
 "zB":["Book","Defter","Knjiga","Aufmaß"],
 "zT":["Claimed","Hakediş","Situacija","Rechnung"],
-"zR1":["Excavation","Kazı","Iskop","Aushub"],
-"zR2":["Subbase","Alttemel","Tampon","Tragschicht"],
 "zR3":["Concrete","Beton","Beton","Beton"],
-"zR4":["Asphalt","Asfalt","Asfalt","Asphalt"],
-"zF":["Concrete: 8 more than the book","Beton: defterden 8 fazla","Beton: 8 više nego u knjizi","Beton: 8 mehr als im Aufmaß"],
-"p3A":["Sample screen: four lines checked against the measurement book, one flagged","Örnek ekran: ölçüm defteriyle karşılaştırılan dört satır, biri işaretli","Primer ekrana: četiri stavke upoređene sa građevinskom knjigom, jedna označena","Beispielansicht: vier Positionen gegen das Aufmaß geprüft, eine markiert"],
-"zM":["Unit price","Birim fiyat","Jedinična cena","Einheitspreis"],
-"p5A":["Sample screen: the price of one cubic metre of concrete split into labour, plant and material","Örnek ekran: bir metreküp betonun fiyatı işçilik, makine ve malzemeye ayrılmış","Primer ekrana: cena kubika betona podeljena na rad, mašine i materijal","Beispielansicht: Preis für einen Kubikmeter Beton, aufgeteilt in Lohn, Gerät und Material"],
-"zO":["Today’s notices","Bugünün ilanları","Današnji oglasi","Heutige Meldungen"],
-"zU1":["School roof","Okul çatısı","Krov škole","Schuldach"],
+"p3A":["A certificate is scanned and the one line that does not match lifts off the page","Hakediş taranır, uymayan tek satır sayfadan ayrılıp öne çıkar","Situacija se skenira, a jedina stavka koja se ne slaže izdvaja se iz lista","Eine Rechnung wird geprüft, die eine unpassende Zeile hebt sich vom Blatt ab"],
+"p5A":["One cubic metre of concrete opens into three layers: labour, plant and material","Bir metreküp beton üç dilime açılır: işçilik, makine ve malzeme","Kubni metar betona otvara se u tri sloja: rad, mašine i materijal","Ein Kubikmeter Beton öffnet sich in drei Schichten: Lohn, Gerät und Material"],
 "zU2":["Motorway section","Otoyol kesimi","Deonica autoputa","Autobahnabschnitt"],
-"zU3":["Office furniture","Ofis mobilyası","Kancelarijski nameštaj","Büromöbel"],
-"zU4":["Street lights","Sokak lambaları","Ulična rasveta","Straßenlampen"],
-"zK":["Brief","Bilgi notu","Sažetak","Kurzfassung"],
 "zK1":["Similar projects","Benzer işler","Slični projekti","Referenzen"],
 "zK2":["Turnover","Ciro","Promet","Umsatz"],
 "zK3":["Deadline","Son tarih","Rok","Frist"],
-"p8A":["Sample screen: a list of notices, one match and its one-page brief","Örnek ekran: ilan listesi, uygun olan bir ilan ve kısa notu","Primer ekrana: lista oglasa, jedan pogodak i njegov sažetak","Beispielansicht: Meldungen, ein Treffer und seine Kurzfassung"],
-"zV1":["Monthly report","Aylık rapor","Mesečni izveštaj","Monatsbericht"],
-"zV3":["Tender brief","İhale notu","Sažetak tendera","Ausschreibung"],
-"o1A":["Sample screen: work prepared by AI, waiting for a person to approve","Örnek ekran: yapay zekânın hazırladığı, insanın onayını bekleyen işler","Primer ekrana: AI je pripremio posao, čovek odobrava","Beispielansicht: von der KI vorbereitete Arbeit wartet auf Freigabe"],
+"p8A":["A stream of notices passes. One motorway notice leaves it and becomes a one-page brief.","İlanlar akıp geçer. Bir otoyol ilanı ayrılır ve bir sayfalık nota dönüşür.","Oglasi prolaze u nizu. Jedan za autoput izdvaja se i postaje sažetak na jednoj strani.","Meldungen ziehen vorbei. Eine Autobahn löst sich und wird zur Kurzfassung auf einer Seite."],
+"o1A":["Three prepared documents wait for one approval","Hazırlanan üç belge tek bir onayı bekler","Tri pripremljena dokumenta čekaju jedno odobrenje","Drei vorbereitete Dokumente warten auf eine Freigabe"],
 "m3a":["Europe","Avrupa","Evropa","Europa"],
 "m3b":["Caucasus and Central Asia","Kafkasya ve Orta Asya","Kavkaz i Centralna Azija","Kaukasus und Zentralasien"],
 "m3c":["Georgia, Kazakhstan, Kyrgyzstan, Uzbekistan","Gürcistan, Kazakistan, Kırgızistan, Özbekistan","Gruzija, Kazahstan, Kirgistan, Uzbekistan","Georgien, Kasachstan, Kirgisistan, Usbekistan"],
@@ -477,11 +436,9 @@ const LANGS=["en","tr","sr","de"],X={"nExp":["Experience","Deneyim","Iskustvo","
 "mSn":["Senegal","Senegal","Senegal","Senegal"],
 "mKe":["Kenya","Kenya","Kenija","Kenia"],
 "mMu":["Mauritius","Mauritius","Mauricijus","Mauritius"],
-"zG1":["Earthworks","Toprak","Iskop","Erdbau"],
-"zG4":["Drainage","Drenaj","Drenaža","Drainage"],
+"zG1":["Earthworks","Toprak işleri","Zemljani radovi","Erdbau"],
 "zN2":["Engineer’s reply","Mühendis’in cevabı","Odgovor Inženjera","Antwort Engineer"],
-"zW":["1 cubic metre of concrete","1 metreküp beton","1 kubni metar betona","1 Kubikmeter Beton"],
-"zV2":["Payment check","Hakediş kontrolü","Provera situacije","Rechnung"],
+"j1t":["Tenders across Europe and Central Asia","Avrupa ve Orta Asya’da ihaleler","Tenderi širom Evrope i Centralne Azije","Ausschreibungen in Europa und Zentralasien"],
 "st2n":["Nearly €2B","€2 milyar","€2 mlrd","Fast €2 Mrd."],
 "skE":["Turkish, English (C1)","Türkçe, İngilizce (C1)","Turski, engleski (C1)","Türkisch, Englisch (C1)"],
 "nAI":["AI tools","Yapay zekâ","AI alati","KI-Tools"],
@@ -489,13 +446,16 @@ const LANGS=["en","tr","sr","de"],X={"nExp":["Experience","Deneyim","Iskustvo","
 "askH":["Ask my assistant","Asistanıma sor","Pitajte mog asistenta","Fragen Sie meinen Assistenten"],
 "tSub":["Built in Python with Claude Code.","Python ve Claude Code ile yapıldı.","Napravljeno u Pythonu, uz Claude Code.","Gebaut in Python mit Claude Code."],
 "n1":["31,018","31.018","31.018","31.018"],
-"n1c":["PDF files: letters and their attachments","PDF: yazılar ve ekleri","PDF fajlova: dopisi i njihovi prilozi","PDF-Dateien: Schreiben und Anlagen"],
-"n5c":["analyses from 779 price lines in 5 tenders","analiz, 5 ihalenin 779 fiyat satırından","analiza iz 779 cenovnih stavki sa 5 tendera","Analysen aus 779 Preiszeilen von 5 Ausschreibungen"],
+"n1c":["PDF files, letters and attachments. One dot for each.","PDF, yazılar ve ekleri. Her nokta bir dosya.","PDF fajlova, dopisi i prilozi. Svaka tačka je jedan.","PDF-Dateien, Schreiben und Anlagen. Jeder Punkt ist eine."],
+"n5c":["analyses from 5 tenders","analiz, 5 ihaleden","analiza sa 5 tendera","Analysen aus 5 Ausschreibungen"],
 "tdy":["2024 to today","2024’ten bugüne","Od 2024. do danas","2024 bis heute"],
-"tOk":["Approve","Onayla","Odobri","Freigeben"],
 "bL":["Labour","İşçilik","Rad","Lohn"],
 "bP":["Plant","Makine","Mašine","Gerät"],
-"bM":["Material","Malzeme","Materijal","Material"]};
+"bM":["Material","Malzeme","Materijal","Material"],
+"tNote":["The values in the pictures are examples.","Resimlerdeki değerler örnektir.","Vrednosti na slikama su primeri.","Die Werte in den Bildern sind Beispiele."],
+"p7k":["Critical path, weekly and monthly reports","Kritik yol, haftalık ve aylık raporlar","Kritični put, nedeljni i mesečni izveštaji","Kritischer Weg, Wochen- und Monatsberichte"],
+"zToday":["Today","Bugün","Danas","Heute"],
+"p8k":["TED, World Bank, EBRD, UK","TED, Dünya Bankası, EBRD, İngiltere","TED, Svetska banka, EBRD, Velika Britanija","TED, Weltbank, EBRD, Großbritannien"]};
 const $=i=>document.getElementById(i),all=(q,r)=>[...(r||document).querySelectorAll(q)];
 const mem={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 let lang="en";
@@ -615,9 +575,6 @@ if(mo){new IntersectionObserver(es=>{seen=es[0].isIntersecting;wake()}).observe(
 addEventListener("resize",redraw);new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 {const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)roll(e.target)}),{threshold:.9});all(".stats dd,.fig b").forEach(e=>o.observe(e))}
 if(document.readyState==="complete")start();else addEventListener("load",start);
-/* the tools: each screen plays once when it comes into view */
-const ok=b=>b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")!=="true");
-{const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("on")}),{threshold:.45});all(".bento .scr").forEach(e=>o.observe(e))}
 
 const T=k=>X[k][LANGS.indexOf(lang)];
 function setLang(l){lang=l;document.documentElement.lang=l;$("langSel").value=l;
@@ -671,9 +628,133 @@ if(!picked){const c=new AbortController();setTimeout(()=>c.abort(),2500);fetch("
 redraw();if(document.fonts)document.fonts.ready.then(redraw);
 {const m=$("mapBox");if(m.scrollWidth>m.clientWidth)m.scrollLeft=455}
 setTimeout(warm,1500);
-return{drive,ok,lang:l=>{picked=true;mem.set("fs_lang",l);setLang(l)},theme,job,filter,more,ask,askForm,send,chat,cont,cls,sub,cons,formErr};
+return{drive,lang:l=>{picked=true;mem.set("fs_lang",l);setLang(l)},theme,job,filter,more,ask,askForm,send,chat,cont,cls,sub,cons,formErr};
 })();
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+/* the tools: six pictures. pic(c,W,H,p,L,D): p runs 0 to 1, the frame at 1 is the finished picture. L holds the words, D is the dark theme. */
+const TOOLPICS=(()=>{
+const N=31018,OR="#ff4d12",INK="#17171a",cl=x=>x<0?0:x>1?1:x,go=(a,b,p)=>{p=cl((p-a)/(b-a));return p*p*(3-2*p)},out=(a,b,p)=>1-Math.pow(1-cl((p-a)/(b-a)),3),mx=(a,b,t)=>a+(b-a)*t;
+const rng=s=>()=>(s=s*16807%2147483647)/2147483647;
+const F=(c,s,w)=>c.font=(w||600)+" "+s+'px "Instrument Sans",system-ui,sans-serif';
+/* text that shrinks to fit max */
+const txt=(c,s,x,y,size,col,al,max,w)=>{F(c,size,w);if(max){const m=c.measureText(s).width;if(m>max)F(c,size*max/m,w)}c.textAlign=al||"left";c.fillStyle=col;c.fillText(s,x,y)};
+const rr=(c,x,y,w,h,r,f)=>{c.beginPath();c.roundRect(x,y,w,h,r);if(f){c.fillStyle=f;c.fill()}};
+const poly=(c,q,f)=>{c.beginPath();q.forEach((a,i)=>i?c.lineTo(a[0],a[1]):c.moveTo(a[0],a[1]));c.closePath();c.fillStyle=f;c.fill()};
+const lift=(c,b,y,a,fn)=>{c.save();c.shadowColor="rgba(20,22,40,"+a+")";c.shadowBlur=b;c.shadowOffsetY=y;fn();c.restore()};
+const at=(c,x,y,s,r,fn)=>{c.save();c.translate(x,y);c.rotate(r);c.scale(s,s);fn();c.restore()};
+let GR="#d6d6dc";const pap=D=>{GR=D?"#c4c4cc":"#d6d6dc";return D?"#e6e6ea":"#fff"},GD="#a8a8b2";
+
+/* 1. every file is a dot */
+let sky=null;
+const field=(W,H,k)=>{const id=W+"x"+H+"x"+k;if(sky&&sky.id===id)return sky;
+  const e=TOOLPICS.canvas(Math.round(W*k),Math.round(H*k)),g=e.getContext("2d"),n=Math.round(Math.sqrt(N*W/H)),m=Math.ceil(N/n),a=e.width/n,b=e.height/m,r=rng(11),d=Math.min(a,b)*.31,B=[[],[],[],[],[]];
+  for(let i=0;i<N;i++){const x=i%n,y=i/n|0,u=x/n,v=y/m,w=.5+.28*Math.sin(u*7+v*4+1)+.22*Math.sin(u*15-v*9);B[Math.min(4,Math.max(0,Math.floor((w*.75+r()*.45)*4.2)))].push(x,y)}
+  g.fillStyle="#fff";B.forEach((q,i)=>{g.globalAlpha=[.2,.34,.52,.76,1][i];g.beginPath();for(let j=0;j<q.length;j+=2){const x=(q[j]+.5)*a,y=(q[j+1]+.5)*b;g.moveTo(x+d,y);g.arc(x,y,d,0,6.3)}g.fill()});
+  return sky={id,e}};
+const letter=(c,x,y,w,s,hot,dr)=>{const h=w*1.3;if(s<=0)return;at(c,x,y,s,0,()=>{lift(c,40,0,0,()=>{c.shadowColor="rgba(255,77,18,.55)";rr(c,-w/2,-h/2,w,h,w*.06,"#fff")});
+  const u=w/20;rr(c,-w/2+u*2.4,-h/2+u*2.6,u*5,u*1.7,u*.4,INK);for(let i=0;i<6;i++)rr(c,-w/2+u*2.4,-h/2+u*(7.2+i*2.5),u*[15,13.5,15,14,15,8][i],u*1.05,u*.5,GR);
+  if(hot){rr(c,-w/2+u*1.7,-h/2+u*(6.75+hot*2.5),u*16.4,u*1.95,u*.5,OR)}
+  if(dr){c.strokeStyle=INK;c.lineWidth=u*.55;c.lineCap="round";c.beginPath();c.moveTo(u*1,h/2-u*3);c.bezierCurveTo(u*3,h/2-u*6.5,u*3.4,h/2-u*1,u*5,h/2-u*3.6);c.quadraticCurveTo(u*6,h/2-u*5,u*7.4,h/2-u*3);c.stroke()}})};
+const dots=(c,W,H,p,L,D)=>{const BK="rgba("+(D?"28,28,30":"22,22,23")+",",ph=W<700,f=field(W,H,TOOLPICS.k),dim=mx(1,ph?.5:.36,go(.2,.42,p));
+  c.globalAlpha=dim;c.drawImage(f.e,0,0,W,H);
+  /* a band of light runs over the files */
+  const s=go(.24,.6,p);if(s>0&&s<1){const bw=W*.26,x0=mx(-bw,W+bw,s);for(let i=0;i<26;i++){const x=x0-bw+i*bw/13,w=bw/13;if(x<0||x+w>W)continue;c.globalAlpha=Math.sin(Math.PI*(i+.5)/26)*(1-dim);c.drawImage(f.e,x*f.e.width/W,0,w*f.e.width/W,f.e.height,x,0,w,H)}}
+  c.globalAlpha=1;{const h=ph?44:80,G=c.createLinearGradient(0,0,0,h);G.addColorStop(0,BK+"1)");G.addColorStop(1,BK+"0)");c.fillStyle=G;c.fillRect(0,0,W,h)}
+  const w=ph?W*.25:Math.min(168,W*.147),P=ph?[[.18,.49],[.5,.4],[.82,.51]]:[[.19,.53],[.5,.42],[.81,.54]],Q=P.map(a=>[a[0]*W,a[1]*H]);
+  const e=go(.12,.2,p);if(e>0){const fs=ph?19:27,h=ph?50:68;F(c,fs);const tw=Math.min(W-(ph?98:200),c.measureText(L[0]).width),bw=tw+(ph?64:88),x=ph?(W-bw)/2:Math.max(24,W*.049),y=ph?18:26;c.globalAlpha=e;rr(c,x,y,bw,h,h/2,"#fff");c.strokeStyle="#77777f";c.lineWidth=ph?2.4:3;c.lineCap="round";c.beginPath();const r=ph?6.5:9,ix=x+(ph?25:36),iy=y+h/2-1;c.arc(ix,iy,r,0,6.3);c.moveTo(ix+r*.72,iy+r*.72);c.lineTo(ix+r*1.55,iy+r*1.55);c.stroke();const n=Math.round(L[0].length*cl((p-.16)/.2));c.save();c.beginPath();c.rect(x,y,(ph?44:62)+c.measureText(L[0].slice(0,n)).width+2,h);c.clip();txt(c,L[0],x+(ph?44:62),y+h/2+fs*.34,fs,INK,"left",tw+1);c.restore();c.globalAlpha=1}
+  const t=[go(.5,.6,p),go(.6,.7,p),go(.7,.8,p)];
+  const an=go(.84,.95,p);if(an){const a=H*.72,G=c.createLinearGradient(0,a,0,H*.9);G.addColorStop(0,BK+"0)");G.addColorStop(1,BK+"1)");c.globalAlpha=an;c.fillStyle=G;c.fillRect(0,a,W,H-a);c.globalAlpha=1}
+  /* dark pools keep the words readable */
+  P.forEach((a,i)=>{if(!t[i])return;const r=w*1.12,g=c.createRadialGradient(Q[i][0],Q[i][1]+w*.2,w*.3,Q[i][0],Q[i][1]+w*.2,r);g.addColorStop(0,BK+.95*t[i]+")");g.addColorStop(.6,BK+.8*t[i]+")");g.addColorStop(1,BK+"0)");c.fillStyle=g;c.fillRect(Q[i][0]-r,Q[i][1]+w*.2-r,2*r,2*r)});
+  c.strokeStyle=OR;c.lineWidth=ph?3:4.5;c.lineCap="round";for(let i=0;i<2;i++){const g=go(.6+i*.1,.68+i*.1,p);if(!g)continue;const A=Q[i],B=Q[i+1],m=(A[0]+B[0])/2,by=u=>{const v=1-u;return[v*v*v*A[0]+3*v*v*u*m+3*v*u*u*m+u*u*u*B[0],v*v*v*A[1]+3*v*v*u*A[1]+3*v*u*u*B[1]+u*u*u*B[1]]};c.beginPath();for(let j=0;j<=30;j++){const q=by(j/30*g);j?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1])}c.stroke()}
+  Q.forEach((a,i)=>{letter(c,a[0],a[1],w,mx(.06,1,out(0,1,t[i]))*(t[i]>0),i===0?3:0,i===2);c.globalAlpha=go(.6,1,t[i]);txt(c,L[2+i],a[0],a[1]+w*.65+(ph?21:32),ph?14:19,"#f5f5f4","center",ph?W*.3:W*.26);c.globalAlpha=1});
+  const g=go(.84,.95,p);if(g){c.globalAlpha=g;const fs=ph?25:44,y=H-(ph?34:40)+(1-g)*14;txt(c,L[1],W/2,y,fs,"#fff","center",W-40);c.globalAlpha=1}
+};
+
+/* 2. the line that does not match */
+const sheet=(c,W,H,p,L,D)=>{const ph=W<700,w=ph?Math.min(W*.8,330):Math.min(520,W*.44),x=ph?(W-w)/2+W*.03:W*.92-w,y=ph?14:46,u=w/100,rh=u*(ph?13.5:11.5),top=u*24,bad=ph?2:4,n=Math.ceil((H-y-top)/rh)+1,sc=go(.08,.62,p),sy=mx(top-u*4,H-y+20,sc),up=out(.52,.8,p);
+  at(c,x+w/2,y,1,ph?.02:.035,()=>{c.translate(-w/2,0);lift(c,50,18,D?.5:.18,()=>rr(c,0,0,w,H,u*2.4,pap(D)));
+    rr(c,u*7,u*8,u*30,u*4.4,u,INK);rr(c,u*7,u*15.5,u*20,u*2.6,u,GR);[64,82].forEach(a=>rr(c,u*a,u*16,u*11,u*2.4,u,GD));
+    for(let i=0;i<n;i++){const Y=top+i*rh,m=Y+rh/2;c.fillStyle="#ebebee";c.fillRect(u*7,Y,u*86,1.2);if(i===bad&&up>0){c.save();c.globalAlpha=up;c.setLineDash([6,6]);c.strokeStyle=OR;c.lineWidth=2;rr(c,u*5,Y+4,u*90,rh-8,u*1.6);c.stroke();c.restore();if(up>.25)continue}
+      rr(c,u*7,m-u*1.4,u*[34,42,24,30,38,27,40,33][i%8],u*2.8,u,GR);[64,82].forEach((a,j)=>rr(c,u*(a+11-[9,11,8,10,7,11][(i*2)%6]),m-u*1.4,u*[9,11,8,10,7,11][(i*2)%6],u*2.8,u,i===bad&&j&&sy>Y?OR:GD));
+    }
+    if(sc>0&&sc<1){const g=c.createLinearGradient(0,sy-u*22,0,sy);g.addColorStop(0,"rgba(255,77,18,0)");g.addColorStop(1,"rgba(255,77,18,.2)");c.fillStyle=g;c.fillRect(0,sy-u*22,u*100,u*22);c.fillStyle=OR;c.fillRect(-u*3,sy,u*106,3.5)}
+  });
+  if(up>0){const bw=ph?Math.min(W*.8,340):Math.min(620,W*.53),bh=ph?98:142,X=mx(x+w/2,ph?W*.43:W*.535,up),Y=y+top+bad*rh+rh/2-mx(0,ph?10:4,up);at(c,X,Y,mx(.8,1,up),0,()=>{c.globalAlpha=cl(up*3);lift(c,ph?36:60,ph?16:28,D?.6:.3,()=>rr(c,-bw/2,-bh/2,bw,bh,ph?18:26,pap(D)));
+    const s=ph?1:1.5,l=-bw/2+18*s,a=bw*.16,b=bw/2-18*s;txt(c,L[0],l,ph?8:12,24*s,INK,"left",bw*.38);txt(c,L[1],a,-20*s,13*s,"#62626a","right",bw*.24,500);txt(c,L[2],b,-20*s,13*s,"#62626a","right",bw*.24,500);txt(c,"96",a,19*s,36*s,INK,"right");txt(c,"104",b,19*s,36*s,"#e03a00","right");
+    c.globalAlpha=go(.76,.9,p);rr(c,b-66*s,27*s,66*s,4*s,2*s,OR)})}
+};
+
+/* 3. bars become a road */
+const road=(c,W,H,p,L,D)=>{const ph=W<700,yb=H-(ph?64:96),hh=ph?H-120:Math.min(430,H*.66),T=ph?25:36,m=out(.12,.5,p),now=mx(0,.6,go(.5,.95,p)),G=["#a8713f","#8f939e","#2b2b30"],
+  B=[[0,.02,1,.5,0,.52],[0,.16,1,.72,.2,.76],[0,.32,1,.98,.42,1]],gx=ph?18:W*.45,gw=W-gx-(ph?18:W*.05),gy=ph?64:H*.24,gs=ph?60:86,Y=t=>yb-T*.75-t*hh;
+  const reach=i=>{const b=B[i];return cl((now-b[1])/(b[3]-b[1]))};
+  /* the road itself, as far as each layer has come */
+  const hR=H-yb;c.fillStyle=D?"#54402c":"#d9b98c";c.fillRect(0,yb,W,hR);
+  const lay=(i,f,a)=>{const x=reach(i)*W;if(x<=0)return;c.fillStyle=f;c.fillRect(0,yb+a,x,hR-a)};
+  lay(0,"#a8713f",0);lay(1,"#a2a6b0",hR*.1);lay(2,"#2b2b30",hR*.1);
+  const xa=reach(2)*W;if(xa>0){c.save();c.beginPath();c.rect(0,yb,xa,hR);c.clip();const d=ph?30:52;for(let x=d*.4;x<W;x+=d*1.8)rr(c,x,yb+hR*.52,d,ph?4:6,2,"#fff");c.restore()}
+  c.lineCap="butt";
+  B.forEach((b,i)=>{const x0=mx(gx+b[4]*gw,-T,m),x1=mx(gx+b[5]*gw,W+T,m),k=T/W,y0=mx(gy+i*gs,Y(b[1]-(b[3]-b[1])*k),m),y1=mx(gy+i*gs,Y(b[3]+(b[3]-b[1])*k),m),dx=x1-x0,dy=y1-y0,ln=Math.hypot(dx,dy);
+    c.save();c.translate(x0,y0);c.rotate(Math.atan2(dy,dx));rr(c,0,-T/2,ln,T,mx(T/2,0,m));c.clip();c.globalAlpha=mx(1,D?.5:.38,go(.45,.6,p));c.fillStyle=D&&i===2?"#5c5c67":G[i];c.fillRect(0,-T,ln,2*T);c.globalAlpha=1;const r=reach(i)*W;if(m===1&&r>0){c.fillRect(0,-T/2,(r+T)/(W+2*T)*ln,T)}
+    const lx=mx(T*.55,ph?T*1.7:T+ln*.07,m);txt(c,L[i],lx,T*.19,ph?15:20,"#fff","left",Math.max(60,mx(ln-T,ln*.3,m)));c.restore()});
+  const v=go(.5,.58,p);if(v){c.globalAlpha=v;const y=Y(now);c.strokeStyle=D?"#ff7a4a":"#e03a00";c.lineWidth=2.5;const X0=ph?0:W*.44;c.beginPath();c.moveTo(X0,y);c.lineTo(W,y);c.stroke();
+    if(xa>0){c.setLineDash([3,8]);c.lineCap="round";c.lineWidth=3.5;c.beginPath();c.moveTo(xa,y);c.lineTo(xa,yb+hR*.1);c.stroke();c.setLineDash([]);c.beginPath();c.arc(xa,y,ph?8:11,0,6.3);c.fillStyle=OR;c.fill();c.lineWidth=3;c.strokeStyle="#fff";c.stroke()}
+    F(c,ph?15:19);const w=c.measureText(L[3]).width+(ph?20:28),h=ph?28:36,x=ph?10:X0;rr(c,x,y-h/2,w,h,h/2,"#d63a00");txt(c,L[3],x+w/2,y+(ph?5:6.5),ph?15:19,"#fff","center");c.globalAlpha=1}
+  /* the roller stands where the asphalt ends */
+  if(xa>0){at(c,xa-(ph?32:58),yb+hR*.1,ph?.54:1,0,()=>{const w=(x,r,f,g)=>{c.beginPath();c.arc(x,-r,r,0,6.3);c.fillStyle=f;c.fill();c.beginPath();c.arc(x,-r,r*.42,0,6.3);c.fillStyle=g;c.fill()};const st="#8f939e",lt="#d3d4d9";rr(c,-26,-84,4,40,2,INK);rr(c,10,-84,4,40,2,INK);rr(c,-36,-90,60,8,4,OR);rr(c,-14,-62,18,18,4,INK);rr(c,-48,-46,84,20,7,OR);rr(c,-42,-32,8,14,2,INK);rr(c,22,-32,8,14,2,INK);w(-38,20,st,lt);w(26,20,st,lt)})}
+};
+
+/* 4. one cubic metre, opened */
+const cube=(c,W,H,p,L,D)=>{const ph=W<700,s=ph?Math.min(112,W*.31):Math.min(176,W*.155),o=go(.18,.72,p),cx=ph?W*.385:W*.63,ax=s*.866,ay=s*.5,gap=o*(ph?32:52),S=[.2,.15,.65],hh=s*1.02,tot=hh+2*gap,y0=(H-tot-2*ay)/2-(ph?4:10)+ay,C=[["#ff7a45","#f0480c","#c93600"],["#ffd45e","#f2b01e","#cf8f0a"],["#c9cacf","#a6a8af","#85878f"]],con=C[2];
+  c.fillStyle=D?"rgba(0,0,0,.35)":"rgba(30,50,30,.13)";c.beginPath();c.ellipse(cx,y0+tot+ay*.35,ax*1.28,ay*1.02,0,0,6.3);c.fill();
+  const spots=(q,seed,t)=>{c.save();c.beginPath();q.forEach((a,i)=>i?c.lineTo(a[0],a[1]):c.moveTo(a[0],a[1]));c.clip();const r=rng(seed),bx=Math.min(...q.map(a=>a[0])),by=Math.min(...q.map(a=>a[1])),bw=Math.max(...q.map(a=>a[0]))-bx,bh=Math.max(...q.map(a=>a[1]))-by,n=Math.round(bw*bh/(s*s)*46);c.globalAlpha=t;for(let i=0;i<n;i++){const a=bx+r()*bw,b=by+r()*bh,e=s*(.012+r()*.034);c.fillStyle=["#6f7178","#e3e3e6","#94907f","#5c5e66"][r()*4|0];c.beginPath();c.ellipse(a,b,e,e*.72,r()*3,0,6.3);c.fill()}c.restore()};
+  let y=y0+tot;for(let i=2;i>=0;i--){const h=S[i]*hh,b=y,t=y-h,P=[cx,t+ay],A=[cx-ax,t],Z=[cx+ax,t],K=[cx,t-ay],f=C[i],k=i===2?0:1-go(.12,.36,p),q=[[A,P,[cx,b+ay],[cx-ax,b]],[P,Z,[cx+ax,b],[cx,b+ay]],[A,K,Z,P]];
+    if(gap>2&&i<2){c.fillStyle="rgba(0,0,0,"+.16*o+")";c.beginPath();c.moveTo(cx-ax*.93,b+gap);c.lineTo(cx,b+gap-ay*.93);c.lineTo(cx+ax*.93,b+gap);c.lineTo(cx,b+gap+ay*.93);c.fill()}
+    [f[1],f[2],f[0]].forEach((z,j)=>{poly(c,q[j],z);if(k>0){c.globalAlpha=k;poly(c,q[j],[con[1],con[2],con[0]][j]);c.globalAlpha=1}if(i===2||k>0)spots(q[j],91+j*7+i,(i===2?1:k)*.8)});
+    c.strokeStyle="rgba(255,255,255,.45)";c.lineWidth=1.5;c.beginPath();c.moveTo(...A);c.lineTo(...P);c.lineTo(...Z);c.moveTo(...P);c.lineTo(cx,b+ay);c.stroke();
+    const e=go(.6+(.06*i),.8+.06*i,p),ly=t+h/2+ay*.5;if(e){c.globalAlpha=e;const x1=cx+ax*.5,x2=cx+ax+(ph?16:52);c.strokeStyle=D?"#f5f5f4":INK;c.lineWidth=2;c.beginPath();c.moveTo(cx+ax+4,ly-ay*.25);c.lineTo(x2,ly-ay*.25);c.stroke();txt(c,L[i],x2+(ph?8:14),ly-ay*.25+(ph?6:10),ph?19:30,D?"#f5f5f4":INK,"left",W-x2-(ph?18:30));c.globalAlpha=1}
+    y=t-gap}
+};
+
+/* 5. one notice out of many */
+const sign=(c,k,f)=>{c.fillStyle=f;c.strokeStyle=f;c.lineWidth=5;c.lineCap=c.lineJoin="round";const l=(...q)=>{c.beginPath();q.forEach((a,i)=>i?c.lineTo(a[0],a[1]):c.moveTo(a[0],a[1]));c.stroke()};
+  if(k===0){poly(c,[[-24,-2],[0,-24],[24,-2]],f);c.fillRect(-16,-2,32,22)}
+  else if(k===1){l([-6,22],[-6,-20],[14,-20]);poly(c,[[8,-18],[22,-18],[26,-6],[4,-6]],f)}
+  else if(k===2){l([-14,-22],[-14,22]);l([-14,4],[14,4],[14,22])}
+  else if(k===3){c.beginPath();c.arc(0,-8,15,0,6.3);c.fill();l([0,0],[0,22])}
+  else if(k===4){rr(c,-24,-20,48,32,4,f);l([-10,22],[10,22])}
+  else{l([-24,-8],[0,-8],[0,10],[24,10])}};
+const way=(c,x,y,w,h,r)=>{c.save();rr(c,x,y,w,h,r);c.clip();c.fillStyle="#ff6a35";c.fillRect(x,y,w,h);c.fillStyle="#ffd9a8";c.beginPath();c.arc(x+w*.72,y+h*.42,h*.17,0,6.3);c.fill();c.fillStyle="#c93600";c.beginPath();c.moveTo(x,y+h*.52);c.quadraticCurveTo(x+w*.25,y+h*.3,x+w*.5,y+h*.5);c.quadraticCurveTo(x+w*.8,y+h*.38,x+w,y+h*.55);c.lineTo(x+w,y+h);c.lineTo(x,y+h);c.fill();
+  poly(c,[[x+w*.47,y+h*.48],[x+w*.53,y+h*.48],[x+w*.86,y+h],[x+w*.14,y+h]],"#26262a");[[.53,.58,.008],[.66,.75,.014],[.85,1,.024]].forEach(a=>poly(c,[[x+w*(.5-a[2]*.8),y+h*a[0]],[x+w*(.5+a[2]*.8),y+h*a[0]],[x+w*(.5+a[2]),y+h*a[1]],[x+w*(.5-a[2]),y+h*a[1]]],"#fff"));c.restore()};
+const stream=(c,W,H,p,L,D)=>{const ph=W<700,w=ph?62:96,h=w*1.3,st=w*1.2,run=(p*2.6+.2)*st,hit=5,pick=out(.42,.78,p),fx=ph?W*.5:W*.77,bw=ph?212:320,bh=bw*(ph?1.26:1.3),fy=ph?bh/2+10:H*.5;
+  const yy=(x,r)=>H-h*.5-(ph?18:34)-r*(h*.62)+Math.sin(x/W*3+.4+r)*(ph?5:14);let hx,hy;
+  for(let r=1;r>=0;r--)for(let i=-1;i<Math.ceil(W/st)+4;i++){const n=i+r*3,x=i*st+run-st*2.6+r*st*.5,y=yy(x,r),hot=!r&&i===hit-(ph?2:0);if(x<-w||x>W+w)continue;if(hot){hx=x;hy=y;if(pick>0){c.save();c.globalAlpha=pick;c.setLineDash([6,7]);c.strokeStyle=OR;c.lineWidth=2.5;at(c,x,y,1,0,()=>{rr(c,-w/2,-h/2,w,h,w*.1);c.stroke()});c.restore()}continue}
+    at(c,x,y,r?.86:1,Math.sin(n*2.3)*.05,()=>{c.globalAlpha=r?.55:1;const f=()=>rr(c,-w/2,-h/2,w,h,w*.1,pap(D));r?f():lift(c,12,5,D?.4:.1,f);c.save();c.translate(0,-h*.13);c.scale(w/92,w/92);sign(c,((n%6)+6)%6,"#b9b9c4");c.restore();rr(c,-w*.32,h*.24,w*.64,w*.06,2,GR);rr(c,-w*.32,h*.35,w*.4,w*.06,2,GR)})}
+  const X=mx(hx,fx,pick),Y=mx(hy,fy,pick)-Math.sin(pick*Math.PI)*(ph?0:40),BW=mx(w,bw,pick),BH=mx(h,bh,pick),z=BW/320;
+  at(c,X,Y,1,mx(0,ph?0:.03,pick),()=>{lift(c,mx(14,60,pick),mx(6,26,pick),D?.55:mx(.14,.28,pick),()=>rr(c,-BW/2,-BH/2,BW,BH,22*z+2,pap(D)));way(c,-BW/2+14*z,-BH/2+14*z,BW-28*z,mx(BH*.55,BH*.46,pick),14*z);
+    const e=go(.72,.88,p),l=-BW/2+24*z,t=-BH/2+14*z+BH*.46;if(e<1){c.globalAlpha=1-e;rr(c,l,BH*.24,BW*.6,BW*.06,2,GR);rr(c,l,BH*.35,BW*.38,BW*.06,2,GR)}
+    if(e){c.globalAlpha=e;const k=ph?.74:1;txt(c,L[0],l,t+44*k,(ph?25:27)*k,INK,"left",BW-48*z);for(let i=0;i<3;i++){const q=t+(ph?88:90)*k+i*(ph?40:44)*k,g=go(.78+i*.05,.88+i*.05,p);c.globalAlpha=g;rr(c,BW/2-24*z-BW*.26,q-11*k,BW*.26*[.8,1,.6][i],9*k,4*k,i===2?OR:GR);txt(c,L[1+i],l,q,19*k,INK,"left",BW*.54,500)}}})
+};
+
+/* 6. prepared, then approved */
+const desk=(c,W,H,p,L,D)=>{const ph=W<700,h=ph?104:Math.min(176,W*.155),w=h*.76,cy=H*.5+(ph?-4:0),x0=ph?W*.155:W*.5,st=ph?W*.235:w*1.22,R=ph?29:Math.min(50,W*.044),X=ph?W*.88:W*.91;
+  c.strokeStyle=D?"#5a5a62":"#c3c3c8";c.lineWidth=3;c.beginPath();c.moveTo(x0,cy);c.lineTo(X,cy);c.stroke();
+  for(let i=0;i<3;i++){const e=out(.05+i*.12,.35+i*.12,p);if(e<=0)continue;at(c,x0+i*st,cy+(1-e)*30,1,[-.04,.02,-.02][i]*1,()=>{c.globalAlpha=mx(.0,1,e);lift(c,24,10,D?.5:.14,()=>rr(c,-w/2,-h/2,w,h,w*.08,pap(D)));const u=w/20;rr(c,-u*7.5,-h/2+u*2.8,u*8,u*1.6,u*.6,INK);
+    if(i===0)[5,8,6,10].forEach((a,j)=>rr(c,-u*7.2+j*u*3.9,h/2-u*3-a*u,u*2.8,a*u,u*.4,GD));else if(i===1)for(let j=0;j<4;j++){rr(c,-u*7.5,-h/2+u*(7.8+j*3.6),u*8,u*1.3,u*.5,GR);rr(c,u*3.5,-h/2+u*(7.8+j*3.6),u*4,u*1.3,u*.5,GD)}else for(let j=0;j<6;j++)rr(c,-u*7.5,-h/2+u*(7.4+j*2.5),u*[15,13,15,14,15,8][j],u*1.3,u*.5,GR);c.globalAlpha=1})}
+  const e=go(.62,.8,p),b=e?1+Math.sin(cl((p-.62)/.3)*Math.PI)*.14:1;at(c,X,cy,b,0,()=>{c.beginPath();c.arc(0,0,R,0,6.3);c.fillStyle=D?"#2a2a2f":"#fff";c.fill();c.lineWidth=3;c.strokeStyle=D?"#5a5a62":"#c3c3c8";c.stroke();if(e){c.globalAlpha=e;c.beginPath();c.arc(0,0,R+1.5,0,6.3);c.fillStyle=OR;c.fill();c.globalAlpha=1}
+    const t=e?go(.68,.86,p):0;c.strokeStyle=e?"#fff":"#c3c3c8";c.lineWidth=R*.17;c.lineCap=c.lineJoin="round";c.beginPath();const q=[[-.36,.04],[-.1,.3],[.4,-.26]].map(a=>[a[0]*R,a[1]*R]),k=e?t:1;c.moveTo(...q[0]);if(k<=.35)c.lineTo(mx(q[0][0],q[1][0],k/.35),mx(q[0][1],q[1][1],k/.35));else{c.lineTo(...q[1]);c.lineTo(mx(q[1][0],q[2][0],(k-.35)/.65),mx(q[1][1],q[2][1],(k-.35)/.65))}if(k>0)c.stroke()});
+};
+return{pics:{dots,sheet,road,cube,stream,desk},time:{dots:6200,sheet:3600,road:4200,cube:2800,stream:4000,desk:2400},k:2,canvas:(w,h)=>{const e=document.createElement("canvas");e.width=w;e.height=h;return e}}})();
+/* each picture plays once when it comes into view; with reduced motion the finished frame stands still */
+{const root=document.documentElement,still=!root.classList.contains("mo")||!("IntersectionObserver"in window),V=[...document.querySelectorAll("[data-pic]")].map(e=>({e,cv:e.querySelector("canvas"),n:e.dataset.pic,p:still?1:0,t:0,on:false,w:0,h:0}));
+const draw=v=>{if(!v.w)return;const k=TOOLPICS.k,a=Math.round(v.w*k),b=Math.round(v.h*k);if(v.cv.width!==a||v.cv.height!==b){v.cv.width=a;v.cv.height=b}const c=v.cv.getContext("2d");c.setTransform(k,0,0,k,0,0);c.clearRect(0,0,v.w,v.h);c.save();TOOLPICS.pics[v.n](c,v.w,v.h,v.p,[...v.e.querySelectorAll("i")].map(i=>i.textContent),root.dataset.theme==="dark");c.restore()};
+let run=0;const step=t=>{run=0;V.forEach(v=>{if(!v.on||v.p>=1)return;if(!v.t)v.t=t-v.p*TOOLPICS.time[v.n];v.p=Math.min(1,(t-v.t)/TOOLPICS.time[v.n]);draw(v)});if(V.some(v=>v.on&&v.p<1))run=requestAnimationFrame(step)};
+const size=v=>{const r=v.e.getBoundingClientRect();TOOLPICS.k=Math.min(2,Math.max(1,devicePixelRatio||1));if(r.width!==v.w||r.height!==v.h){v.w=r.width;v.h=r.height;draw(v)}};
+const all6=()=>V.forEach(draw);V.forEach(size);
+if("ResizeObserver"in window){const ro=new ResizeObserver(es=>es.forEach(x=>size(V.find(v=>v.e===x.target))));V.forEach(v=>ro.observe(v.e))}
+if(!still){const io=new IntersectionObserver(es=>{es.forEach(x=>{const v=V.find(v=>v.e===x.target);v.on=x.isIntersecting;if(!v.on)v.t=0});if(!run)run=requestAnimationFrame(step)},{threshold:.4});V.forEach(v=>io.observe(v.e))}
+new MutationObserver(all6).observe(root,{attributes:true,attributeFilter:["lang","data-theme"]});if(document.fonts)document.fonts.ready.then(all6)}
 </script>
 </body>
 </html>

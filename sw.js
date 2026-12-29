@@ -1,9 +1,13 @@
-const CACHE = 'fs-v115';
+const CACHE = 'fs-v128';
 const ASSETS = [
   '/',
-  'CV_FS_2026.pdf',
-  'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
-  'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'
+  'Furkan_Senyuz_CV_2027.pdf',
+  'profile.jpg',
+  'three.min.js',
+  'world.js',
+
+  'fonts/instrument-sans-latin.woff2',
+  'fonts/instrument-sans-latin-ext.woff2'
 ];
 
 self.addEventListener('install', e => {

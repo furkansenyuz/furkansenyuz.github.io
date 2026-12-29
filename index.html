@@ -175,6 +175,13 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .off button>svg{width:74%;max-width:64px;height:auto}.off .ck{width:34px;height:34px;border-width:3px;border-color:var(--road)}.off .ck svg{width:18px}
 .mo .off [aria-pressed=false] .ck{animation:pu 1.8s ease-in-out infinite}@keyframes pu{50%{transform:scale(1.13)}}
 
+/* the tools as models */
+.t3 .pic{min-height:252px;padding:0;overflow:hidden}.t3 .a .pic{min-height:330px}.t3 .pic>canvas{position:absolute;inset:0;width:100%;height:100%}.t3 .pic>svg,.t3 .boq em,.t3 .sum,.t3 .ipc button>*,.t3 .off button>*{display:none}
+.t3 .plan{justify-content:flex-end;padding:0 clamp(18px,2vw,28px) 4px}.t3 .plan>canvas{inset:0 0 40px;height:calc(100% - 40px)}.t3 .plan input{position:relative;max-width:none}
+.t3 .ipc,.t3 .off{flex-direction:row;gap:0;align-items:stretch}.t3 .ipc button,.t3 .off button{position:relative;flex:1;max-width:none;aspect-ratio:auto;background:none;border-radius:20px;padding:0}.t3 .ipc button:focus-visible,.t3 .off button:focus-visible{outline-offset:-8px}
+.t3 .boq div{position:absolute;inset:0;display:block}.t3 .boq span{position:absolute;left:0;top:0;padding:0;background:none!important;color:var(--ink)!important;font-size:16px;white-space:nowrap}
+.t3 .pic+.tx{padding-top:16px}
+
 /* ask */
 .askb{background:var(--c1)}.ask{display:flex;gap:8px;max-width:780px;margin-top:clamp(24px,3vw,40px);padding:9px 9px 9px 26px;background:var(--bg);border-radius:999px;box-shadow:0 10px 40px rgba(0,0,0,.07)}
 .ask input{flex:1;height:52px;border:0;background:none;font-size:19px;outline:0}.ask:focus-within{outline:3px solid var(--road);outline-offset:2px}
@@ -217,6 +224,7 @@ h1{font-size:clamp(32px,min(11.4vw,6.6svh),56px)}:lang(de) h1{font-size:clamp(30
 .bento{gap:12px}.t{border-radius:24px}.pic{min-height:170px;padding:16px 14px}.tx{padding:0 16px 18px}.tx p{font-size:16px}
 .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ml{grid-template-columns:minmax(0,1fr);gap:10px}
 .edu li{grid-template-columns:minmax(0,1fr)}.job button{gap:3px 12px}.boq span{padding:0 9px;font-size:14px}.boq em{display:none}
+.t3 .pic{min-height:200px}.t3 .a .pic{min-height:270px}.t3 .b .pic{min-height:236px}.t3 .b .off{min-height:188px}.t3 .boq span{padding:0;font-size:14px}
 .cook{flex-direction:column;align-items:stretch;gap:8px;padding:14px 16px}.c-act button{flex:1}
 .mo .ride{height:560svh}}
 @media print{.nav,.ask,.chips,.chatw,.mod,.cook,.end,.mo-b,.rail,canvas{display:none!important}.mo .ride,.mo .stage{height:auto;position:static}.mo .stop,.mo .hero{position:static;opacity:1}[hidden]{display:block!important}}
@@ -252,7 +260,7 @@ h1{font-size:clamp(32px,min(11.4vw,6.6svh),56px)}:lang(de) h1{font-size:clamp(30
 
 <section class="band" id="projects"><div class="w"><h2 data-i="tH">The tools I build</h2>
 <div class="bento">
-<article class="t a"><div class="pic"><svg id="let" viewBox="0 0 560 452" aria-hidden="true"></svg><button type="button" class="hit" onclick="P.claim()" aria-label="Show another claim" data-i-al="tNext"></button></div><div class="tx"><h3 data-i="p1t">Document Control (DCC)</h3><p data-i="p1">Finds every letter of one claim among 24,000.</p><p class="k">RAG, Gemini, pgvector</p></div></article>
+<article class="t a"><div class="pic"><svg id="let" viewBox="0 0 560 452" aria-hidden="true"></svg><button type="button" class="hit" onclick="P.next()" aria-label="Show another claim" data-i-al="tNext"></button></div><div class="tx"><h3 data-i="p1t">Document Control (DCC)</h3><p data-i="p1">Finds every letter of one claim among 24,000.</p><p class="k">RAG, Gemini, pgvector</p></div></article>
 <article class="t b"><div class="pic plan"><svg id="gan" viewBox="0 0 560 170" aria-hidden="true"></svg><input type="range" id="dd" min="0" max="100" value="58" aria-label="Move the data date" data-i-al="tDate" oninput="P.plan(this.value)"></div><div class="tx"><h3 data-i="p7t">Planning and Reports</h3><p data-i="p7">Site progress updates the plan, then the weekly and monthly reports.</p><p class="k">Primavera P6, Python</p></div></article>
 <article class="t"><div class="pic ipc" id="ipc"></div><div class="tx"><h3 data-i="p3t">Payment Certificates (IPC)</h3><p data-i="p3">Bills only what is approved.</p><p class="k">Python, Excel</p></div></article>
 <article class="t"><div class="pic rad"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="sg" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="var(--road)" stop-opacity="0"/><stop offset="1" stop-color="var(--road)" stop-opacity=".55"/></linearGradient></defs><g fill="none" stroke="var(--edge)" stroke-width="1.5"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="64" opacity=".6"/><circle cx="100" cy="100" r="32" opacity=".6"/></g><g class="sw"><path d="M100 100L52 16.900A96 96 0 0 1 148 16.900Z" fill="url(#sg)"/><path d="M100 100L148 16.900" stroke="var(--road)" stroke-width="3" stroke-linecap="round"/></g><g fill="var(--edge)"><circle cx="62" cy="58" r="5"/><circle cx="46" cy="112" r="5"/><circle cx="84" cy="152" r="5"/><circle cx="128" cy="166" r="5"/><circle cx="118" cy="78" r="5"/><circle cx="168" cy="122" r="5"/><circle cx="96" cy="30" r="5"/><circle cx="70" cy="128" r="5"/></g><circle class="hitb" cx="150" cy="62" r="8" style="animation-delay:.3s"/><circle class="hitb" cx="136" cy="126" r="8" style="animation-delay:1.650s"/></svg></div><div class="tx"><h3 data-i="p8t">Tender Radar</h3><p data-i="p8">Scans new tenders and picks the right ones.</p><p class="k">Python</p></div></article>
@@ -519,7 +527,7 @@ function stills(){const shot=(cv,p,mid)=>{const w=cv.clientWidth,h=cv.clientHeig
     if(R3){R3.setPixelRatio(d);R3.setSize(w,h,false);W3.px(h*d);W3.view(p,w,h,mid);W3.tick(3);R3.setClearColor(W3.bg(),1);R3.shadowMap.needsUpdate=true;R3.render(W3.scene,W3.cam);const c=fit(cv,w,h);c.clearRect(0,0,w,h);c.drawImage(R3.domElement,0,0,w,h)}
     else if(flat)scene(fit(cv,w,h),w,h,{cam:p,cx:w/2,k:Math.min(w/500,h/400),base:p===4?.56:.74,mk:p===6?null:w+30})};
   shot(big,0);caps.forEach(e=>shot(e.querySelector("canvas"),+e.dataset.k,true))}
-const redraw=()=>{colours();if(W3)W3.theme(cur());lastPos=-1;if(mo)wake();else if(R3||flat)stills()};
+const redraw=()=>{colours();if(W3)W3.theme(cur());if(T3){T3.theme(cur());if(!mo)tids.forEach((c,i)=>tool(i,3,null))}lastPos=-1;if(mo)wake();else if(R3||flat)stills()};
 function drive(i){scrollTo({top:ride.offsetTop+(ride.offsetHeight-stage.offsetHeight)*KD[i]/LEN,behavior:"smooth"})}
 /* the model loads after the first words are on screen */
 const need=u=>new Promise((ok,no)=>{const s=document.createElement("script");s.src=u;s.onload=ok;s.onerror=no;document.head.append(s)});
@@ -531,24 +539,41 @@ async function start(){try{
     W3=makeWorld(THREE,LAND,{low});
     R3.domElement.addEventListener("webglcontextlost",e=>{e.preventDefault();seen=false});R3.domElement.addEventListener("webglcontextrestored",()=>{seen=true;lastPos=-1;wake()});
   }catch(e){R3=W3=null;flat=true;stage.classList.add("flat");nav.style.setProperty("--tint","var(--bg)")}
-  redraw();stage.classList.add("on")}
+  redraw();stage.classList.add("on");if(R3)startTools()}
 if(mo){new IntersectionObserver(es=>{seen=es[0].isIntersecting;wake()}).observe(stage);addEventListener("scroll",wake,{passive:true});document.addEventListener("visibilitychange",wake);pos=goal();paint(0)}
 addEventListener("resize",redraw);new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 {const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)roll(e.target)}),{threshold:.9});all(".stats dd").forEach(e=>o.observe(e))}
 if(document.readyState==="complete")start();else addEventListener("load",start);
 /* the tools */
+/* what the seven models show; the same buttons drive the drawn version when there is no WebGL */
+const see={claim:0,plan:58,ipc:[1,1,0,1],off:[1,1,0,0],play:mo};let T3=null,R2=null,tids=[],tseen=new Set(),tsz=[],traf=0,tlast=0,hands=false,tnext=0;
+const tlab=()=>all(".boq span");
+function tool(i,t,k){const cv=tids[i],s=tsz[i];if(!s||!s[0])return;const[w,h]=s,d=R2.getPixelRatio(),r=mo?cv.getBoundingClientRect():null,turn=r?Math.max(-.6,Math.min(.6,(r.top+r.height/2)/innerHeight-.5))*(i?.5:.16):0;
+  if(cv.width!==Math.round(w*d)||cv.height!==Math.round(h*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
+  R2.setViewport(0,0,w,h);R2.setScissor(0,0,w,h);R2.clear();const lb=T3.draw(R2,i,w,h,t,see,k,turn),c=cv.getContext("2d"),b=R2.domElement;c.clearRect(0,0,cv.width,cv.height);c.drawImage(b,0,b.height-cv.height,cv.width,cv.height,0,0,cv.width,cv.height);
+  if(lb)tlab().forEach((e,n)=>{const p=lb[2-n];e.style.transform=`translate(${p[0].toFixed(1)}px,${p[1].toFixed(1)}px) translateY(-50%)`})}
+function tloop(t){traf=0;if(!tseen.size||document.hidden)return;traf=requestAnimationFrame(tloop);const dt=t-tlast;if(dt<30)return;tlast=t;
+  if(!hands&&tseen.has(0)&&t>tnext){if(tnext)claim();hands=false;tnext=t+4200}
+  tseen.forEach(i=>tool(i,t/1000,Math.min(dt,90)/1000))}
+const tgo=()=>{if(T3&&mo&&!traf&&tseen.size)traf=requestAnimationFrame(tloop)},tpoke=i=>{if(T3&&!mo)tool(i,3,null)};
+function tsize(){let W=1,H=1;tids.forEach((c,i)=>{const w=c.clientWidth,h=c.clientHeight;tsz[i]=[w,h];W=Math.max(W,w);H=Math.max(H,h)});R2.setSize(W,H,false);if(!mo)tids.forEach((c,i)=>tool(i,3,null))}
+async function startTools(){try{await need("tools3.js");const low=innerWidth<760;R2=new THREE.WebGLRenderer({canvas:document.createElement("canvas"),antialias:true,alpha:true});R2.setPixelRatio(Math.min(2,window.devicePixelRatio||1));R2.outputEncoding=THREE.sRGBEncoding;R2.shadowMap.enabled=true;R2.shadowMap.type=THREE.PCFSoftShadowMap;R2.setClearColor(0,0);R2.setScissorTest(true);
+    T3=makeTools(THREE,{low});T3.theme(cur());$("projects").classList.add("t3");all(".bento .pic").forEach(p=>{const c=document.createElement("canvas");c.setAttribute("aria-hidden","true");p.prepend(c);tids.push(c)});tsize();
+    if(window.ResizeObserver){const o=new ResizeObserver(tsize);tids.forEach(c=>o.observe(c))}
+    const io=new IntersectionObserver(es=>{es.forEach(e=>{const i=tids.indexOf(e.target);if(i<0)return;if(e.isIntersecting)tseen.add(i);else tseen.delete(i)});tgo()},{rootMargin:"60px"});tids.forEach(c=>io.observe(c));document.addEventListener("visibilitychange",tgo);tgo()
+  }catch(e){T3=null;const s=$("projects");s.classList.remove("t3");all(".bento .pic>canvas").forEach(c=>c.remove());tids=[]}}
 const LX=[[[1,2],[3,6],[5,3],[8,8],[10,4],[12,9]],[[0,8],[2,4],[6,7],[7,1],[11,2],[13,6]],[[2,9],[4,1],[6,5],[9,3],[10,9],[13,1]]];let cl=0;
 $("let").innerHTML=Array.from({length:154},(_,n)=>`<path class="lt" transform="translate(${8+n%14*39.6} ${8+(n/14|0)*41})" d="M3 0H26a3 3 0 0 1 3 3V18a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3ZM2 2L14.500 11.500L27 2"/>`).join("")+'<path id="thr" pathLength="1"/>';
-function claim(n){cl=n==null?(cl+1)%3:n;const L=all(".lt"),C=LX[cl],h=$("thr");L.forEach(e=>e.classList.remove("on"));C.forEach(([x,y])=>L[y*14+x].classList.add("on"));h.setAttribute("d","M"+C.map(([x,y])=>(22.5+x*39.6)+" "+(18.5+y*41)).join("L"));h.classList.remove("go");void h.getBoundingClientRect();h.classList.add("go")}
+function claim(n){cl=n==null?(cl+1)%3:n;see.claim=cl;tpoke(0);const L=all(".lt"),C=LX[cl],h=$("thr");L.forEach(e=>e.classList.remove("on"));C.forEach(([x,y])=>L[y*14+x].classList.add("on"));h.setAttribute("d","M"+C.map(([x,y])=>(22.5+x*39.6)+" "+(18.5+y*41)).join("L"));h.classList.remove("go");void h.getBoundingClientRect();h.classList.add("go")}
 claim(0);
 const GB=[[0,24],[16,30],[34,28],[52,30],[72,28]];
-function plan(v){v=+v;const x=v/100*360+10;$("gan").innerHTML=GB.map(([a,w],n)=>{const X0=10+a*3.6,wd=w*3.6,dn=Math.max(0,Math.min(1,(v-a)/w))*wd;return`<rect x="${X0}" y="${10+n*32}" width="${wd}" height="18" rx="6" fill="var(--edge)" opacity=".38"/><rect x="${X0}" y="${10+n*32}" width="${dn}" height="18" rx="6" fill="var(--ink)"/>`}).join("")+`<path d="M${x} 0V168" stroke="var(--road)" stroke-width="3.5"/><rect x="424" y="12" width="124" height="148" rx="10" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.500"/><path d="M440 34h56M440 48h36" stroke="var(--edge)" stroke-width="6" stroke-linecap="round"/><path d="${curve(100)}" fill="none" stroke="var(--edge)" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"/><path d="${curve(v)}" fill="none" stroke="var(--road)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`}
+function plan(v){v=+v;see.plan=v;tpoke(1);const x=v/100*360+10;$("gan").innerHTML=GB.map(([a,w],n)=>{const X0=10+a*3.6,wd=w*3.6,dn=Math.max(0,Math.min(1,(v-a)/w))*wd;return`<rect x="${X0}" y="${10+n*32}" width="${wd}" height="18" rx="6" fill="var(--edge)" opacity=".38"/><rect x="${X0}" y="${10+n*32}" width="${dn}" height="18" rx="6" fill="var(--ink)"/>`}).join("")+`<path d="M${x} 0V168" stroke="var(--road)" stroke-width="3.5"/><rect x="424" y="12" width="124" height="148" rx="10" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.500"/><path d="M440 34h56M440 48h36" stroke="var(--edge)" stroke-width="6" stroke-linecap="round"/><path d="${curve(100)}" fill="none" stroke="var(--edge)" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"/><path d="${curve(v)}" fill="none" stroke="var(--road)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`}
 function curve(v){let d="";for(let i=0;i<=v;i+=4)d+=(d?"L":"M")+(440+i*.92).toFixed(1)+" "+(144-sm(0,100,i)*76).toFixed(1);return d}
 plan(58);
 const CK='<span class="ck"><svg viewBox="0 0 14 14" fill="none" stroke="#161616" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7.500l3.500 3.500L12 3.500"/></svg></span>',PW=[88,62,76,46];
 $("ipc").innerHTML=PW.map((w,n)=>`<button type="button" aria-pressed="${n!==2}" data-i-al="tOk" onclick="P.pay(this)">${CK}<span style="flex:1"><i class="bar" style="display:block;width:${w}%"></i></span></button>`).join("")+'<div class="sum"><i></i></div>';
-const press=b=>b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")!=="true");
-function pay(b){if(b)press(b);let s=0;all("#ipc button").forEach((e,n)=>{if(e.getAttribute("aria-pressed")==="true")s+=PW[n]});document.querySelector(".sum i").style.width=s/272*100+"%"}
+const press=b=>{b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")!=="true");see.off=all("#off button").map(e=>+(e.getAttribute("aria-pressed")==="true"));tpoke(6)};
+function pay(b){if(b)press(b);let s=0;all("#ipc button").forEach((e,n)=>{if(e.getAttribute("aria-pressed")==="true")s+=PW[n]});document.querySelector(".sum i").style.width=s/272*100+"%";see.ipc=all("#ipc button").map(e=>+(e.getAttribute("aria-pressed")==="true"));tpoke(2)}
 pay();
 $("pile").innerHTML=Array.from({length:9},(_,n)=>`<rect x="${n%2?12:6}" y="${132-n*13}" width="90" height="22" rx="5"/>`).join("");
 const DK=['<path d="M41 17a16 16 0 1 0 0 26M12 26h22M12 34h20" stroke="var(--ink)" stroke-width="5"/>','<circle cx="30" cy="30" r="21" stroke="var(--ink)" stroke-width="4.500"/><path d="M30 18v13l9 6" stroke="var(--road)" stroke-width="5"/>','<path d="M8 16h26M20 30h24M32 44h20" stroke="var(--ink)" stroke-width="8"/>','<path d="M14 8h32v44H14Z" stroke="var(--ink)" stroke-width="4.500"/><path d="M22 20h16M22 29h16" stroke="var(--edge)" stroke-width="4"/><path d="M22 43l6-5 5 3 6-6" stroke="var(--road)" stroke-width="4"/>'];
@@ -606,7 +631,7 @@ if(!picked){const c=new AbortController();setTimeout(()=>c.abort(),2500);fetch("
 redraw();if(document.fonts)document.fonts.ready.then(redraw);
 {const m=$("mapBox");if(m.scrollWidth>m.clientWidth)m.scrollLeft=455}
 setTimeout(warm,1500);
-return{drive,claim,plan,pay,press,lang:l=>{picked=true;mem.set("fs_lang",l);setLang(l)},theme,job,filter,more,ask,askForm,send,chat,cont,cls,sub,cons,formErr};
+return{drive,next:()=>{hands=true;claim()},claim,plan,pay,press,lang:l=>{picked=true;mem.set("fs_lang",l);setLang(l)},theme,job,filter,more,ask,askForm,send,chat,cont,cls,sub,cons,formErr};
 })();
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>

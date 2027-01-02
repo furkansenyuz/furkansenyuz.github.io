@@ -155,7 +155,7 @@ input::placeholder,textarea::placeholder{color:var(--mut);opacity:1}
 .ml{margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 40px}
 .ml button{display:flex;text-align:left;align-items:center;gap:10px;min-height:44px;padding:0;background:none;border:0;font-weight:600;font-size:18px}.ml button i{flex:none;width:14px;height:14px;border-radius:50%}.ml button[aria-pressed=true]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 .ml h3{margin-top:10px;font-size:17px;font-weight:600}.ml h3+p{margin-top:0}.ml p{color:#c9c9cf;font-size:17px;line-height:1.5}
-@media (min-width:1000px){.ml{margin-top:36px;grid-template-columns:minmax(0,1fr) minmax(0,2.5fr) minmax(0,1.2fr);gap:48px}.ml div:nth-child(2){display:grid;grid-template:auto auto 1fr/minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);column-gap:28px;grid-auto-flow:column}.ml div:nth-child(2) button{grid-column:1/-1}.ml div:nth-child(2) h3{grid-row:2}.ml div:nth-child(2) p{grid-row:3}}
+@media (min-width:1000px){.ml{margin-top:36px;grid-template-columns:minmax(0,1fr) minmax(0,2.5fr) minmax(0,1.2fr);gap:48px}.ml div:nth-child(2){display:grid;grid-template:auto auto 1fr/minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);column-gap:28px;grid-auto-flow:column}.ml div:nth-child(2) button{grid-column:1/-1}.ml div:nth-child(2) h3{grid-row:2;align-self:end}.ml div:nth-child(2) p{grid-row:3}}
 
 /* education, end */
 .edb{border-top:1px solid var(--line)}
@@ -183,26 +183,44 @@ input::placeholder,textarea::placeholder{color:var(--mut);opacity:1}
 .mo .hero::before{background:linear-gradient(180deg,var(--tint) 36%,transparent 56%)}
 .who{display:block;margin-bottom:10px}h1{max-width:none;font-size:clamp(30px,min(10.6vw,6.4svh),52px)}:lang(de) h1{font-size:clamp(26px,min(8.5vw,6svh),46px)}.sub0{font-size:clamp(17px,4.9vw,21px)}.acts .btn{padding:0 22px}.acts{gap:8px 20px}.mo .rail{gap:2px}.rail button{min-width:46px}.nav .w{gap:10px}.nav nav{font-size:15px;gap:12px}.me span,.nav .dk{display:none}
 
-.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ml{grid-template-columns:minmax(0,1fr);gap:14px}.world{padding:60px 0}.fab{width:56px;padding:0;justify-content:center;right:16px;bottom:max(16px,env(safe-area-inset-bottom))}.fab span{display:none}.fab.up{transform:translateY(-68px)}.map{margin:24px -20px 0;overflow:hidden}.map svg{width:152%;margin-left:-16%}.map .lb{font-size:20px;stroke-width:5}.map .u{transform:translateY(6px)}.map .d{display:none}.map .ar,.map .on{stroke-width:1.5}.map .dt circle{r:2.6}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ml{grid-template-columns:minmax(0,1fr);gap:14px}.world{padding:60px 0}.fab{width:56px;padding:0;justify-content:center;right:16px;bottom:max(16px,env(safe-area-inset-bottom))}.fab span{display:none}.fab.up{transform:translateY(-68px)}.map{margin:24px -20px 0;overflow:hidden;overflow:clip}.map svg{width:152%;margin-left:-16%}.map .lb{font-size:20px;stroke-width:5}.map .u{transform:translateY(6px)}.map .d{display:none}.map .ar,.map .on{stroke-width:1.5}.map .dt circle{r:2.6}
 .edu li{grid-template-columns:minmax(0,1fr)}.job button{gap:3px 12px}
 .band{padding-top:60px;padding-bottom:60px}
 
 .cook{flex-direction:column;align-items:stretch;gap:8px;padding:14px 16px}.c-act button{flex:1}
 .mo .ride{height:560svh}}
-/* the tools: one picture each */
-.tools{margin-top:clamp(30px,4vw,56px);display:grid;gap:20px}
-.tool{position:relative;overflow:hidden;border-radius:36px;background:var(--c1);height:600px}
-.tool.d{background:var(--night);color:#f5f5f4;height:auto}.tool.p{background:var(--c3);height:700px}.tool.p .say{width:55%}.tool.u{background:var(--c2)}.tool.r{background:var(--c5)}.tool.o{background:var(--soft);height:360px}
-.tool .say{position:relative;z-index:1;width:42%;padding:clamp(30px,4.2vw,56px) 0 0 clamp(26px,4.2vw,56px)}
-.tool h3{font-size:clamp(18px,1.6vw,22px);line-height:1.25;letter-spacing:-.015em}
-.tool .big{margin-top:12px;font-size:clamp(27px,3.1vw,42px);line-height:1.08;font-weight:600;letter-spacing:-.035em;text-wrap:balance}
-.tool .k{margin-top:18px;font-size:clamp(16px,1.35vw,19px);line-height:1.4;color:var(--mut)}.tool a{font-weight:600;color:var(--ink)}
-.tool .num{margin-top:28px;line-height:1.35}.tool .num b{display:block;font-size:clamp(46px,5.4vw,76px);line-height:1;font-weight:600;letter-spacing:-.045em;font-variant-numeric:tabular-nums}.tool .num span{display:block;text-wrap:balance;margin-top:8px;font-size:clamp(17px,1.35vw,19px)}
-.tool .pc{position:absolute;inset:0}.tool canvas{display:block;position:absolute;left:0;top:0;width:100%;height:100%}
-.tool.d .say{width:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;padding-right:clamp(26px,4.2vw,56px)}.tool.d .say>div{flex:1 1 0;max-width:620px}.tool.d .num{flex:0 0 300px;margin:0}.tool.d .num b{color:var(--road)}
-.tool.d .pc{position:relative;inset:auto;height:540px;margin-top:36px}.tool.d .k{color:var(--nightmut);margin:0;padding:18px clamp(26px,4.2vw,56px) 26px}
-.tnote{margin-top:20px;font-size:clamp(15px,1.2vw,17px);color:var(--mut)}
-@media (max-width:760px){.tools{gap:14px}.tool:not(#x){height:auto;border-radius:28px}.tool:not(#x) .say{display:block;width:auto;padding:28px 22px 0}.tool .big{font-size:28px}.tool .k{margin-top:12px}.tool .num{margin-top:18px}.tool.d .num{margin-top:22px}.tool .pc,.tool.d .pc{position:relative;inset:auto;height:360px;margin-top:20px}.tool.d .pc{height:450px}.tool.d .k{padding:14px 22px 24px}.tool.p .pc{height:430px}.tool.r .pc{height:460px}.tool.o .pc{height:190px}}
+/* the tools: one list, one window */
+.tb{margin-top:clamp(28px,4vw,52px);display:grid;gap:clamp(24px,3.6vw,52px);grid-template-columns:minmax(0,1fr) minmax(0,2.25fr);align-items:start}
+.tl>div{border-top:1px solid var(--line)}.tl>div:last-child{border-bottom:1px solid var(--line)}
+.tl [role=tab]{display:block;width:100%;padding:15px 0;border:0;background:none;text-align:left;font-size:19px;line-height:1.3;font-weight:600;letter-spacing:-.02em;color:var(--mut)}.tl [role=tab]:hover,.tl [aria-selected=true]{color:var(--ink)}
+.tl .td{display:none;padding:0 0 20px}.tl .on .td{display:block}.td p{font-size:17px;line-height:1.45}.td .tk{margin-top:10px;font-size:15px;color:var(--mut)}.td a{color:var(--ink);font-weight:600}.td .tn{margin-top:14px;display:flex;align-items:baseline;gap:10px;font-size:15px;line-height:1.3;color:var(--mut)}.td .tn b{font-size:32px;line-height:1;letter-spacing:-.04em;color:var(--val)}
+.tw{--wb:#fff;--ws:#f6f6f5;--wl:#e6e6e3;--wm:#6a6a71;--hl:#ffe2d6;border:1px solid var(--line);border-radius:18px;background:var(--wb);overflow:hidden;box-shadow:0 30px 70px -30px rgba(20,22,40,.28);font-size:15px;line-height:1.45}
+:root[data-theme="dark"] .tw{--wb:#19191b;--ws:#212124;--wl:#333338;--wm:#a5a5ad;--hl:#5a2a17;box-shadow:none}
+.tt{display:flex;justify-content:space-between;gap:12px;padding:13px 22px;background:var(--ws);border-bottom:1px solid var(--wl);font-size:14px}.tt span{color:var(--wm);white-space:nowrap}
+.tp{padding:24px 26px 26px;min-height:600px}.tp h4{margin:0 0 6px;font-size:14px;font-weight:600;color:var(--wm)}.tw button{font:inherit}
+.mo .tw.swp .tp:not([hidden])>*{animation:tin .5s both cubic-bezier(.2,.7,.2,1)}.mo .tw.swp .tp>:nth-child(2){animation-delay:.08s!important}.mo .tw.swp .tp>:nth-child(3){animation-delay:.16s!important}@keyframes tin{from{opacity:0;transform:translateY(10px)}}
+.dc{padding:0;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}.da{padding:24px 26px 20px}
+.dq{width:fit-content;max-width:100%;padding:10px 16px;border-radius:16px;background:var(--ink);color:var(--bg);font-weight:500}
+.dr{margin-top:16px;display:grid;gap:8px;font-size:16px}.dr p:first-child{font-weight:600}
+.dr button{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:6px;padding:0;border:0;border-radius:7px;background:var(--hl);color:var(--ink);font-size:13px;font-weight:600;position:relative}.dr button::after{content:"";position:absolute;inset:-9px}.dr button[aria-pressed=true]{background:var(--road);color:#161616}
+.dl em{font-style:normal}.dl{position:relative;height:62px;margin:26px 12px 14px}.dl i{position:absolute;top:28px;height:4px;border-radius:2px}.dl .ln0{left:0;right:0;background:var(--wl)}.dl .ok{background:var(--road)}
+.dl span{position:absolute;top:0;transform:translateX(-50%);display:grid;justify-items:center;font-size:13px;line-height:20px;white-space:nowrap}.dl span::after{content:"";width:12px;height:12px;margin:4px 0 2px;border-radius:50%;background:var(--road);border:2px solid var(--wb);box-sizing:content-box;order:1;margin-top:2px}.dl span b{order:2;font-weight:600}.dl .lim{color:var(--wm)}.dl .lim::after{width:3px;height:16px;margin:2px 0;border:0;border-radius:2px;background:var(--wm)}.dl .lim b{font-weight:400}
+.ds button,.rl button{display:grid;align-items:center;width:100%;min-height:44px;padding:7px 10px;margin:0 -10px;width:calc(100% + 20px);border:0;border-radius:10px;background:none;text-align:left}.ds button{grid-template-columns:62px 1fr auto;gap:10px}.ds button:hover,.rl button:hover{background:var(--ws)}.ds [aria-pressed=true],.rl [aria-pressed=true]{background:var(--ws)}.ds b{font-weight:600}.ds small,.rl small{font-size:14px;color:var(--wm)}
+.dp{background:var(--ws);border-left:1px solid var(--wl);padding:26px 24px}.lt{height:100%;padding:30px 28px;border-radius:4px;background:#fff;color:#1b1b1d;box-shadow:0 1px 2px rgba(0,0,0,.1),0 12px 30px -14px rgba(0,0,0,.25);font:14px/1.6 Georgia,"Times New Roman",serif}:root[data-theme="dark"] .lt{background:#ececea}
+.lt p+p{margin-top:12px}.lt .lh{display:flex;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1px solid #cfcfcb}.lt .lj{font-weight:700}.lt mark{background:#ffd3c0;color:inherit;padding:1px 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:17px}.hd sup,.tg sup{font-size:.68em;line-height:0}.pill{padding:5px 12px;border-radius:99px;background:var(--hl);font-size:14px;font-weight:600}.pr{color:var(--wm);font-size:15px}.pr b{margin-left:8px;font-size:26px;letter-spacing:-.03em;color:var(--ink)}
+.tg{width:100%;margin-top:16px;border-collapse:collapse;font-variant-numeric:tabular-nums}.tg th{padding:8px 0;font-size:14px;font-weight:500;color:var(--wm);text-align:right}.tg td{padding:20px 0;border-top:1px solid var(--wl);text-align:right;white-space:nowrap}.tg th:first-child,.tg td:first-child{text-align:left;white-space:normal;padding-left:12px}.tg th:last-child,.tg td:last-child{padding-right:12px}.tg th+th,.tg td+td{padding-left:12px}.tg td small{margin-left:6px;font-size:14px;color:var(--wm)}.tg .no{color:var(--wm)}.tg .bad td{background:var(--hl);font-weight:600}.tg .bad td:first-child{border-radius:10px 0 0 10px}.tg .bad td:last-child{border-radius:0 10px 10px 0;color:var(--val)}
+.nt{margin-top:18px;padding:0 12px;font-weight:600}
+.sb{display:flex;gap:3px;height:16px;margin-top:20px}.sb i{border-radius:4px;background:var(--road)}.sb i+i{background:var(--ink)}.sb i+i+i{background:#a9a9b0}.sl{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:10px;font-size:14px}.sl p{white-space:nowrap}.sl p::before{content:"";display:inline-block;width:9px;height:9px;margin-right:7px;border-radius:3px;background:var(--road)}.sl p:nth-child(2)::before{background:var(--ink)}.sl p:nth-child(3)::before{background:#a9a9b0}.up .no{font-size:14px}
+.td-s{display:block;width:100%;font-weight:500}.td-s text{fill:var(--wm);font-size:12.5px}.td-s .lb1{fill:var(--ink);font-weight:600;font-size:13.5px}.td-s .gr{stroke:var(--wl)}.td-s .a0{fill:#a9a9b0}.td-s .a1{fill:var(--road)}.td-s .a2{opacity:.42}.td-s .tdl{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:4 4}.td-s .tdt{fill:var(--bg);font-weight:600}.td-s .tdb{fill:var(--ink)}
+.lg{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--wm)}.lg::before{content:"";width:18px;height:5px;border-radius:3px;background:var(--road)}.pt{margin-top:8px}.pt td{padding:7px 0}.pt .cr{color:var(--val);font-weight:600}
+.rd{padding:0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.rd>div:first-child{padding:22px 26px}.rl button{grid-template-columns:1fr auto;gap:3px 12px;padding:22px 12px;margin:0 -12px;width:calc(100% + 24px)}.rl b{grid-column:1;font-weight:600}.rl small{grid-column:1}.rl time{grid-row:1/3;grid-column:2;font-size:14px;color:var(--wm)}
+.rb{padding:26px;background:var(--ws);border-left:1px solid var(--wl)}.rb h5{margin:0;font-size:20px;line-height:1.25;letter-spacing:-.02em}.rb dl{margin:18px 0 0}.rb dl div{padding:20px 0;border-top:1px solid var(--wl)}.rb dt{font-size:14px;color:var(--wm)}.rb dd{font-size:18px;font-weight:600;letter-spacing:-.01em}
+.ol>div{display:grid;grid-template-columns:1fr auto;gap:14px 16px;align-items:center;padding:34px 0;border-top:1px solid var(--wl)}.ol>div:first-child{border:0;padding-top:4px}.ol h5{margin:0;font-size:19px;letter-spacing:-.02em}.ol h5+span{color:var(--wm)}.ol .ap{min-width:132px;min-height:44px;padding:0 20px;border:0;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:600}.ol .ap[aria-pressed=true]{background:var(--hl);color:var(--ink)}
+.st3{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:14px}.st3 span{padding-top:8px;border-top:4px solid var(--road);border-radius:2px}.st3 span:last-child{border-color:var(--wl);color:var(--wm)}.don .st3 span:last-child{border-color:var(--road);color:var(--ink)}
+@media (max-width:999px){.tb{grid-template-columns:minmax(0,1fr);gap:20px}.tl{display:flex;overflow-x:auto;gap:8px;margin:0 calc(-1*max(5vw,20px));padding:4px max(5vw,20px);scrollbar-width:none}.tl::-webkit-scrollbar{display:none}.tl>div,.tl>div:last-child{border:0;flex:none}.tl [role=tab]{width:auto;min-height:44px;padding:0 17px;border:1px solid var(--line);border-radius:99px;font-size:16px;white-space:nowrap}.tl [aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}.tl .td,.tl .on .td{display:none}.tm{display:block!important}.tt b{display:none}.tp{min-height:0}}
+.tm{display:none}
+@media (max-width:700px){.dc,.rd{grid-template-columns:minmax(0,1fr)}.dp,.rb{border-left:0;border-top:1px solid var(--wl)}.da,.tp:not(.dc):not(.rd),.rd>div:first-child{padding:20px 18px}.dp{padding:18px}.rb{padding:20px 18px}.lt{padding:22px 20px;height:auto}.tt{padding:12px 18px}.tg td:first-child,.tg th:first-child{padding-left:8px}.tg th+th,.tg td+td{padding-left:8px}.tg th:last-child,.tg td:last-child{padding-right:8px}.tg{font-size:14px}.tg td{padding:12px 0}.rl button{padding:12px}.rb dl div{padding:11px 0}.ol>div{padding:22px 0}.nt{padding:0 8px}.up th:nth-child(3),.up td:nth-child(3){display:none}.pr b{font-size:22px}.td-s{width:calc(100% + 16px);margin:0 -8px}.td-s text{font-size:22px}.td-s .lb1{font-size:23px}.ol>div{grid-template-columns:1fr}.ol .ap{justify-self:start;grid-row:3}.sl{gap:4px 16px}}
 @media print{.fab,.nav,.ask,.chips,.chatw,.mod,.cook,.end,.mo-b,.rail,canvas{display:none!important}.mo .ride,.mo .stage{height:auto;position:static}.mo .stop,.mo .hero{position:static;opacity:1}[hidden]{display:block!important}}
 </style>
 </head>
@@ -236,14 +254,27 @@ input::placeholder,textarea::placeholder{color:var(--mut);opacity:1}
 </div><ul class="sk" aria-label="Skills and tools" data-i-al="skL"><li>FIDIC</li><li data-i="skC">Claims</li><li data-i="skI">Payment certificates</li><li>Primavera P6</li><li>TILOS</li><li>Power BI</li><li>Microsoft AX</li><li>Python</li><li>SQL</li><li>RAG</li><li data-i="skE">Turkish, English (C1)</li></ul></div></section>
 
 <section class="band" id="projects"><div class="w"><h2 data-i="tH">AI tools</h2><p class="sub" data-i="tSub">Built in Python with Claude Code, for contract, planning and tender work.</p>
-<div class="tools">
-<article class="tool d"><div class="say"><div><h3 data-i="p1t">Document Control (DCC)</h3><p class="big" data-i="p1">Answers contract questions and links to the source letters.</p></div><p class="num"><b data-i="n1">31,018</b><span data-i="n1c">PDF files: letters and attachments</span></p></div><div class="pc" data-pic="dots" role="img" data-i-al="p1A"><canvas aria-hidden="true"></canvas><div hidden><i data-i="zQ">Was notice given in time?</i><i data-i="zA">Yes, on day 12 of 28.</i><i data-i="zN1">Delay notice</i><i data-i="zN2">Engineer’s reply</i><i data-i="zN3">Our answer</i></div></div><p class="k">RAG, Claude API, pgvector</p></article>
-<article class="tool i"><div class="say"><h3 data-i="p3t">Payment Certificates (IPC)</h3><p class="big" data-i="p3">Finds the line that does not match the measurement book.</p><p class="k">Python, Excel</p></div><div class="pc" data-pic="sheet" role="img" data-i-al="p3A"><canvas aria-hidden="true"></canvas><div hidden><i data-i="zR3">Concrete</i><i data-i="zB">Book</i><i data-i="zT">Claimed</i></div></div></article>
-<article class="tool p"><div class="say"><h3 data-i="p7t">Planning and Reports</h3><p class="big" data-i="p7">Draws time-distance charts from the P6 programme.</p><p class="k" data-i="p7k">Critical path, weekly and monthly reports</p></div><div class="pc" data-pic="road" role="img" data-i-al="p7A"><canvas aria-hidden="true"></canvas><div hidden><i data-i="zG1">Earthworks</i><i data-i="zG2">Subbase</i><i data-i="zG5">Asphalt</i><i data-i="zToday">Today</i></div></div></article>
-<article class="tool u"><div class="say"><h3 data-i="p5t">BOQ and Unit Price Analysis</h3><p class="big" data-i="p5">Splits every price into labour, plant and material.</p><p class="num"><b>406</b><span data-i="n5c">analyses from 5 tenders</span></p></div><div class="pc" data-pic="cube" role="img" data-i-al="p5A"><canvas aria-hidden="true"></canvas><div hidden><i data-i="bL">Labour</i><i data-i="bP">Plant</i><i data-i="bM">Material</i></div></div></article>
-<article class="tool r"><div class="say"><h3 data-i="p8t">Tender Radar and Briefs</h3><p class="big" data-i="p8">Scans new tenders every day and turns tender files into short briefs.</p><p class="k" data-i="p8k">TED, World Bank, EBRD, UK</p></div><div class="pc" data-pic="stream" role="img" data-i-al="p8A"><canvas aria-hidden="true"></canvas><div hidden><i data-i="zU2">Motorway section</i><i data-i="zK1">Similar projects</i><i data-i="zK2">Turnover</i><i data-i="zK3">Deadline</i></div></div></article>
-<article class="tool o"><div class="say"><h3 data-i="o1t">Virtual Office</h3><p class="big" data-i="o1">AI agents prepare the documents. A person approves them.</p><p class="k"><span data-i="dev">QubiOps, in development</span>. <a href="https://qubiops.com" target="_blank" rel="noopener">qubiops.com</a></p></div><div class="pc" data-pic="desk" role="img" data-i-al="o1A"><canvas aria-hidden="true"></canvas></div></article>
-</div><p class="tnote" data-i="tNote">Values in the images are examples.</p></div></section>
+<div class="tb"><div class="tl" role="tablist" aria-orientation="vertical" data-i-al="tH" aria-label="AI tools">
+<div class="on"><button type="button" role="tab" id="tq0" aria-controls="tp0" aria-selected="true" data-i="p1t">Document Control (DCC)</button><div class="td"><p data-i="p1">Answers contract questions and links to the source letters.</p><p class="tn"><b data-i="n1">31,018</b><span data-i="n1c">PDF files: letters and attachments</span></p><p class="tk">RAG, Claude API, pgvector</p></div></div>
+<div><button type="button" role="tab" id="tq1" aria-controls="tp1" aria-selected="false" tabindex="-1" data-i="p7t">Planning and Reports</button><div class="td"><p data-i="p7">Draws time-distance charts from the P6 programme.</p><p class="tk" data-i="p7k">Critical path, weekly and monthly reports</p></div></div>
+<div><button type="button" role="tab" id="tq2" aria-controls="tp2" aria-selected="false" tabindex="-1" data-i="p3t">Payment Certificates (IPC)</button><div class="td"><p data-i="p3">Finds the line that does not match the measurement book.</p><p class="tk">Python, Excel</p></div></div>
+<div><button type="button" role="tab" id="tq3" aria-controls="tp3" aria-selected="false" tabindex="-1" data-i="p5t">BOQ and Unit Price Analysis</button><div class="td"><p data-i="p5">Splits every price into labour, plant and material.</p><p class="tn"><b>406</b><span data-i="n5c">analyses from 5 tenders</span></p></div></div>
+<div><button type="button" role="tab" id="tq4" aria-controls="tp4" aria-selected="false" tabindex="-1" data-i="p8t">Tender Radar and Briefs</button><div class="td"><p data-i="p8">Scans new tenders every day and turns tender files into short briefs.</p><p class="tk" data-i="p8k">TED, World Bank, EBRD, UK</p></div></div>
+<div><button type="button" role="tab" id="tq5" aria-controls="tp5" aria-selected="false" tabindex="-1" data-i="o1t">Virtual Office</button><div class="td"><p data-i="o1">AI agents prepare the documents. A person approves them.</p><p class="tk"><span data-i="dev">QubiOps, in development</span>. <a href="https://qubiops.com" target="_blank" rel="noopener">qubiops.com</a></p></div></div>
+</div>
+<div class="td tm" id="tm"></div>
+<div class="tw"><div class="tt"><b id="twT"></b><span data-i="wS">Sample data</span></div>
+<div class="tp dc" role="tabpanel" id="tp0" aria-labelledby="tq0"><div class="da"><p class="dq" data-i="wQ">Was the delay notice given in time?</p>
+<div class="dr"><p><span data-i="wA1">Yes. The notice was given on day 12. Clause 20.1 allows 28 days.</span><button type="button" data-g="0" aria-label="C-0412">1</button></p><p><span data-i="wA2">A week later the Engineer asked for the detailed claim.</span><button type="button" data-g="1" aria-label="E-0198">2</button></p><p><span data-i="wA3">It was sent on day 40, within the 42-day limit.</span><button type="button" data-g="2" aria-label="C-0437">3</button></p></div>
+<div class="dl" aria-hidden="true"><i class="ln0"></i><i class="ok" style="left:0;width:28.57%"></i><span style="left:0.00%"><em data-i="wEv">Event</em><b>0</b></span><span style="left:28.57%"><em data-i="wNo">Notice</em><b>12</b></span><span class="lim" style="left:66.67%"><em data-i="wLi">Limit</em><b>28</b></span><span style="left:95.24%"><em data-i="wCl">Claim</em><b>40</b></span></div>
+<h4 data-i="wSrc">Sources</h4><div class="ds"><button type="button" data-g="0"><b>C-0412</b><span data-i="zN1">Delay notice</span><small data-d="2025-03-12"></small></button><button type="button" data-g="1"><b>E-0198</b><span data-i="zN2">Engineer’s reply</span><small data-d="2025-03-19"></small></button><button type="button" data-g="2"><b>C-0437</b><span data-i="wL3">Detailed claim</span><small data-d="2025-04-09"></small></button></div></div>
+<div class="dp" lang="en" aria-live="polite"><div class="lt"><p class="lh"><span>C-0412</span><span>12 March 2025</span></p><p>To the Engineer</p><p class="lj">Notice of claim, Sub-Clause 20.1</p><p>We refer to the late handover of the site at km 12+400.</p><p><mark>We hereby give notice that this event, which we became aware of on 28 February 2025, will delay completion.</mark></p><p>Full particulars will follow within the contractual period.</p></div><div class="lt" hidden><p class="lh"><span>E-0198</span><span>19 March 2025</span></p><p>To the Contractor</p><p class="lj">Your letter C-0412</p><p>We acknowledge receipt of your notice of 12 March 2025.</p><p><mark>Please submit your fully detailed claim, with supporting records, within the period stated in Sub-Clause 20.1.</mark></p><p>Please keep the contemporary records available for inspection.</p></div><div class="lt" hidden><p class="lh"><span>C-0437</span><span>9 April 2025</span></p><p>To the Engineer</p><p class="lj">Detailed claim, late site handover</p><p>Further to our notice C-0412, we enclose our fully detailed claim.</p><p><mark>It sets out the contractual basis, the delay analysis and the extension of time requested.</mark></p><p>Enclosures: programme, site diaries and photographs.</p></div></div></div>
+<div class="tp" role="tabpanel" id="tp1" aria-labelledby="tq1" hidden><div class="hd"><b data-i="p7T">Time-distance chart</b><span class="lg" data-i="wCr">Critical path</span></div><svg class="td-s" viewBox="0 0 640 318" role="img" data-i-al="p7A" font-family="inherit"><path class="gr" d="M58,34.0H616"/><text x="48" y="55.0" text-anchor="end" data-m="2"></text><path class="gr" d="M58,68.4H616"/><text x="48" y="89.4" text-anchor="end" data-m="3"></text><path class="gr" d="M58,101.7H616"/><text x="48" y="122.7" text-anchor="end" data-m="4"></text><path class="gr" d="M58,136.1H616"/><text x="48" y="157.1" text-anchor="end" data-m="5"></text><path class="gr" d="M58,169.4H616"/><text x="48" y="190.4" text-anchor="end" data-m="6"></text><path class="gr" d="M58,203.9H616"/><text x="48" y="224.9" text-anchor="end" data-m="7"></text><path class="gr" d="M58,238.3H616"/><text x="48" y="259.3" text-anchor="end" data-m="8"></text><path class="gr" d="M58,271.6H616"/><text x="48" y="292.6" text-anchor="end" data-m="9"></text><path class="gr" d="M58,306.0H616"/><path class="gr" d="M58,34V306"/><text x="58" y="22" text-anchor="middle">0 km</text><path class="gr" d="M151,34V306"/><text x="151" y="22" text-anchor="middle">3</text><path class="gr" d="M244,34V306"/><text x="244" y="22" text-anchor="middle">6</text><path class="gr" d="M337,34V306"/><text x="337" y="22" text-anchor="middle">9</text><path class="gr" d="M430,34V306"/><text x="430" y="22" text-anchor="middle">12</text><path class="gr" d="M523,34V306"/><text x="523" y="22" text-anchor="middle">15</text><path class="gr" d="M616,34V306"/><text x="616" y="22" text-anchor="end">18</text><defs><clipPath id="tcp"><path d="M0,0H640V148.4 H0z"/></clipPath></defs><path class="a0 a2" d="M58,34.0L395.9,102.0v22L58,56.0z"/><path class="a0 a2" d="M426.9,108.2L616,146.3v22L426.9,130.2z"/><path class="a1 a2" d="M58,117.3L616,193.9v20L58,137.3z"/><path class="a1 a2" d="M58,179.4L616,243.4v16L58,195.4z"/><rect class="a1 a2" x="400.6" y="36.2" width="21.7" height="132.1" rx="2"/><g clip-path="url(#tcp)"><path class="a0 " d="M58,34.0L395.9,102.0v22L58,56.0z"/><path class="a0 " d="M426.9,108.2L616,146.3v22L426.9,130.2z"/><path class="a1 " d="M58,117.3L616,193.9v20L58,137.3z"/><path class="a1 " d="M58,179.4L616,243.4v16L58,195.4z"/><rect class="a1 " x="400.6" y="36.2" width="21.7" height="132.1" rx="2"/></g><path class="tdl" d="M58,148.4H616"/><text class="lb1" x="95.2" y="91.7" data-i="zG1">Earthworks</text><text class="lb1" x="432.9" y="52.9" data-i="wBr">Bridge</text><text class="lb1" x="461" y="207" data-i="zG2">Subbase</text><text class="lb1" x="157.2" y="231.6" data-i="zG5">Asphalt</text><text x="374.2" y="141.4" text-anchor="end" class="lb1" data-i="zToday">Today</text></svg><table class="tg pt"><thead><tr><th data-i="wAc">Activity</th><th data-i="wSt">Start</th><th data-i="wFi">Finish</th><th data-i="wFl">Float, days</th></tr></thead><tbody><tr><td data-i="zG1">Earthworks</td><td data-d="2026-03-01"></td><td data-d="2026-06-30"></td><td>9</td></tr><tr><td data-i="wBr">Bridge</td><td data-d="2026-03-03"></td><td data-d="2026-06-30"></td><td class="cr">0</td></tr><tr><td data-i="zG2">Subbase</td><td data-d="2026-05-15"></td><td data-d="2026-08-10"></td><td class="cr">0</td></tr><tr><td data-i="zG5">Asphalt</td><td data-d="2026-07-10"></td><td data-d="2026-09-20"></td><td class="cr">0</td></tr></tbody></table></div>
+<div class="tp" role="tabpanel" id="tp2" aria-labelledby="tq2" hidden><div class="hd"><b data-i="wCe">Payment certificate 12</b><span class="pill" data-i="wOk">6 items, 1 to correct</span></div><table class="tg"><thead><tr><th data-i="wIt">Item</th><th data-i="zB">Book</th><th data-i="zT">Claimed</th><th data-i="wDi">Diff.</th></tr></thead><tbody><tr><td><span data-i="wEx">Excavation</span><small>m<sup>3</sup></small></td><td><span data-n="12400"></span></td><td><span data-n="12400"></span></td><td class="no">0</td></tr><tr><td><span data-i="wEm">Embankment</span><small>m<sup>3</sup></small></td><td><span data-n="38650"></span></td><td><span data-n="38650"></span></td><td class="no">0</td></tr><tr><td><span data-i="zG2">Subbase</span><small>m<sup>3</sup></small></td><td><span data-n="9180"></span></td><td><span data-n="9180"></span></td><td class="no">0</td></tr><tr class="bad"><td><span data-i="wC">Concrete C30/37</span><small>m<sup>3</sup></small></td><td><span data-n="96"></span></td><td><span data-n="104"></span></td><td>+8</td></tr><tr><td><span data-i="wRe">Reinforcement</span><small>t</small></td><td><span data-n="14"></span></td><td><span data-n="14"></span></td><td class="no">0</td></tr><tr><td><span data-i="zG5">Asphalt</span><small>t</small></td><td><span data-n="2310"></span></td><td><span data-n="2310"></span></td><td class="no">0</td></tr></tbody></table><p class="nt" data-i="wNt">Concrete is 8 over the measurement book. Correct it before submission.</p></div>
+<div class="tp" role="tabpanel" id="tp3" aria-labelledby="tq3" hidden><div class="hd"><b><span data-i="wC">Concrete C30/37</span>, 1 m<sup>3</sup></b><span class="pr"><span data-i="wTo">Unit price</span> <b data-n="115" data-f="2" data-e></b></span></div><div class="sb" aria-hidden="true"><i style="flex:13"></i><i style="flex:6.5"></i><i style="flex:80.5"></i></div><div class="sl"><p><span data-i="bL">Labour</span> <b data-p="13"></b></p><p><span data-i="bP">Plant</span> <b data-p="7"></b></p><p><span data-i="bM">Material</span> <b data-p="80"></b></p></div><table class="tg up"><thead><tr><th data-i="wRs">Resource</th><th data-i="wQt">Quantity</th><th data-i="wRt">Rate</th><th data-i="wAm">Amount</th></tr></thead><tbody><tr><td data-i="wCw">Concrete crew</td><td><span data-n="0.6" data-f="2"></span><small>h</small></td><td class="no"><span data-n="25" data-f="2"></span></td><td><span data-n="15" data-f="2"></span></td></tr><tr><td data-i="wPu">Concrete pump</td><td><span data-n="0.05" data-f="2"></span><small>h</small></td><td class="no"><span data-n="120" data-f="2"></span></td><td><span data-n="6" data-f="2"></span></td></tr><tr><td data-i="wVi">Vibrator</td><td><span data-n="0.3" data-f="2"></span><small>h</small></td><td class="no"><span data-n="5" data-f="2"></span></td><td><span data-n="1.5" data-f="2"></span></td></tr><tr><td data-i="wRm">Ready-mix concrete</td><td><span data-n="1.02" data-f="2"></span><small>m<sup>3</sup></small></td><td class="no"><span data-n="90" data-f="2"></span></td><td><span data-n="91.8" data-f="2"></span></td></tr><tr><td data-i="wCu">Curing compound</td><td><span data-n="0.2" data-f="2"></span><small>kg</small></td><td class="no"><span data-n="3.5" data-f="2"></span></td><td><span data-n="0.7" data-f="2"></span></td></tr></tbody></table></div>
+<div class="tp rd" role="tabpanel" id="tp4" aria-labelledby="tq4" hidden><div><h4 data-i="wNw">New notices</h4><div class="rl"><button type="button" data-g="0"><b data-i="wT1">Motorway section, 24 km</b><small>TED, <span data-i="mRo">Romania</span></small><time data-d="2027-03-18"></time></button><button type="button" data-g="1"><b data-i="wT2">Regional road rehabilitation</b><small><span data-i="wWB">World Bank</span>, <span data-i="mUz">Uzbekistan</span></small><time data-d="2027-02-26"></time></button><button type="button" data-g="2"><b data-i="wT3">Bypass and two interchanges</b><small>EBRD, <span data-i="mRs">Serbia</span></small><time data-d="2027-03-05"></time></button><button type="button" data-g="3"><b data-i="wT4">Road resurfacing</b><small>Find a Tender, <span data-i="wGB">UK</span></small><time data-d="2027-02-12"></time></button></div></div><div class="rb" aria-live="polite"><div><h5 data-i="wT1">Motorway section, 24 km</h5><dl><div><dt data-i="zK1">Similar projects</dt><dd data-i="wK1">2 in 10 years</dd></div><div><dt data-i="zK2">Turnover</dt><dd data-c="120000000"></dd></div><div><dt data-i="wBs">Bid security</dt><dd data-p="2"></dd></div><div><dt data-i="zK3">Deadline</dt><dd data-d="2027-03-18"></dd></div></dl></div><div hidden><h5 data-i="wT2">Regional road rehabilitation</h5><dl><div><dt data-i="zK1">Similar projects</dt><dd data-i="wK2">1 in 5 years</dd></div><div><dt data-i="zK2">Turnover</dt><dd data-c="35000000"></dd></div><div><dt data-i="wBs">Bid security</dt><dd data-p="2"></dd></div><div><dt data-i="zK3">Deadline</dt><dd data-d="2027-02-26"></dd></div></dl></div><div hidden><h5 data-i="wT3">Bypass and two interchanges</h5><dl><div><dt data-i="zK1">Similar projects</dt><dd data-i="wK1">2 in 10 years</dd></div><div><dt data-i="zK2">Turnover</dt><dd data-c="60000000"></dd></div><div><dt data-i="wBs">Bid security</dt><dd data-p="1"></dd></div><div><dt data-i="zK3">Deadline</dt><dd data-d="2027-03-05"></dd></div></dl></div><div hidden><h5 data-i="wT4">Road resurfacing</h5><dl><div><dt data-i="zK1">Similar projects</dt><dd data-i="wK2">1 in 5 years</dd></div><div><dt data-i="zK2">Turnover</dt><dd data-c="15000000"></dd></div><div><dt data-i="wBs">Bid security</dt><dd data-p="0"></dd></div><div><dt data-i="zK3">Deadline</dt><dd data-d="2027-02-12"></dd></div></dl></div></div></div>
+<div class="tp" role="tabpanel" id="tp5" aria-labelledby="tq5" hidden><div class="ol"><div><div><h5 data-i="wD1">Monthly report</h5><span data-i="wG1">Reporting agent</span></div><button type="button" class="ap" aria-pressed="false"><span data-i="tOk">Approve</span><span data-i="wAp" hidden>Approved</span></button><p class="st3"><span data-i="wDr">Drafted</span><span data-i="wCk">Checked</span><span data-i="wWa">Approval</span></p></div><div><div><h5 data-i="wD2">Payment check</h5><span data-i="wG2">Cost control agent</span></div><button type="button" class="ap" aria-pressed="false"><span data-i="tOk">Approve</span><span data-i="wAp" hidden>Approved</span></button><p class="st3"><span data-i="wDr">Drafted</span><span data-i="wCk">Checked</span><span data-i="wWa">Approval</span></p></div><div><div><h5 data-i="wD3">Tender brief</h5><span data-i="wG3">Tender agent</span></div><button type="button" class="ap" aria-pressed="false"><span data-i="tOk">Approve</span><span data-i="wAp" hidden>Approved</span></button><p class="st3"><span data-i="wDr">Drafted</span><span data-i="wCk">Checked</span><span data-i="wWa">Approval</span></p></div></div></div>
+</div></div></div></section>
 
 <section class="band askb"><div class="w"><h2 data-i="askH">Ask my assistant</h2>
 <form class="ask" onsubmit="P.askForm(event)"><input type="text" id="heroq" autocomplete="off" aria-label="Ask about my work" data-i-al="askPh" placeholder="Ask about my work" data-i-ph="askPh"><button class="go" aria-label="Send question" data-i-al="askGo"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5"/></svg></button></form>
@@ -329,6 +360,7 @@ const LANGS=["en","tr","sr","de"],X={"nExp":["Experience","Deneyim","Iskustvo","
 "secB":["Projects in 2 countries, tenders in 20+","2 ülkede proje, 20’den fazla ülkede ihale","Projekti u 2 zemlje, tenderi u više od 20","Projekte in 2 Ländern, Ausschreibungen in über 20"],
 "mTr":["Türkiye","Türkiye","Turska","Türkei"],
 "mKz":["Kazakhstan","Kazakistan","Kazahstan","Kasachstan"],
+"mUz":["Uzbekistan","Özbekistan","Uzbekistan","Usbekistan"],
 "m1h":["Projects","Projeler","Projekti","Projekte"],
 "m1":["Serbia and Türkiye","Sırbistan ve Türkiye","Srbija i Turska","Serbien und die Türkei"],
 "m2h":["Education","Eğitim","Obrazovanje","Ausbildung"],
@@ -385,25 +417,16 @@ const LANGS=["en","tr","sr","de"],X={"nExp":["Experience","Deneyim","Iskustvo","
 "who2":["FIDIC, Planning & Claims","FIDIC, Planlama ve Hak Talebi","FIDIC, planiranje i zahtevi","FIDIC, Terminplanung & Claims"],
 "who3":["Building AI & RAG Systems for Construction","İnşaat için Yapay Zekâ ve RAG Geliştirme","Razvoj AI i RAG sistema za građevinarstvo","Entwicklung von KI & RAG für den Bau"],
 "mRs":["Serbia","Sırbistan","Srbija","Serbien"],
-"zQ":["Was notice given in time?","Bildirim süresinde yapıldı mı?","Da li je rok ispoštovan?","Kam die Anzeige rechtzeitig?"],
-"zA":["Yes, on day 12 of 28.","Evet, 28 günün 12. gününde.","Da, 12. dana od 28.","Ja, an Tag 12 von 28."],
-"zN1":["Delay notice","Gecikme bildirimi","Obaveštenje","Anzeige"],
-"zN3":["Our answer","Bizim cevabımız","Naš odgovor","Unsere Antwort"],
-"p1A":["Thousands of dots, one for each file. A question dims them and three linked letters light up with the answer.","Her dosya için bir nokta, binlerce nokta. Soru gelince hepsi kararır, birbirine bağlı üç yazı cevapla birlikte aydınlanır.","Hiljade tačaka, po jedna za svaki fajl. Na pitanje se zatamne, a tri povezana dopisa zasvetle sa odgovorom.","Tausende Punkte, einer je Datei. Auf eine Frage werden sie dunkel, drei verbundene Schreiben leuchten mit der Antwort auf."],
+"mRo":["Romania","Romanya","Rumunija","Rumänien"],
+"zN1":["Delay notice","Gecikme bildirimi","Obaveštenje o kašnjenju","Verzugsanzeige"],
 "zG2":["Subbase","Alttemel","Tampon","Tragschicht"],
 "zG5":["Asphalt","Asfalt","Asfalt","Asphalt"],
-"p7A":["Programme bars tilt into a time and distance chart, and the road below is built up to today","İş programı çubukları zaman ve mesafe grafiğine döner, alttaki yol bugüne kadar yapılır","Trake plana prelaze u dijagram vreme i put, a put ispod izgrađen je do danas","Balken werden zum Weg-Zeit-Diagramm, die Straße darunter ist bis heute gebaut"],
+"p7A":["Time-distance chart: earthworks, bridge, subbase and asphalt along an 18 km road","Zaman-mesafe grafiği: 18 km yol boyunca toprak işleri, köprü, alttemel ve asfalt","Dijagram vreme–put: zemljani radovi, most, tampon i asfalt na 18 km puta","Weg-Zeit-Diagramm: Erdarbeiten, Brücke, Tragschicht und Asphalt auf 18 km Straße"],
 "zB":["Book","Defter","Knjiga","Aufmaß"],
-"zT":["Claimed","Hakediş","Situacija","Rechnung"],
-"zR3":["Concrete","Beton","Beton","Beton"],
-"p3A":["A certificate is scanned and the one line that does not match lifts off the page","Hakediş taranır, uymayan tek satır sayfadan ayrılıp öne çıkar","Situacija se skenira, a jedina stavka koja se ne slaže izdvaja se iz lista","Eine Rechnung wird geprüft, die eine unpassende Zeile hebt sich vom Blatt ab"],
-"p5A":["One cubic metre of concrete opens into three layers: labour, plant and material","Bir metreküp beton üç dilime açılır: işçilik, makine ve malzeme","Kubni metar betona otvara se u tri sloja: rad, mašine i materijal","Ein Kubikmeter Beton öffnet sich in drei Schichten: Lohn, Gerät und Material"],
-"zU2":["Motorway section","Otoyol kesimi","Deonica autoputa","Autobahnabschnitt"],
+"zT":["Claimed","Hakediş","Situacija","Rechn."],
 "zK1":["Similar projects","Benzer işler","Slični projekti","Referenzen"],
 "zK2":["Turnover","Ciro","Godišnji promet","Umsatz"],
 "zK3":["Deadline","Son tarih","Rok","Frist"],
-"p8A":["A stream of notices passes. One motorway notice leaves it and becomes a one-page brief.","İlanlar akıp geçer. Bir otoyol ilanı ayrılır ve bir sayfalık nota dönüşür.","Oglasi prolaze u nizu. Jedan za autoput izdvaja se i postaje sažetak na jednoj strani.","Meldungen ziehen vorbei. Eine Autobahn löst sich und wird zur Kurzfassung auf einer Seite."],
-"o1A":["Three prepared documents wait for one approval","Hazırlanan üç belge tek bir onayı bekler","Tri pripremljena dokumenta čekaju jedno odobrenje","Drei vorbereitete Dokumente warten auf eine Freigabe"],
 "m3a":["Europe","Avrupa","Evropa","Europa"],
 "m3b":["Caucasus and Central Asia","Kafkasya ve Orta Asya","Kavkaz i Centralna Azija","Kaukasus und Zentralasien"],
 "m3c":["Georgia, Kazakhstan, Kyrgyzstan, Uzbekistan","Gürcistan, Kazakistan, Kırgızistan, Özbekistan","Gruzija, Kazahstan, Kirgistan, Uzbekistan","Georgien, Kasachstan, Kirgisistan, Usbekistan"],
@@ -429,17 +452,74 @@ const LANGS=["en","tr","sr","de"],X={"nExp":["Experience","Deneyim","Iskustvo","
 "n1c":["PDF files: letters and attachments","PDF: yazılar ve ekleri","PDF fajlova: dopisi i prilozi","PDF-Dateien: Schreiben und Anlagen"],
 "n5c":["analyses from 5 tenders","analiz, 5 ihaleden","analiza sa 5 tendera","Analysen aus 5 Ausschreibungen"],
 "tdy":["2024 to today","2024’ten bugüne","Od 2024. do danas","2024 bis heute"],
+"tOk":["Approve","Onayla","Odobri","Freigeben"],
 "bL":["Labour","İşçilik","Rad","Lohn"],
 "bP":["Plant","Makine","Mašine","Gerät"],
 "bM":["Material","Malzeme","Materijal","Material"],
-"tNote":["Values in the images are examples.","Görsellerdeki değerler örnektir.","Vrednosti na slikama su primeri.","Die Werte in den Bildern sind Beispiele."],
 "p7k":["Critical path, weekly and monthly reports","Kritik yol, haftalık ve aylık raporlar","Kritični put, nedeljni i mesečni izveštaji","Kritischer Weg, Wochen- und Monatsberichte"],
 "zToday":["Today","Bugün","Danas","Heute"],
 "p8k":["TED, World Bank, EBRD, UK","TED, Dünya Bankası, EBRD, İngiltere","TED, Svetska banka, EBRD, Velika Britanija","TED, Weltbank, EBRD, Großbritannien"],
 "mSt":["Stanford (online)","Stanford (çevrimiçi)","Stanford (onlajn)","Stanford (online)"],
 "mMi":["Michigan (online)","Michigan (çevrimiçi)","Michigan (onlajn)","Michigan (online)"],
 "mLe":["Leiden (online)","Leiden (çevrimiçi)","Leiden (onlajn)","Leiden (online)"],
-"m2o":["Online courses","Çevrimiçi kurslar","Onlajn kursevi","Online-Kurse"]};
+"m2o":["Online courses","Çevrimiçi kurslar","Onlajn kursevi","Online-Kurse"],
+"wS":["Sample data","Örnek veri","Primer podataka","Beispieldaten"],
+"wQ":["Was the delay notice given in time?","Gecikme bildirimi süresinde yapıldı mı?","Da li je obaveštenje o kašnjenju poslato na vreme?","Kam die Verzugsanzeige rechtzeitig?"],
+"wA1":["Yes. The notice was given on day 12. Clause 20.1 allows 28 days.","Evet. Bildirim 12. günde yapıldı. Madde 20.1 buna 28 gün tanıyor.","Da. Obaveštenje je poslato 12. dana. Klauzula 20.1 daje rok od 28 dana.","Ja. Die Anzeige kam an Tag 12. Klausel 20.1 lässt 28 Tage zu."],
+"wA2":["A week later the Engineer asked for the detailed claim.","Mühendis bir hafta sonra ayrıntılı talebi istedi.","Nedelju dana kasnije Inženjer je tražio detaljan zahtev.","Eine Woche später bat der Engineer um den ausführlichen Antrag."],
+"wA3":["It was sent on day 40, within the 42-day limit.","Talep 40. günde, 42 günlük süre içinde gönderildi.","Zahtev je poslat 40. dana, u roku od 42 dana.","Er ging an Tag 40 ein, innerhalb der Frist von 42 Tagen."],
+"wSrc":["Sources","Kaynaklar","Izvori","Quellen"],
+"wL3":["Detailed claim","Ayrıntılı talep","Detaljan zahtev","Ausführlicher Antrag"],
+"wEv":["Event","Olay","Događaj","Ereignis"],
+"wNo":["Notice","Bildirim","Obaveštenje","Anzeige"],
+"wCl":["Claim","Talep","Zahtev","Antrag"],
+"wLi":["Limit","Süre","Rok","Frist"],
+"wBr":["Bridge","Köprü","Most","Brücke"],
+"wCr":["Critical path","Kritik yol","Kritični put","Kritischer Weg"],
+"wSt":["Start","Başlangıç","Početak","Beginn"],
+"wFi":["Finish","Bitiş","Kraj","Ende"],
+"wFl":["Float, days","Bolluk, gün","Rezerva, dana","Puffer, Tage"],
+"wAc":["Activity","İş","Aktivnost","Vorgang"],
+"wCe":["Payment certificate 12","Hakediş 12","Privremena situacija 12","Abschlagsrechnung 12"],
+"wOk":["6 items, 1 to correct","6 kalem, 1 düzeltme","6 stavki, 1 ispravka","6 Positionen, 1 Korrektur"],
+"wIt":["Item","Kalem","Stavka","Position"],
+"wDi":["Diff.","Fark","Razlika","Diff."],
+"wEx":["Excavation","Kazı","Iskop","Aushub"],
+"wEm":["Embankment","Dolgu","Nasip","Damm"],
+"wC":["Concrete C30/37","Beton C30/37","Beton C30/37","Beton C30/37"],
+"wRe":["Reinforcement","Donatı","Armatura","Bewehrung"],
+"wNt":["Concrete is 8 over the measurement book. Correct it before submission.","Beton, ölçüm defterinden 8 fazla. Göndermeden önce düzeltilmeli.","Beton je za 8 veći nego u građevinskoj knjizi. Ispraviti pre slanja.","Beton liegt um 8 über dem Aufmaß. Vor dem Einreichen korrigieren."],
+"wRs":["Resource","Girdi","Resurs","Einsatz"],
+"wQt":["Quantity","Miktar","Količina","Menge"],
+"wRt":["Rate","Fiyat","Cena","Preis"],
+"wAm":["Amount","Tutar","Iznos","Betrag"],
+"wTo":["Unit price","Birim fiyat","Jedinična cena","Einheitspreis"],
+"wCw":["Concrete crew","Beton ekibi","Betonska ekipa","Betonkolonne"],
+"wPu":["Concrete pump","Beton pompası","Pumpa za beton","Betonpumpe"],
+"wVi":["Vibrator","Vibratör","Vibrator","Rüttler"],
+"wRm":["Ready-mix concrete","Hazır beton","Gotov beton","Transportbeton"],
+"wCu":["Curing compound","Kür malzemesi","Sredstvo za negu","Nachbehandlung"],
+"wNw":["New notices","Yeni ilanlar","Novi oglasi","Neue Ausschreibungen"],
+"wT1":["Motorway section, 24 km","Otoyol kesimi, 24 km","Deonica autoputa, 24 km","Autobahnabschnitt, 24 km"],
+"wT2":["Regional road rehabilitation","Bölge yolu iyileştirmesi","Rehabilitacija regionalnog puta","Sanierung einer Regionalstraße"],
+"wT3":["Bypass and two interchanges","Çevre yolu ve iki kavşak","Obilaznica i dve petlje","Umgehung mit zwei Knoten"],
+"wT4":["Road resurfacing","Yol kaplama yenileme","Obnova kolovoza","Deckenerneuerung"],
+"wGB":["UK","İngiltere","Velika Britanija","Großbritannien"],
+"wWB":["World Bank","Dünya Bankası","Svetska banka","Weltbank"],
+"wBs":["Bid security","Geçici teminat","Garancija za ponudu","Bietungsgarantie"],
+"wK1":["2 in 10 years","10 yılda 2","2 u 10 godina","2 in 10 Jahren"],
+"wK2":["1 in 5 years","5 yılda 1","1 u 5 godina","1 in 5 Jahren"],
+"wD1":["Monthly report","Aylık rapor","Mesečni izveštaj","Monatsbericht"],
+"wD2":["Payment check","Hakediş kontrolü","Provera situacije","Rechnungsprüfung"],
+"wD3":["Tender brief","İhale notu","Prikaz tendera","Ausschreibungsnotiz"],
+"wG1":["Reporting agent","Raporlama ajanı","Agent za izveštaje","Agent für Berichte"],
+"wG2":["Cost control agent","Maliyet kontrol ajanı","Agent za kontrolu troškova","Agent für Kostenkontrolle"],
+"wG3":["Tender agent","İhale ajanı","Agent za tendere","Agent für Ausschreibungen"],
+"wDr":["Drafted","Hazırlandı","Pripremljeno","Erstellt"],
+"wCk":["Checked","Denetlendi","Provereno","Geprüft"],
+"wAp":["Approved","Onaylandı","Odobreno","Freigegeben"],
+"wWa":["Approval","Onay","Odobrenje","Freigabe"],
+"p7T":["Time-distance chart","Zaman-mesafe grafiği","Dijagram vreme–put","Weg-Zeit-Diagramm"]};
 const $=i=>document.getElementById(i),all=(q,r)=>[...(r||document).querySelectorAll(q)];
 const mem={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 let lang="en";
@@ -615,137 +695,17 @@ setTimeout(warm,1500);
 return{drive,lang:l=>{picked=true;mem.set("fs_lang",l);setLang(l)},theme,job,filter,more,ask,askForm,send,chat,cont,cls,sub,cons,formErr};
 })();
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
-/* the tools: six pictures. pic(c,W,H,p,L,D): p runs 0 to 1, the frame at 1 is the finished picture. L holds the words, D is the dark theme. */
-const TOOLPICS=(()=>{
-const N=31018,OR="#ff4d12",INK="#17171a",cl=x=>x<0?0:x>1?1:x,go=(a,b,p)=>{p=cl((p-a)/(b-a));return p*p*(3-2*p)},out=(a,b,p)=>1-Math.pow(1-cl((p-a)/(b-a)),3),mx=(a,b,t)=>a+(b-a)*t;
-const rng=s=>()=>(s=s*16807%2147483647)/2147483647;
-const F=(c,s,w)=>c.font=(w||600)+" "+s+'px "Instrument Sans",system-ui,sans-serif';
-/* text that shrinks to fit max */
-const txt=(c,s,x,y,size,col,al,max,w)=>{F(c,size,w);if(max){const m=c.measureText(s).width;if(m>max)F(c,size*max/m,w)}c.textAlign=al||"left";c.fillStyle=col;c.fillText(s,x,y)};
-const rr=(c,x,y,w,h,r,f)=>{c.beginPath();c.roundRect(x,y,w,h,r);if(f){c.fillStyle=f;c.fill()}};
-const poly=(c,q,f)=>{c.beginPath();q.forEach((a,i)=>i?c.lineTo(a[0],a[1]):c.moveTo(a[0],a[1]));c.closePath();c.fillStyle=f;c.fill()};
-const lift=(c,b,y,a,fn)=>{c.save();c.shadowColor="rgba(20,22,40,"+a+")";c.shadowBlur=b;c.shadowOffsetY=y;fn();c.restore()};
-const at=(c,x,y,s,r,fn)=>{c.save();c.translate(x,y);c.rotate(r);c.scale(s,s);fn();c.restore()};
-let GR="#d6d6dc";const pap=D=>{GR=D?"#c4c4cc":"#d6d6dc";return D?"#e6e6ea":"#fff"},GD="#a8a8b2";
-
-/* 1. every file is a dot */
-let sky=null;
-const field=(W,H,k)=>{const id=W+"x"+H+"x"+k;if(sky&&sky.id===id)return sky;
-  const e=TOOLPICS.canvas(Math.round(W*k),Math.round(H*k)),g=e.getContext("2d"),n=Math.round(Math.sqrt(N*W/H)),m=Math.ceil(N/n),a=e.width/n,b=e.height/m,r=rng(11),d=Math.min(a,b)*.31,B=[[],[],[],[],[]];
-  for(let i=0;i<N;i++){const x=i%n,y=i/n|0,u=x/n,v=y/m,w=.5+.28*Math.sin(u*7+v*4+1)+.22*Math.sin(u*15-v*9);B[Math.min(4,Math.max(0,Math.floor((w*.75+r()*.45)*4.2)))].push(x,y)}
-  g.fillStyle="#fff";B.forEach((q,i)=>{g.globalAlpha=[.2,.34,.52,.76,1][i];g.beginPath();for(let j=0;j<q.length;j+=2){const x=(q[j]+.5)*a,y=(q[j+1]+.5)*b;g.moveTo(x+d,y);g.arc(x,y,d,0,6.3)}g.fill()});
-  return sky={id,e}};
-const letter=(c,x,y,w,s,hot,dr)=>{const h=w*1.3;if(s<=0)return;at(c,x,y,s,0,()=>{lift(c,40,0,0,()=>{c.shadowColor="rgba(255,77,18,.55)";rr(c,-w/2,-h/2,w,h,w*.06,"#fff")});
-  const u=w/20;rr(c,-w/2+u*2.4,-h/2+u*2.6,u*5,u*1.7,u*.4,INK);for(let i=0;i<6;i++)rr(c,-w/2+u*2.4,-h/2+u*(7.2+i*2.5),u*[15,13.5,15,14,15,8][i],u*1.05,u*.5,GR);
-  if(hot){rr(c,-w/2+u*1.7,-h/2+u*(6.75+hot*2.5),u*16.4,u*1.95,u*.5,OR)}
-  if(dr){c.strokeStyle=INK;c.lineWidth=u*.55;c.lineCap="round";c.beginPath();c.moveTo(u*1,h/2-u*3);c.bezierCurveTo(u*3,h/2-u*6.5,u*3.4,h/2-u*1,u*5,h/2-u*3.6);c.quadraticCurveTo(u*6,h/2-u*5,u*7.4,h/2-u*3);c.stroke()}})};
-const dots=(c,W,H,p,L,D)=>{const BK="rgba("+(D?"28,28,30":"22,22,23")+",",ph=W<700,f=field(W,H,TOOLPICS.k),dim=mx(1,ph?.5:.36,go(.2,.42,p));
-  c.globalAlpha=dim;c.drawImage(f.e,0,0,W,H);
-  /* a band of light runs over the files */
-  const s=go(.24,.6,p);if(s>0&&s<1){const bw=W*.26,x0=mx(-bw,W+bw,s);for(let i=0;i<26;i++){const x=x0-bw+i*bw/13,w=bw/13;if(x<0||x+w>W)continue;c.globalAlpha=Math.sin(Math.PI*(i+.5)/26)*(1-dim);c.drawImage(f.e,x*f.e.width/W,0,w*f.e.width/W,f.e.height,x,0,w,H)}}
-  c.globalAlpha=1;{const h=ph?44:80,G=c.createLinearGradient(0,0,0,h);G.addColorStop(0,BK+"1)");G.addColorStop(1,BK+"0)");c.fillStyle=G;c.fillRect(0,0,W,h)}
-  const w=ph?W*.25:Math.min(168,W*.147),P=ph?[[.18,.49],[.5,.4],[.82,.51]]:[[.19,.53],[.5,.42],[.81,.54]],Q=P.map(a=>[a[0]*W,a[1]*H]);
-  const e=go(.12,.2,p);if(e>0){const fs=ph?19:27,h=ph?50:68;F(c,fs);const tw=Math.min(W-(ph?98:200),c.measureText(L[0]).width),bw=tw+(ph?64:88),x=ph?(W-bw)/2:Math.max(24,W*.049),y=ph?18:26;c.globalAlpha=e;rr(c,x,y,bw,h,h/2,"#fff");c.strokeStyle="#77777f";c.lineWidth=ph?2.4:3;c.lineCap="round";c.beginPath();const r=ph?6.5:9,ix=x+(ph?25:36),iy=y+h/2-1;c.arc(ix,iy,r,0,6.3);c.moveTo(ix+r*.72,iy+r*.72);c.lineTo(ix+r*1.55,iy+r*1.55);c.stroke();const n=Math.round(L[0].length*cl((p-.16)/.2));c.save();c.beginPath();c.rect(x,y,(ph?44:62)+c.measureText(L[0].slice(0,n)).width+2,h);c.clip();txt(c,L[0],x+(ph?44:62),y+h/2+fs*.34,fs,INK,"left",tw+1);c.restore();c.globalAlpha=1}
-  const t=[go(.5,.6,p),go(.6,.7,p),go(.7,.8,p)];
-  const an=go(.84,.95,p);if(an){const a=H*.72,G=c.createLinearGradient(0,a,0,H*.9);G.addColorStop(0,BK+"0)");G.addColorStop(1,BK+"1)");c.globalAlpha=an;c.fillStyle=G;c.fillRect(0,a,W,H-a);c.globalAlpha=1}
-  /* dark pools keep the words readable */
-  P.forEach((a,i)=>{if(!t[i])return;const r=w*1.16,g=c.createRadialGradient(Q[i][0],Q[i][1]+w*.2,w*.3,Q[i][0],Q[i][1]+w*.2,r);g.addColorStop(0,BK+.95*t[i]+")");g.addColorStop(.6,BK+.8*t[i]+")");g.addColorStop(1,BK+"0)");c.fillStyle=g;c.fillRect(Q[i][0]-r,Q[i][1]+w*.2-r,2*r,2*r)});
-  c.strokeStyle=OR;c.lineWidth=ph?3:4.5;c.lineCap="round";for(let i=0;i<2;i++){const g=go(.6+i*.1,.68+i*.1,p);if(!g)continue;const A=Q[i],B=Q[i+1],m=(A[0]+B[0])/2,by=u=>{const v=1-u;return[v*v*v*A[0]+3*v*v*u*m+3*v*u*u*m+u*u*u*B[0],v*v*v*A[1]+3*v*v*u*A[1]+3*v*u*u*B[1]+u*u*u*B[1]]};c.beginPath();for(let j=0;j<=30;j++){const q=by(j/30*g);j?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1])}c.stroke()}
-  /* the three names share one size */
-  const nm=ph?15:22,nw=ph?W*.3:W*.26;F(c,nm);const ns=nm*Math.min(1,...[2,3,4].map(i=>nw/c.measureText(L[i]).width));
-  Q.forEach((a,i)=>{letter(c,a[0],a[1],w,mx(.06,1,out(0,1,t[i]))*(t[i]>0),i===0?3:0,i===2);c.globalAlpha=go(.6,1,t[i]);txt(c,L[2+i],a[0],a[1]+w*.65+(ph?22:36),ns,"#f5f5f4","center");c.globalAlpha=1});
-  const g=go(.84,.95,p);if(g){c.globalAlpha=g;const fs=ph?25:44,y=H-(ph?34:40)+(1-g)*14;txt(c,L[1],W/2,y,fs,"#fff","center",W-40);c.globalAlpha=1}
-};
-
-/* 2. the line that does not match */
-const sheet=(c,W,H,p,L,D)=>{const ph=W<700,w=ph?Math.min(W*.8,330):Math.min(520,W*.44),x=ph?(W-w)/2+W*.03:W*.92-w,y=ph?14:46,u=w/100,rh=u*(ph?13.5:11.5),top=u*24,bad=ph?1:2,n=Math.ceil((H-y-top)/rh)+1,sc=go(.08,.62,p),sy=mx(top-u*4,H-y+20,sc),tl=ph?.02:.035,up=out(.52,.8,p);
-  at(c,x+w/2,y,1,tl,()=>{c.translate(-w/2,0);lift(c,50,18,D?.5:.18,()=>rr(c,0,0,w,H,u*2.4,pap(D)));
-    rr(c,u*7,u*8,u*30,u*4.4,u,INK);rr(c,u*7,u*15.5,u*20,u*2.6,u,GR);[64,82].forEach(a=>rr(c,u*a,u*16,u*11,u*2.4,u,GD));
-    for(let i=0;i<n;i++){const Y=top+i*rh,m=Y+rh/2;c.fillStyle="#ebebee";c.fillRect(u*7,Y,u*86,1.2);if(i===bad&&up>0){c.save();c.globalAlpha=up;rr(c,u*4,Y+3,u*92,rh-6,u*1.6,D?"#f3cfc2":"#ffe9e1");c.setLineDash([6,6]);c.strokeStyle=OR;c.lineWidth=2;c.stroke();c.restore();if(up>.25)continue}
-      rr(c,u*7,m-u*1.4,u*[34,42,24,30,38,27,40,33][i%8],u*2.8,u,GR);[64,82].forEach((a,j)=>rr(c,u*(a+11-[9,11,8,10,7,11][(i*2)%6]),m-u*1.4,u*[9,11,8,10,7,11][(i*2)%6],u*2.8,u,i===bad&&j&&sy>Y?OR:GD));
-    }
-    if(sc>0&&sc<1){const g=c.createLinearGradient(0,sy-u*22,0,sy);g.addColorStop(0,"rgba(255,77,18,0)");g.addColorStop(1,"rgba(255,77,18,.2)");c.fillStyle=g;c.fillRect(0,sy-u*22,u*100,u*22);c.fillStyle=OR;c.fillRect(-u*3,sy,u*106,3.5)}
-  });
-  if(up>0){const bw=ph?Math.min(W*.86,350):Math.min(640,W*.56),bh=ph?98:146,cx=x+w/2,Y0=top+bad*rh,pt=(a,b)=>[cx+a*Math.cos(tl)-b*Math.sin(tl),y+a*Math.sin(tl)+b*Math.cos(tl)],X=mx(cx,ph?W*.49:W*.56,up),Y=mx(y+Y0+rh/2,y+Y0+rh+(ph?26:42)+bh/2,up),z=mx(.8,1,up);
-    /* a soft beam from the empty row to the card */
-    {const a=pt(-u*46,Y0+rh-3),b=pt(u*46,Y0+rh-3),e=Y-bh/2*z+(ph?18:26);c.globalAlpha=up;const g=c.createLinearGradient(0,a[1],0,e);g.addColorStop(0,"rgba(255,77,18,.42)");g.addColorStop(1,"rgba(255,77,18,.14)");poly(c,[a,b,[X+bw/2*z,e],[X-bw/2*z,e]],g);c.globalAlpha=1}
-    at(c,X,Y,z,0,()=>{c.globalAlpha=cl(up*3);lift(c,ph?36:60,ph?16:28,D?.6:.3,()=>rr(c,-bw/2,-bh/2,bw,bh,ph?18:26,pap(D)));
-    const s=ph?1:1.5,l=-bw/2+18*s,a=bw*.16,b=bw/2-18*s;txt(c,L[0],l,ph?8:12,25*s,INK,"left",bw*.38);txt(c,L[1],a,-20*s,13.5*s,"#55555c","right",bw*.24,500);txt(c,L[2],b,-20*s,13.5*s,"#55555c","right",bw*.24,500);txt(c,"96",a,19*s,36*s,INK,"right");txt(c,"104",b,19*s,36*s,"#e03a00","right");
-    c.globalAlpha=go(.76,.9,p);rr(c,b-66*s,27*s,66*s,4*s,2*s,OR)})}
-};
-
-/* 3. bars become a road */
-const road=(c,W,H,p,L,D)=>{const ph=W<700,yb=H-(ph?64:96),hh=ph?H-158:Math.min(430,H*.66),T=ph?28:38,m=out(.12,.5,p),now=mx(0,.6,go(.5,.95,p)),G=["#a8713f","#8f939e","#2b2b30"],
-  B=[[0,.02,1,.5,0,.52],[0,.16,1,.72,.2,.76],[0,.32,1,.98,.42,1]],gx=ph?18:W*.47,gw=W-gx-(ph?18:W*.05),gy=ph?64:H*.24,gs=ph?60:86,Y=t=>yb-T*.75-(ph?34:14)-t*hh;
-  const reach=i=>{const b=B[i];return cl((now-b[1])/(b[3]-b[1]))};
-  /* the road itself, as far as each layer has come */
-  const hR=H-yb;c.fillStyle=D?"#54402c":"#d9b98c";c.fillRect(0,yb,W,hR);
-  const lay=(i,f,a)=>{const x=reach(i)*W;if(x<=0)return;c.fillStyle=f;c.fillRect(0,yb+a,x,hR-a)};
-  lay(0,"#a8713f",0);lay(1,"#a2a6b0",hR*.1);lay(2,"#2b2b30",hR*.1);
-  const xa=reach(2)*W;if(xa>0){c.save();c.beginPath();c.rect(0,yb,xa,hR);c.clip();const d=ph?30:52;for(let x=d*.4;x<W;x+=d*1.8)rr(c,x,yb+hR*.52,d,ph?4:6,2,"#fff");c.restore()}
-  c.lineCap="butt";
-  B.forEach((b,i)=>{const x0=mx(gx+b[4]*gw,-T,m),x1=mx(gx+b[5]*gw,W+T,m),k=T/W,y0=mx(gy+i*gs,Y(b[1]-(b[3]-b[1])*k),m),y1=mx(gy+i*gs,Y(b[3]+(b[3]-b[1])*k),m),dx=x1-x0,dy=y1-y0,ln=Math.hypot(dx,dy);
-    c.save();c.translate(x0,y0);c.rotate(Math.atan2(dy,dx));rr(c,0,-T/2,ln,T,mx(T/2,0,m));c.clip();c.globalAlpha=mx(1,D?.5:.38,go(.45,.6,p));c.fillStyle=D&&i===2?"#5c5c67":G[i];c.fillRect(0,-T,ln,2*T);c.globalAlpha=1;const r=reach(i)*W;if(m===1&&r>0){c.fillRect(0,-T/2,(r+T)/(W+2*T)*ln,T)}
-    const lx=mx(T*.55,ph?T*1.55:T+ln*.07,m);txt(c,L[i],lx,T*.19,ph?16:22,"#fff","left",Math.max(60,mx(ln-T,ln*.3,m)));c.restore()});
-  const v=go(.5,.58,p);if(v){c.globalAlpha=v;const y=Y(now);c.strokeStyle=D?"#ff7a4a":"#e03a00";c.lineWidth=2.5;const X0=ph?0:W*.44;c.beginPath();c.moveTo(X0,y);c.lineTo(W,y);c.stroke();
-    if(xa>0){c.setLineDash([3,8]);c.lineCap="round";c.lineWidth=3.5;c.beginPath();c.moveTo(xa,y);c.lineTo(xa,yb+hR*.1);c.stroke();c.setLineDash([]);c.beginPath();c.arc(xa,y,ph?8:11,0,6.3);c.fillStyle=OR;c.fill();c.lineWidth=3;c.strokeStyle="#fff";c.stroke()}
-    F(c,ph?16:21);const w=c.measureText(L[3]).width+(ph?22:30),h=ph?30:40,x=ph?W-w-10:X0;rr(c,x,y-h/2,w,h,h/2,"#d63a00");txt(c,L[3],x+w/2,y+(ph?5.5:7),ph?16:21,"#fff","center");c.globalAlpha=1}
-  /* the roller stands where the asphalt ends */
-  if(xa>0){at(c,xa-(ph?38:66),yb+hR*.1,ph?.58:1,0,()=>{const dr=x=>{c.beginPath();c.arc(x,-25,25,0,6.3);c.fillStyle="#7f838d";c.fill();c.beginPath();c.arc(x,-25,21,0,6.3);c.fillStyle="#cfd1d8";c.fill();c.beginPath();c.arc(x-2,-27,14,3.4,5.2);c.strokeStyle="#fff";c.lineWidth=3;c.lineCap="round";c.stroke()},arm=(x,d)=>{c.strokeStyle=INK;c.lineWidth=7;c.lineCap=c.lineJoin="round";c.beginPath();c.moveTo(x,-25);c.lineTo(x,-46);c.lineTo(x+d*16,-46);c.stroke();c.beginPath();c.arc(x,-25,4.5,0,6.3);c.fillStyle=INK;c.fill()};
-    dr(-37);dr(37);poly(c,[[-62,-64],[62,-64],[66,-50],[14,-48],[9,-22],[-9,-22],[-14,-48],[-66,-50]],OR);arm(-37,1);arm(37,-1);
-    rr(c,-17,-102,4,40,2,INK);rr(c,17,-102,4,40,2,INK);rr(c,-28,-107,60,7,3.5,OR);rr(c,-10,-76,16,12,3,INK);rr(c,-13,-90,5,24,2.5,INK);c.strokeStyle=INK;c.lineWidth=3;c.beginPath();c.moveTo(11,-64);c.lineTo(8,-78);c.moveTo(3,-79);c.lineTo(13,-77);c.stroke()})}
-};
-
-/* 4. one cubic metre, opened */
-const cube=(c,W,H,p,L,D)=>{const ph=W<700,s=ph?Math.min(112,W*.31):Math.min(176,W*.155),o=go(.18,.72,p),cx=ph?W*.385:W*.63,ax=s*.866,ay=s*.5,gap=o*(ph?32:52),S=[.2,.15,.65],hh=s*1.02,tot=hh+2*gap,y0=(H-tot-2*ay)/2-(ph?4:10)+ay,C=[["#ff7a45","#f0480c","#c93600"],["#ffd45e","#f2b01e","#cf8f0a"],["#c9cacf","#a6a8af","#85878f"]],con=C[2];
-  c.fillStyle=D?"rgba(0,0,0,.35)":"rgba(30,50,30,.13)";c.beginPath();c.ellipse(cx,y0+tot+ay*.35,ax*1.28,ay*1.02,0,0,6.3);c.fill();
-  const spots=(q,seed,t)=>{c.save();c.beginPath();q.forEach((a,i)=>i?c.lineTo(a[0],a[1]):c.moveTo(a[0],a[1]));c.clip();const r=rng(seed),bx=Math.min(...q.map(a=>a[0])),by=Math.min(...q.map(a=>a[1])),bw=Math.max(...q.map(a=>a[0]))-bx,bh=Math.max(...q.map(a=>a[1]))-by,n=Math.round(bw*bh/(s*s)*46);c.globalAlpha=t;for(let i=0;i<n;i++){const a=bx+r()*bw,b=by+r()*bh,e=s*(.012+r()*.034);c.fillStyle=["#6f7178","#e3e3e6","#94907f","#5c5e66"][r()*4|0];c.beginPath();c.ellipse(a,b,e,e*.72,r()*3,0,6.3);c.fill()}c.restore()};
-  let y=y0+tot;for(let i=2;i>=0;i--){const h=S[i]*hh,b=y,t=y-h,P=[cx,t+ay],A=[cx-ax,t],Z=[cx+ax,t],K=[cx,t-ay],f=C[i],k=i===2?0:1-go(.12,.36,p),q=[[A,P,[cx,b+ay],[cx-ax,b]],[P,Z,[cx+ax,b],[cx,b+ay]],[A,K,Z,P]];
-    if(gap>2&&i<2){c.fillStyle="rgba(0,0,0,"+.16*o+")";c.beginPath();c.moveTo(cx-ax*.93,b+gap);c.lineTo(cx,b+gap-ay*.93);c.lineTo(cx+ax*.93,b+gap);c.lineTo(cx,b+gap+ay*.93);c.fill()}
-    [f[1],f[2],f[0]].forEach((z,j)=>{poly(c,q[j],z);if(k>0){c.globalAlpha=k;poly(c,q[j],[con[1],con[2],con[0]][j]);c.globalAlpha=1}if(i===2||k>0)spots(q[j],91+j*7+i,(i===2?1:k)*.8)});
-    c.strokeStyle="rgba(255,255,255,.45)";c.lineWidth=1.5;c.beginPath();c.moveTo(...A);c.lineTo(...P);c.lineTo(...Z);c.moveTo(...P);c.lineTo(cx,b+ay);c.stroke();
-    const e=go(.6+(.06*i),.8+.06*i,p),ly=t+h/2+ay*.5;if(e){c.globalAlpha=e;const x1=cx+ax*.5,x2=cx+ax+(ph?16:52);c.strokeStyle=D?"#f5f5f4":INK;c.lineWidth=2;c.beginPath();c.moveTo(cx+ax+4,ly-ay*.25);c.lineTo(x2,ly-ay*.25);c.stroke();txt(c,L[i],x2+(ph?8:14),ly-ay*.25+(ph?6:10),ph?20:32,D?"#f5f5f4":INK,"left",W-x2-(ph?18:30));c.globalAlpha=1}
-    y=t-gap}
-};
-
-/* 5. one notice out of many */
-const sign=(c,k,f)=>{c.fillStyle=f;c.strokeStyle=f;c.lineWidth=5;c.lineCap=c.lineJoin="round";const l=(...q)=>{c.beginPath();q.forEach((a,i)=>i?c.lineTo(a[0],a[1]):c.moveTo(a[0],a[1]));c.stroke()};
-  if(k===0){poly(c,[[-24,-2],[0,-24],[24,-2]],f);c.fillRect(-16,-2,32,22)}
-  else if(k===1){l([-6,22],[-6,-20],[14,-20]);poly(c,[[8,-18],[22,-18],[26,-6],[4,-6]],f)}
-  else if(k===2){l([-14,-22],[-14,22]);l([-14,4],[14,4],[14,22])}
-  else if(k===3){c.beginPath();c.arc(0,-8,15,0,6.3);c.fill();l([0,0],[0,22])}
-  else if(k===4){rr(c,-24,-20,48,32,4,f);l([-10,22],[10,22])}
-  else{l([-24,-8],[0,-8],[0,10],[24,10])}};
-const way=(c,x,y,w,h,r)=>{c.save();rr(c,x,y,w,h,r);c.clip();c.fillStyle="#ff6a35";c.fillRect(x,y,w,h);c.fillStyle="#ffd9a8";c.beginPath();c.arc(x+w*.72,y+h*.42,h*.17,0,6.3);c.fill();c.fillStyle="#c93600";c.beginPath();c.moveTo(x,y+h*.52);c.quadraticCurveTo(x+w*.25,y+h*.3,x+w*.5,y+h*.5);c.quadraticCurveTo(x+w*.8,y+h*.38,x+w,y+h*.55);c.lineTo(x+w,y+h);c.lineTo(x,y+h);c.fill();
-  poly(c,[[x+w*.47,y+h*.48],[x+w*.53,y+h*.48],[x+w*.86,y+h],[x+w*.14,y+h]],"#26262a");[[.53,.58,.008],[.66,.75,.014],[.85,1,.024]].forEach(a=>poly(c,[[x+w*(.5-a[2]*.8),y+h*a[0]],[x+w*(.5+a[2]*.8),y+h*a[0]],[x+w*(.5+a[2]),y+h*a[1]],[x+w*(.5-a[2]),y+h*a[1]]],"#fff"));c.restore()};
-const stream=(c,W,H,p,L,D)=>{const ph=W<700,w=ph?62:96,h=w*1.3,st=w*1.2,run=(p*2.6+.2)*st,hit=5,pick=out(.42,.78,p),fx=ph?W*.5:W*.77,bw=ph?212:320,bh=bw*(ph?1.37:1.35),fy=ph?bh/2+10:H*.5;
-  const yy=(x,r)=>H-h*.5-(ph?18:34)-r*(h*.62)+Math.sin(x/W*3+.4+r)*(ph?5:14);let hx,hy;
-  for(let r=1;r>=0;r--)for(let i=-1;i<Math.ceil(W/st)+4;i++){const n=i+r*3,x=i*st+run-st*2.6+r*st*.5,y=yy(x,r),hot=!r&&i===hit-(ph?2:0);if(x<-w||x>W+w)continue;if(hot){hx=x;hy=y;if(pick>0){c.save();c.globalAlpha=pick;c.setLineDash([6,7]);c.strokeStyle=OR;c.lineWidth=2.5;at(c,x,y,1,0,()=>{rr(c,-w/2,-h/2,w,h,w*.1);c.stroke()});c.restore()}continue}
-    at(c,x,y,r?.86:1,Math.sin(n*2.3)*.05,()=>{c.globalAlpha=r?.55:1;const f=()=>rr(c,-w/2,-h/2,w,h,w*.1,pap(D));r?f():lift(c,12,5,D?.4:.1,f);c.save();c.translate(0,-h*.13);c.scale(w/92,w/92);sign(c,((n%6)+6)%6,"#b9b9c4");c.restore();rr(c,-w*.32,h*.24,w*.64,w*.06,2,GR);rr(c,-w*.32,h*.35,w*.4,w*.06,2,GR)})}
-  const X=mx(hx,fx,pick),Y=mx(hy,fy,pick)-Math.sin(pick*Math.PI)*(ph?0:40),BW=mx(w,bw,pick),BH=mx(h,bh,pick),z=BW/320;
-  at(c,X,Y,1,mx(0,ph?0:.03,pick),()=>{lift(c,mx(14,60,pick),mx(6,26,pick),D?.55:mx(.14,.28,pick),()=>rr(c,-BW/2,-BH/2,BW,BH,22*z+2,pap(D)));way(c,-BW/2+14*z,-BH/2+14*z,BW-28*z,mx(BH*.55,BH*.42,pick),14*z);
-    const e=go(.72,.88,p),l=-BW/2+24*z,t=-BH/2+14*z+BH*.42;if(e<1){c.globalAlpha=1-e;rr(c,l,BH*.24,BW*.6,BW*.06,2,GR);rr(c,l,BH*.35,BW*.38,BW*.06,2,GR)}
-    if(e){c.globalAlpha=e;const k=ph?.74:1;txt(c,L[0],l,t+44*k,(ph?26:29)*k,INK,"left",BW-48*z);for(let i=0;i<3;i++){const q=t+(ph?88:90)*k+i*(ph?40:44)*k,g=go(.78+i*.05,.88+i*.05,p);c.globalAlpha=g;rr(c,BW/2-24*z-BW*.26,q-11*k,BW*.26*[.8,1,.6][i],9*k,4*k,i===2?OR:GR);txt(c,L[1+i],l,q,(ph?20:20.5)*k,INK,"left",BW*.55,500)}}})
-};
-
-/* 6. prepared, then approved */
-const desk=(c,W,H,p,L,D)=>{const ph=W<700,h=ph?104:Math.min(176,W*.155),w=h*.76,cy=H*.5+(ph?-4:0),x0=ph?W*.155:W*.5,st=ph?W*.235:w*1.22,R=ph?29:Math.min(50,W*.044),X=ph?W*.88:W*.91;
-  c.strokeStyle=D?"#5a5a62":"#c3c3c8";c.lineWidth=3;c.beginPath();c.moveTo(x0,cy);c.lineTo(X,cy);c.stroke();
-  for(let i=0;i<3;i++){const e=out(.05+i*.12,.35+i*.12,p);if(e<=0)continue;at(c,x0+i*st,cy+(1-e)*30,1,[-.04,.02,-.02][i]*1,()=>{c.globalAlpha=mx(.0,1,e);lift(c,24,10,D?.5:.14,()=>rr(c,-w/2,-h/2,w,h,w*.08,pap(D)));const u=w/20;rr(c,-u*7.5,-h/2+u*2.8,u*8,u*1.6,u*.6,INK);
-    if(i===0)[5,8,6,10].forEach((a,j)=>rr(c,-u*7.2+j*u*3.9,h/2-u*3-a*u,u*2.8,a*u,u*.4,GD));else if(i===1)for(let j=0;j<4;j++){rr(c,-u*7.5,-h/2+u*(7.8+j*3.6),u*8,u*1.3,u*.5,GR);rr(c,u*3.5,-h/2+u*(7.8+j*3.6),u*4,u*1.3,u*.5,GD)}else for(let j=0;j<6;j++)rr(c,-u*7.5,-h/2+u*(7.4+j*2.5),u*[15,13,15,14,15,8][j],u*1.3,u*.5,GR);c.globalAlpha=1})}
-  const e=go(.62,.8,p),b=e?1+Math.sin(cl((p-.62)/.3)*Math.PI)*.14:1;at(c,X,cy,b,0,()=>{c.beginPath();c.arc(0,0,R,0,6.3);c.fillStyle=D?"#2a2a2f":"#fff";c.fill();c.lineWidth=3;c.strokeStyle=D?"#5a5a62":"#c3c3c8";c.stroke();if(e){c.globalAlpha=e;c.beginPath();c.arc(0,0,R+1.5,0,6.3);c.fillStyle=OR;c.fill();c.globalAlpha=1}
-    const t=e?go(.68,.86,p):0;c.strokeStyle=e?"#fff":"#c3c3c8";c.lineWidth=R*.17;c.lineCap=c.lineJoin="round";c.beginPath();const q=[[-.36,.04],[-.1,.3],[.4,-.26]].map(a=>[a[0]*R,a[1]*R]),k=e?t:1;c.moveTo(...q[0]);if(k<=.35)c.lineTo(mx(q[0][0],q[1][0],k/.35),mx(q[0][1],q[1][1],k/.35));else{c.lineTo(...q[1]);c.lineTo(mx(q[1][0],q[2][0],(k-.35)/.65),mx(q[1][1],q[2][1],(k-.35)/.65))}if(k>0)c.stroke()});
-};
-return{pics:{dots,sheet,road,cube,stream,desk},time:{dots:6800,sheet:3600,road:4200,cube:2800,stream:4000,desk:2400},k:2,canvas:(w,h)=>{const e=document.createElement("canvas");e.width=w;e.height=h;return e}}})();
-/* each picture plays once when it comes into view; with reduced motion the finished frame stands still */
-{const root=document.documentElement,still=!root.classList.contains("mo")||!("IntersectionObserver"in window),V=[...document.querySelectorAll("[data-pic]")].map(e=>({e,cv:e.querySelector("canvas"),n:e.dataset.pic,p:still?1:0,t:0,on:false,w:0,h:0}));
-const draw=v=>{if(!v.w)return;const k=TOOLPICS.k,a=Math.round(v.w*k),b=Math.round(v.h*k);if(v.cv.width!==a||v.cv.height!==b){v.cv.width=a;v.cv.height=b}const c=v.cv.getContext("2d");c.setTransform(k,0,0,k,0,0);c.clearRect(0,0,v.w,v.h);c.save();TOOLPICS.pics[v.n](c,v.w,v.h,v.p,[...v.e.querySelectorAll("i")].map(i=>i.textContent),root.dataset.theme==="dark");c.restore()};
-let run=0;const step=t=>{run=0;V.forEach(v=>{if(!v.on||v.p>=1)return;if(!v.t)v.t=t-v.p*TOOLPICS.time[v.n];v.p=Math.min(1,(t-v.t)/TOOLPICS.time[v.n]);draw(v)});if(V.some(v=>v.on&&v.p<1))run=requestAnimationFrame(step)};
-const size=v=>{const r=v.e.getBoundingClientRect();TOOLPICS.k=Math.min(2,Math.max(1,devicePixelRatio||1));if(r.width!==v.w||r.height!==v.h){v.w=r.width;v.h=r.height;draw(v)}};
-const all6=()=>V.forEach(draw);V.forEach(size);
-if("ResizeObserver"in window){const ro=new ResizeObserver(es=>es.forEach(x=>size(V.find(v=>v.e===x.target))));V.forEach(v=>ro.observe(v.e))}
-if(!still){const io=new IntersectionObserver(es=>{es.forEach(x=>{const v=V.find(v=>v.e===x.target);v.on=x.isIntersecting;if(!v.on)v.t=0});if(!run)run=requestAnimationFrame(step)},{threshold:.4});V.forEach(v=>io.observe(v.e))}
-new MutationObserver(all6).observe(root,{attributes:true,attributeFilter:["lang","data-theme"]});if(document.fonts)document.fonts.ready.then(all6)}
+/* the tools: tabs, letters, notices, approvals; numbers and dates follow the language */
+{const W=document.querySelector(".tw"),T=[...document.querySelectorAll(".tl [role=tab]")],R=document.documentElement,qa=(s,r=W)=>[...r.querySelectorAll(s)];
+const loc=()=>({en:"en-GB",tr:"tr-TR",sr:"sr-Latn-RS",de:"de-DE"})[R.lang]||"en-GB";
+const fmt=()=>{const l=loc();qa("[data-n]").forEach(e=>{const f=+(e.dataset.f||0);e.textContent=(+e.dataset.n).toLocaleString(l,{minimumFractionDigits:f,maximumFractionDigits:f,..."e"in e.dataset?{style:"currency",currency:"EUR"}:{}})});qa("[data-p]").forEach(e=>e.textContent=(e.dataset.p/100).toLocaleString(l,{style:"percent"}));qa("[data-c]").forEach(e=>e.textContent=(+e.dataset.c).toLocaleString(l,{style:"currency",currency:"EUR",notation:"compact",maximumFractionDigits:0}));qa("[data-d]").forEach(e=>e.textContent=new Date(e.dataset.d+"T12:00").toLocaleDateString(l,{day:"numeric",month:"short"}));qa("[data-m]").forEach(e=>e.textContent=new Date(2026,+e.dataset.m,1).toLocaleDateString(l,{month:"short"}));name()};
+const name=()=>{const i=T.findIndex(t=>t.getAttribute("aria-selected")==="true");document.getElementById("twT").textContent=T[i].textContent;const m=document.getElementById("tm");m.innerHTML=T[i].parentNode.querySelector(".td").innerHTML;};
+const tab=(i,f)=>{T.forEach((t,k)=>{const on=k===i;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;t.parentNode.classList.toggle("on",on);document.getElementById("tp"+k).hidden=!on});name();W.classList.remove("swp");void W.offsetWidth;W.classList.add("swp");if(f)T[i].focus({preventScroll:true});const p=T[i].closest(".tl");if(p.scrollWidth>p.clientWidth)p.scrollTo({left:T[i].parentNode.offsetLeft-p.offsetLeft-parseFloat(getComputedStyle(p).paddingLeft),behavior:"smooth"})};
+T.forEach((t,i)=>{t.onclick=()=>tab(i);t.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();tab((i+d+T.length)%T.length,true)}}});
+const pick=(b,a,i)=>{qa(b).forEach(x=>x.setAttribute("aria-pressed",+x.dataset.g===i));qa(a).forEach((x,k)=>x.hidden=k!==i)};
+[[".dc [data-g]",".lt"],[".rl [data-g]",".rb>div"]].forEach(([b,a])=>{qa(b).forEach(x=>x.onclick=()=>pick(b,a,+x.dataset.g));pick(b,a,0)});
+qa(".ap").forEach(b=>b.onclick=()=>{const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);b.closest("div").classList.toggle("don",on);b.querySelectorAll("span").forEach((s,k)=>s.hidden=!!k!==on)});
+new MutationObserver(fmt).observe(R,{attributes:true,attributeFilter:["lang"]});fmt()}
 </script>
 </body>
 </html>
